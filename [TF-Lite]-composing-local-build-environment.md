@@ -99,6 +99,7 @@ target_link_libraries( output
         dl
 )
 ```
+`pthread` and `dl` are also linked because Tensorflow-lite requires those libraries.
 
 ## For more information
 * [Tensorflow Lite API Document](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/contrib/lite/g3doc/apis.md)
