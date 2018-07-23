@@ -1,6 +1,9 @@
 
 Header for other/tensorsave
 When it is stripped and decoded, it may become "other/tensor" or "other/tensors".
+
+The other/tensorsave file format may be used to store in-the-middle data of a stream with nnstreamer
+or as a debugging data (for golden test for example).
 ```
 Header-0: The first 20 bytes, global header
 =============================================================================================================
