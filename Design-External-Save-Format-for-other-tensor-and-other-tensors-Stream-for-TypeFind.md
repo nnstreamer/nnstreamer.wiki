@@ -1,5 +1,6 @@
 
-Other/Tensor Header
+Header for other/tensorsave
+When it is stripped and decoded, it may become "other/tensor" or "other/tensors".
 ```
 Header-0: The first 20 bytes, global header
 =============================================================================================================
