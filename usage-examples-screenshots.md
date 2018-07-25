@@ -74,6 +74,8 @@ Displays two video sinks,
 1. Original from cam
 2. Mixed : original + scaled (tensor_converter-tensor_dec-videoscale)
 
+In pipeline, tensor converter and decoder just passes video frame.
+
 - Run example
 ```
 $ cd build/nnstreamer_example/example_cam
