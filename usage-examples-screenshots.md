@@ -10,7 +10,7 @@ See [Getting started](https://github.sec.samsung.net/STAR/nnstreamer/blob/tizen/
 
 ```
 # prepare
-$ sudo apt-get install python-gi python3-gi  # for python example (python 3.6)
+$ sudo apt-get install python-gi python3-gi  # for python example
 $ sudo apt-get install python-gst-1.0 python3-gst-1.0
 $ sudo apt-get install python-gst-1.0-dbg python3-gst-1.0-dbg
 $ export DEV_ROOT=/dev  # set your own path
@@ -50,9 +50,9 @@ $ ./nnstreamer_example_filter
 ```
 
 ```
-# for python example (python 3.6)
+# for python example
 $ cd nnstreamer_example/example_filter
-$ python nnstreamer_example_filter.py 
+$ python nnstreamer_example_filter.py
 ```
 
 - Screenshot
