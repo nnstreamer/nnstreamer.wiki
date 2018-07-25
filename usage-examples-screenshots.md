@@ -28,7 +28,7 @@ $ make install    # Install nnstreamer plugin libraries into /dev/lib
 $ cd ..
 ```
 
-## Example : filter
+## Example : filter for image classification
 
 ```
 v4l2src -- tee -- textoverlay -- videoconvert -- xvimagesink
@@ -59,7 +59,7 @@ $ python nnstreamer_example_filter.py
 
 <img src="./example-screenshot/exam_filter_keyboard.png" width="320"> <img src="./example-screenshot/exam_filter_mouse.png" width="320">
 
-## Example : video mixer
+## Example : video mixer with NNStreamer plug-in
 
 ```
 v4l2src -- tee ------------------------------------------ videomixer -- videoconvert -- xvimagesink (Mixed)
@@ -70,11 +70,11 @@ v4l2src -- tee ------------------------------------------ videomixer -- videocon
 ```
 
 Displays two video sinks,
- 
+
 1. Original from cam
 2. Mixed : original + scaled (tensor_converter-tensor_dec-videoscale)
 
-In pipeline, tensor converter and decoder just passes video frame.
+In pipeline, converter-decoder passes video frame.
 
 - Run example
 ```
@@ -114,7 +114,7 @@ appsrc -- tensordec -- videoconvert -- xvimagesink
 
 Displays video sink.
 
-Tensor sink receives buffer and pushes it into 2nd pipeline.
+Tensor sink receives buffer and pushes it into appsrc in 2nd pipeline.
  
 - Run example
 ```
