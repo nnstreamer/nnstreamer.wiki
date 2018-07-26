@@ -4,7 +4,7 @@
 
 Use Cmake.
 
-See [Getting started](https://github.sec.samsung.net/STAR/nnstreamer/blob/tizen/Documentation/getting-started.md) : **Approach 2.** Build with Cmake
+See [Getting started](https://github.com/nnsuite/nnstreamer/blob/tizen/Documentation/getting-started.md) : **Approach 2.** Build with Cmake
 
 - Build example (DEV_ROOT=/dev, and gst plugin path is ```/dev/lib```)
 
