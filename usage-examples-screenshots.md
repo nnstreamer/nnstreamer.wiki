@@ -6,14 +6,14 @@ Use Cmake.
 
 See [Getting started](https://github.com/nnsuite/nnstreamer/blob/tizen/Documentation/getting-started.md) : **Approach 2.** Build with Cmake
 
-- Build example (DEV_ROOT=/dev, and gst plugin path is ```/dev/lib```)
+- Build example (set your path for DEV_ROOT, and gst plugin path is ```$DEV_ROOT/lib```)
 
 ```
 # prepare
 $ sudo apt-get install python-gi python3-gi  # for python example
 $ sudo apt-get install python-gst-1.0 python3-gst-1.0
 $ sudo apt-get install python-gst-1.0-dbg python3-gst-1.0-dbg
-$ export DEV_ROOT=/dev  # set your own path
+$ export DEV_ROOT=$HOME/dev  # set your own path
 $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$DEV_ROOT/lib
 $ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$DEV_ROOT/lib
 ```
