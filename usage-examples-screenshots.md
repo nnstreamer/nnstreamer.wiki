@@ -13,7 +13,7 @@ See [Getting started](https://github.com/nnsuite/nnstreamer/blob/tizen/Documenta
 $ sudo apt-get install python-gi python3-gi  # for python example
 $ sudo apt-get install python-gst-1.0 python3-gst-1.0
 $ sudo apt-get install python-gst-1.0-dbg python3-gst-1.0-dbg
-$ export NNST_ROOT=$HOME/nnsteamer  # set your own path
+$ export NNST_ROOT=$HOME/nnstreamer  # set your own path
 $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
 $ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib
 ```
