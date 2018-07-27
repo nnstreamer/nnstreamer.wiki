@@ -6,16 +6,16 @@ Use Cmake.
 
 See [Getting started](https://github.com/nnsuite/nnstreamer/blob/tizen/Documentation/getting-started.md) : **Approach 2.** Build with Cmake
 
-- Build example (set your path for DEV_ROOT, and gst plugin path is ```$DEV_ROOT/lib```)
+- Build example (set your path for NNST_ROOT, then gst plugin path is ```$NNST_ROOT/lib```)
 
 ```
 # prepare
 $ sudo apt-get install python-gi python3-gi  # for python example
 $ sudo apt-get install python-gst-1.0 python3-gst-1.0
 $ sudo apt-get install python-gst-1.0-dbg python3-gst-1.0-dbg
-$ export DEV_ROOT=$HOME/dev  # set your own path
-$ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$DEV_ROOT/lib
-$ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$DEV_ROOT/lib
+$ export NNST_ROOT=$HOME/nnsteamer  # set your own path
+$ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
+$ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib
 ```
 ```
 # build example
@@ -23,15 +23,15 @@ $ cd nnstreamer
 $ mkdir -p build  # We recommend to build in a "build" directory
 $ cd build
 $ rm -rf *        # Ensure the build directory is empty
-$ cmake -DCMAKE_INSTALL_PREFIX=${DEV_ROOT} -DINCLUDE_INSTALL_DIR=${DEV_ROOT}/include ..
-$ make install    # Install nnstreamer plugin libraries into /dev/lib
+$ cmake -DCMAKE_INSTALL_PREFIX=${NNST_ROOT} -DINCLUDE_INSTALL_DIR=${NNST_ROOT}/include ..
+$ make install    # Install nnstreamer plugin libraries into $NNST_ROOT/lib
 $ cd ..
 ```
 
 ## Example : filter for image classification
 
 ```
-v4l2src -- tee -- textoverlay -- videoconvert -- xvimagesink
+v4l2src -- tee -- textoverlay -- videoconvert -- ximagesink
             |
             --- videoscale -- tensor_converter -- tensor_filter -- tensor_sink
 ```
@@ -62,11 +62,11 @@ $ python nnstreamer_example_filter.py
 ## Example : video mixer with NNStreamer plug-in
 
 ```
-v4l2src -- tee ------------------------------------------ videomixer -- videoconvert -- xvimagesink (Mixed)
+v4l2src -- tee ------------------------------------------ videomixer -- videoconvert -- ximagesink (Mixed)
             |                                                 |
             --- tensor_converter -- tensordec -- videoscale ---
             |
-            --- videoconvert -- xvimagesink (Original)
+            --- videoconvert -- ximagesink (Original)
 ```
 
 Displays two video sinks,
@@ -109,13 +109,13 @@ $ ./nnstreamer_sink_example
 ```
 videotestsrc -- tensor_converter -- tensor_sink
 [push buffer from tensor_sink to appsrc]
-appsrc -- tensordec -- videoconvert -- xvimagesink
+appsrc -- tensordec -- videoconvert -- ximagesink
 ```
 
 Displays video sink.
 
 Tensor sink receives buffer and pushes it into appsrc in 2nd pipeline.
- 
+
 - Run example
 ```
 $ cd build/nnstreamer_example/example_sink
