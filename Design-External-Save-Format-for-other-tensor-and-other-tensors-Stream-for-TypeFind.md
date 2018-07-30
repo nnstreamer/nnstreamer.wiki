@@ -14,7 +14,7 @@ Header-0: The first 20 bytes, global header
 =============================================================================================================
 |    20 bytes. RESERVED in v1.                                                                              |
 =====================================================================================================================
-| Header-1: Following Header-1, Description of Tensor-1 of each frame (24 bytes)                                    |
+| Header-1: Following Header-1, Description of Tensor-1 of each frame (40 bytes)                                    |
 | 4 bytes                           | 4 bytes              | 4 bytes | 4 bytes | 4 bytes | 4 bytes | 16 bytes       |
 | Element Type (enum)               | RANK (uint32)        | Dim-1   | Dime-2  | Dim-3   | Dim-4   | Name in string |
 | "tensor_type" in tensor_typedef.h | v.1 supports 1 to 4. |         |         |         |         |                |
