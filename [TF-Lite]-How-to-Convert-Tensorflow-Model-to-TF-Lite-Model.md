@@ -5,7 +5,7 @@ This is the basic guide for converting `tensorflow` model to `tensorflow lite` m
 We can get pre-trained `tensorflow` model at the [offcial document](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md).  
 In this guide, [ssd_mobilenet_v2_coco](http://download.tensorflow.org/models/object_detection/ssd_mobilenet_v2_coco_2018_03_29.tar.gz) will be used.  
 
-### 2. Save Downloaded Model
+### 2. Download Tensorflow Model
 ```bash
 curl http://download.tensorflow.org/models/object_detection/ssd_mobilenet_v2_coco_2018_03_29.tar.gz | tar xzv -C ${PATH_TO_TF_MODEL}
 ```
