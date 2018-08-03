@@ -28,7 +28,7 @@ To set above options in person, you should know the graph structure of the tenso
 If we want to use the whole models, with original in/out tensor, we have to implement the [custom operator](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/contrib/lite/g3doc/custom_operators.md).  
 In this guide, we will set input/output tensor in person for not using custom operators.
 
-### When `bazel build` is failed with SSL problem, please try below guide.
+### When `bazel build` is failed
 **1. SSL exception**  
 If you confront with below log, it could be related with proxy.
 ```bash
