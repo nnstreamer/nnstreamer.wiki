@@ -1,5 +1,5 @@
 ## Description
-This is the basic guide for converting `tensorflow` model to `tensorflow lite` model through `TOCO`.
+This is the basic guide for converting `tensorflow` model to `tensorflow lite` model through [TOCO](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/contrib/lite/toco).
 
 ### 1. Choose Tensorflow Model
 We can get pre-trained `tensorflow` model at the [offcial document](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md).  
