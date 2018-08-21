@@ -44,7 +44,8 @@ Displays video sink.
 ```
 $ cd build/nnstreamer_example/example_filter
 $ mkdir tflite_model
-# copy model and label files into tflite_model directory from [Here](https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite/Mobilenet_1.0_224_quant)
+# copy model and label files into tflite_model directory from below link
+# https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite/Mobilenet_1.0_224_quant
 $ ./nnstreamer_example_filter  # run filter example
 ```
 
@@ -52,7 +53,8 @@ $ ./nnstreamer_example_filter  # run filter example
 # for python example
 $ cd nnstreamer_example/example_filter
 $ mkdir tflite_model
-# copy model and label files into tflite_model directory from [Here](https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite/Mobilenet_1.0_224_quant)
+# copy model and label files into tflite_model directory from below link
+# https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite/Mobilenet_1.0_224_quant
 $ python nnstreamer_example_filter.py  # run python example
 ```
 
