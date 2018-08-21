@@ -33,7 +33,7 @@ v4l2src -- tee -- textoverlay -- videoconvert -- ximagesink
 ```
 
 NNStreamer example for image recognition.
-- Download tflite model 'Mobilenet_1.0_224_quant' from [Here](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/contrib/lite/g3doc/models.md#image-classification-quantized-models)
+- Download tflite model 'Mobilenet_1.0_224_quant' from [Here](https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite)
 
 Displays video sink.
 
@@ -43,14 +43,16 @@ Displays video sink.
 - Run example
 ```
 $ cd build/nnstreamer_example/example_filter
-$ mkdir tflite_model  # copy model and label files
+$ mkdir tflite_model
+# copy model and label files into tflite_model directory from [Here](https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite/Mobilenet_1.0_224_quant)
 $ ./nnstreamer_example_filter  # run filter example
 ```
 
 ```
 # for python example
 $ cd nnstreamer_example/example_filter
-$ mkdir tflite_model  # copy model and label files
+$ mkdir tflite_model
+# copy model and label files into tflite_model directory from [Here](https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite/Mobilenet_1.0_224_quant)
 $ python nnstreamer_example_filter.py  # run python example
 ```
 
