@@ -9,21 +9,17 @@ See [Getting started](https://github.com/nnsuite/nnstreamer/blob/tizen/Documenta
 - Build example (set your path for NNST_ROOT, then gst plugin path is ```$NNST_ROOT/lib```)
 
 ```
-# prepare
 $ sudo apt-get install python-gi python3-gi  # for python example
 $ sudo apt-get install python-gst-1.0 python3-gst-1.0
 $ sudo apt-get install python-gst-1.0-dbg python3-gst-1.0-dbg
-$ export NNST_ROOT=$HOME/nnstreamer  # set your own path
+$ export NNST_ROOT=$HOME/nnstreamer  # set your own path to install libs and header files
 $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
 $ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib
-```
-```
-# build example
-$ cd nnstreamer
+$ cd workspace/nnstreamer   # move to nnstreamer directory (git cloned)
 $ mkdir -p build  # We recommend to build in a "build" directory
 $ cd build
 $ rm -rf *        # Ensure the build directory is empty
-$ cmake -DCMAKE_INSTALL_PREFIX=${NNST_ROOT} -DINCLUDE_INSTALL_DIR=${NNST_ROOT}/include ..
+$ cmake -DCMAKE_INSTALL_PREFIX=${NNST_ROOT} -DINCLUDE_INSTALL_DIR=${NNST_ROOT}/include -DGST_INSTALL_DIR=${NNST_ROOT}/lib ..
 $ make install    # Install nnstreamer plugin libraries into $NNST_ROOT/lib
 $ cd ..
 ```
@@ -37,7 +33,7 @@ v4l2src -- tee -- textoverlay -- videoconvert -- ximagesink
 ```
 
 NNStreamer example for image recognition.
-- Download tflite moel 'Mobilenet_1.0_224_quant' from [Here](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/contrib/lite/g3doc/models.md#image-classification-quantized-models)
+- Download tflite model 'Mobilenet_1.0_224_quant' from [Here](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/contrib/lite/g3doc/models.md#image-classification-quantized-models)
 
 Displays video sink.
 
@@ -47,13 +43,15 @@ Displays video sink.
 - Run example
 ```
 $ cd build/nnstreamer_example/example_filter
-$ ./nnstreamer_example_filter 
+$ mkdir tflite_model  # copy model and label files
+$ ./nnstreamer_example_filter  # run filter example
 ```
 
 ```
 # for python example
 $ cd nnstreamer_example/example_filter
-$ python nnstreamer_example_filter.py
+$ mkdir tflite_model  # copy model and label files
+$ python nnstreamer_example_filter.py  # run python example
 ```
 
 - Screenshot
