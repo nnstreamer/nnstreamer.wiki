@@ -7,6 +7,8 @@
 
 [[AD:Data Type, Caps, and Flow Design]]
 
-[[AD:Allowed User Inputs to Elements]]
+[[AD:The Common Library]]
+
+[[AD:Input/Output/Properties of All Elements]]
 
 [[AD:Plugin Cheat Sheet]]
