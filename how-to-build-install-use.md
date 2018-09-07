@@ -1,3 +1,5 @@
 [[About building with tf-lite |[TF-Lite]-composing-local-build-environment]]  
 
 [[Get Tensorflow Lite Model from Frozen Tensorflow Model |[TF-Lite]-How-to-Convert-Tensorflow-Model-to-TF-Lite-Model]]
+
+[[CLI usage examples]]
