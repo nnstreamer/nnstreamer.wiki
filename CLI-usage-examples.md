@@ -6,5 +6,5 @@ The imagenet result (label) is shown over the live-stream video of the default c
 [CAM] --> [VIDEOCONVERT] --> [TEE] +-> [QUEUE leaky] --> [tensor_converter] --> [tensor_filter (imagenet)] --> [tensor_decoder (labeling)] --> [TEXTOVERLAY] --> [AUTOVIDEOSINK]
                                    |                                                                                                                ^
                                    |                                                                                                                |
-                                   +----------------------------------------------------------------------------------------------------------------+
+                                   +--> [QUEUE] ----------------------------------------------------------------------------------------------------+
 ```
