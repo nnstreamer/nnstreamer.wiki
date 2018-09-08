@@ -72,4 +72,32 @@ The buffer of ```other/tensors``` streams have multiple memory chunks. Each memo
 The detailed description of the file format is at [[Design External Save Format for other/tensor and other/tensors Stream for TypeFind]]
 
 
+
+# Flow Control
+
+## Timestamps
+
+## Synchronization with Mux and Merge
+
+### Timestamping rules
+
+### Leaky Queues
+
+### Future Work
+
+## Synchronization with Demux and Split
+
+
+
+## Synchronization with Aggregator
+
+Unlike mux and merge, aggregator merges tensors chronologically, not spatially.
+Moreover, unlike mux and merge, which merges entries into one entry, aggregator, depending on the properties, may divide or even simultaneously merge and divide entries. Thus, timestamping and synchronization may become much more complicated.
+
+### Timestamping rules
+
+### Leaky Queues
+
+
+
 WIP.
