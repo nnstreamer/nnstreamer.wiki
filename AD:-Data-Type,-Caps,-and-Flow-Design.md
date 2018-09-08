@@ -33,7 +33,21 @@ The buffer with offset 0 looks like the following with ```dim1=2, dim2=2, dim3=2
 | offset/type=uint8 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 | offset/type=uint16 | 0 | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 |
 
+Therefore, array in C corresponding to the buffer of a ```other/tensor``` becomes:
+```
+type buffer[dim4][dim3][dim2][dim1];
+```
 
+Note that in some context (such as properties of ```tensor_*``` plugins), dimensions are described in a colon-separated string that allows omitting unused dimensions:
+```
+dim1:dim2:dim3:dim4
+```
+If rank = 2 (dim3 = 1 and dim4 = 1), then, it can be expressed as well as:
+```
+dim1:dim2
+```
+
+Note that colon-separated expression has the opposite order to the C-array type expression.
 
 ## other/tensors
 
