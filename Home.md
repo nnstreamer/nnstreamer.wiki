@@ -8,4 +8,4 @@ Welcome to the nnstreamer wiki!
 
 [[Design External Save Format for other/tensor and other/tensors Stream for TypeFind]]
 
-[[Coding Style & Rule]]
+[[Guide for Contributor: Coding Convention & Hints]]
