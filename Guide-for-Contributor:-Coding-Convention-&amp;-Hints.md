@@ -6,8 +6,13 @@ Note that coding convention is included in [How to Contribute](https://github.co
 
 # Source Code Locations
 
-## ```Documentation```
-```common```
+### ```/Documentation/```
+
+Obviously, this is where documentation files are located except for some ```README.md``` files of their corresponding source directories and few in-root documentations.
+
+### ```/common/```
+
+
 ```debian```
 ```gst```
 ```include```
