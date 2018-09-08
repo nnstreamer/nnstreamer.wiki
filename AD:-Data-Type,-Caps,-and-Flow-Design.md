@@ -8,7 +8,7 @@ All NNStreamer's GStreamer data types as pad capabilities (```other/tensor*```) 
 
 ## other/tensor
 
-(WIP. Need to verify specifics)
+(@TODO: Need to verify specifics)
 
 The GST pad capability has the following structure:
 ```
@@ -54,10 +54,25 @@ Be careful! Colon-separated tensor dimension expression has the opposite order t
 ```other/tensors``` is defined to have multiple instances of ```other/tensor``` in a buffer of a single stream path. Compared to having multiple streams (thus multiple pads) with ```other/tensor``` that goes to or comes from a single element, having a single stream with ```other/tensors``` has the following advantages:
 
 - ```tensor_filter```, which is the main engine to communicate deep neural network frameworks and models, becomes simple and robust. With neural network models requiring multiple input tensors, if the input tensor streams are not fully synchronized, we need to somehow synchronize them and provide all input tensors at the same time to the model. Hereby, being fully synchronized means that the streams should provide new data simultaneously, which requires to have the exactly same framerate and timing, which is mostly impossible. With ```other/tensors``` and single input and output streams for ```tensor_filter```, we can delegate the responsibilities of synchronization to GStreamer and its basic plugins, who are extremely good at such tasks.
-- 
+- During transmissions on a stream pipeline, passing through various stream filters, we can guarantee that the same set of input tensors are being processed without the worries of synchronizations after the point of merging or muxing.
+
+The GStreamer pad capability of ```other/tensors``` is as follows:
+```
+other/tensors
+    ...
+```
+@TODO Write description!
+
+The buffer of ```other/tensors``` streams have multiple memory chunks. Each memory chunk represents one single tensor in the buffer format of ```other/tensor```. With default configurations of Gstreamer 1.0, the maximum allowed number of memory chunks in a buffer is **16**. Thus, with such configurations of Gstreamer 1.0, ```other/tensors``` may include up to **16** ```other/tensor```.
 
 
 ## other/tensorsave
+
+```other/tensorsave```, along with its ```typefind``` definition, is defined to enable to save ```other/tensors``` streams as files and load such files are ```other/tensors``` stream. With the definitions of headers defined with ```other/tensorsave```, GStreamer can decode the given file and determine that the file belongs to ```other/tensorsave```.
+
+The detailed description of the file format is at https://github.com/nnsuite/nnstreamer/wiki/Design-External-Save-Format-for-other-tensor-and-other-tensors-Stream-for-TypeFind
+
+
 # Rules of stream w/ other/tensor*
 # Data semantics
 # Frames per buffer
