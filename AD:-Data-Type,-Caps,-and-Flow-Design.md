@@ -8,6 +8,31 @@ All NNStreamer's GStreamer data types as pad capabilities (```other/tensor*```) 
 
 ## other/tensor
 
+(WIP. Need to verify specifics)
+
+The GST pad capability has the following structure:
+```
+other/tensor
+    framerate: %u/%u   # We are still unsure how to handle framerate w/ filters.
+    rank: [1, 4]  # We are now discussing the fate of this. This may be removed with v0.0.2 release
+    dim1: %u
+    dim2: %u
+    dim3: %u
+    dim4: %u      # We support up to 4th dimensions only. Supporting higher arbitrary dimension is TBD item.
+    type: { uint8, int8, uint16, int16, uint32, int32, uint64, int64, float32, float64 }
+```
+
+The buffer with offset 0 looks like the following with ```type=uint8, dim1=2, dim2=3, dim3=4, dim4=5```:
+
+
+| dim4 | 0 |
+| dim3 | 0 |
+| dim2 | 0 |
+| dim1 | 0 |
+| ------ | -- |
+| offset | 0  |
+
+
 
 ## other/tensors
 ## other/tensorsave
