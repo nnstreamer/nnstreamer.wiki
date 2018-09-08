@@ -71,7 +71,7 @@ The buffer of ```other/tensors``` streams have multiple memory chunks. Each memo
 ```other/tensorsave```, along with its ```typefind``` definition, is defined to enable to save ```other/tensors``` streams as files and load such files are ```other/tensors``` stream. With the definitions of headers defined with ```other/tensorsave```, GStreamer can decode the given file and determine that the file belongs to ```other/tensorsave```.
 
 The detailed description of the file format is at https://github.com/nnsuite/nnstreamer/wiki/Design-External-Save-Format-for-other-tensor-and-other-tensors-Stream-for-TypeFind
-
+[[Design External Save Format for other/tensor and other/tensors Stream for TypeFind]]
 
 # Rules of stream w/ other/tensor*
 # Data semantics
