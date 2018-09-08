@@ -47,7 +47,7 @@ If rank = 2 (dim3 = 1 and dim4 = 1), then, it can be expressed as well as:
 dim1:dim2
 ```
 
-Note that colon-separated expression has the opposite order to the C-array type expression.
+Be careful! Colon-separated tensor dimension expression has the opposite order to the C-array type expression.
 
 ## other/tensors
 
