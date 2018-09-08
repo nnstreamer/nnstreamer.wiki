@@ -5,7 +5,6 @@ All NNStreamer's GStreamer data types as pad capabilities (```other/tensor*```) 
 1. In each buffer, there is only ONE frame. That is for each buffer, with the type of ```other/tensor```, there is only one instance of tensor for each buffer at any time. There cannot be multiple tensors in each buffer.
 2. The data types do not hold data semantics. Filters should NOT try to determine data semantics (e.g., is it a video?) dynamically based solely on the dimensions, framerates, or element types of the data types. However, if a filter has additional information available including property values from pipeline developers or users, a filter may determine data semantics. For example, ```tensor_decoder``` transforms ```other/tensor``` stream into ```video/x-raw``` or ```video/text``` depending on the property values.
 
-
 ## other/tensor
 
 (@TODO: Need to verify specifics)
@@ -71,10 +70,6 @@ The buffer of ```other/tensors``` streams have multiple memory chunks. Each memo
 ```other/tensorsave```, along with its ```typefind``` definition, is defined to enable to save ```other/tensors``` streams as files and load such files are ```other/tensors``` stream. With the definitions of headers defined with ```other/tensorsave```, GStreamer can decode the given file and determine that the file belongs to ```other/tensorsave```.
 
 The detailed description of the file format is at [[Design External Save Format for other/tensor and other/tensors Stream for TypeFind]]
-
-# Rules of stream w/ other/tensor*
-# Data semantics
-# Frames per buffer
 
 
 WIP.
