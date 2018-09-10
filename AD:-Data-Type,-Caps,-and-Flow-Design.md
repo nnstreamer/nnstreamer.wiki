@@ -7,18 +7,16 @@ All NNStreamer's GStreamer data types as pad capabilities (```other/tensor*```) 
 
 ## other/tensor
 
-(@TODO: Need to verify specifics)
-
 The GST pad capability has the following structure:
 ```
 other/tensor
-    framerate: %u/%u   # We are still unsure how to handle framerate w/ filters.
-    rank: [1, 4]  # We are now discussing the fate of this. This may be removed with v0.0.2 release
-    dim1: %u
-    dim2: %u
-    dim3: %u
-    dim4: %u      # We support up to 4th dimensions only. Supporting higher arbitrary dimension is TBD item.
-    type: { uint8, int8, uint16, int16, uint32, int32, uint64, int64, float32, float64 }
+    framerate: (fraction) [ 0/1, 2147483647/1 ]  # We are still unsure how to handle framerate w/ filters.
+    rank: (int) [1, 4]  # We are now discussing the fate of this. This may be removed with v0.0.2 release
+    dim1: (int) [1, 65535]
+    dim2: (int) [1, 65535]
+    dim3: (int) [1, 65535]
+    dim4: (int) [1, 65535]   # We support up to 4th dimensions only. Supporting higher arbitrary dimension is TBD item.
+    type: (string) { uint8, int8, uint16, int16, uint32, int32, uint64, int64, float32, float64 }
 ```
 
 The buffer with offset 0 looks like the following with ```dim1=2, dim2=2, dim3=2, dim4=2```:
@@ -58,9 +56,19 @@ Be careful! Colon-separated tensor dimension expression has the opposite order t
 The GStreamer pad capability of ```other/tensors``` is as follows:
 ```
 other/tensors
-    ...
+    rank = (int) [1, 4] # To Be Removed or updated to have multiple rank values
+    num_tensors = (int) [1, 65535]  # To be updated (it must be [1, GST_MAX_MEMCHUNK_PER_BUFFER] !)
+    framerate = (fraction) [0/1, 2147483647/1]
+    types = (string) Typestrings
+    dimensions = (string) Dimensions
+
+Typestrings = (string) Typestring
+            | (string) TypeString, TypeStrings
+Typestring = (string) { float32, float64, int64, uint64, int32, uint32, int16, uint16, int8, uint8 }
+Dimensions = (string) Dimension
+           | (string) Dimension, Dimensions
+Dimension = (string) [1-65535]:[1-65535]:[1-65535]:[1-65535]
 ```
-@TODO Write description!
 
 The buffer of ```other/tensors``` streams have multiple memory chunks. Each memory chunk represents one single tensor in the buffer format of ```other/tensor```. With default configurations of Gstreamer 1.0, the maximum allowed number of memory chunks in a buffer is **16**. Thus, with such configurations of Gstreamer 1.0, ```other/tensors``` may include up to **16** ```other/tensor```.
 
