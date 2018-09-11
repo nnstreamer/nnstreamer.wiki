@@ -11,7 +11,6 @@ The GST pad capability has the following structure:
 ```
 other/tensor
     framerate: (fraction) [ 0/1, 2147483647/1 ]  # We are still unsure how to handle framerate w/ filters.
-    rank: (int) [1, 4]  # We are now discussing the fate of this. This may be removed with v0.0.2 release
     dim1: (int) [1, 65535]
     dim2: (int) [1, 65535]
     dim3: (int) [1, 65535]
@@ -56,7 +55,6 @@ Be careful! Colon-separated tensor dimension expression has the opposite order t
 The GStreamer pad capability of ```other/tensors``` is as follows:
 ```
 other/tensors
-    rank = (int) [1, 4] # To Be Removed or updated to have multiple rank values
     num_tensors = (int) [1, 65535]  # To be updated (it must be [1, GST_MAX_MEMCHUNK_PER_BUFFER] !)
     framerate = (fraction) [0/1, 2147483647/1]
     types = (string) Typestrings
