@@ -28,6 +28,18 @@ $ make install    # Install nnstreamer plugin libraries into $NNST_ROOT/lib
 $ cd ..
 ```
 
+- Set-up testing environment
+```bash
+$ mkdir bin
+$ cp build/nnstreamer_example/example_filter/nnstreamer_example_filter bin/
+$ cp nnstreamer_example_filter/example_filter/nnstreamer_example_filter.py bin/
+$ cp build/nnstreamer_example/example_cam/nnstreamer_example_cam bin/
+$ cp build/nnstreamer_example/example_sink/nnstreamer_sink_example bin/
+$ cp build/nnstreamer_example/example_sink/nnstreamer_sink_example_play bin/
+$ rm -rf build
+$ cd bin    
+```
+
 ## Example : filter for image classification
 
 ```bash
