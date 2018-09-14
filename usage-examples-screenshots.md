@@ -39,6 +39,7 @@ $ mv ./bin $NNST_ROOT
 
 - Download tensorflow-lite model & labels.
 ```bash
+$ cd $NNST_ROOT/bin/ 
 $ mkdir tflite_model
 $ cd tflite_model
 $ wget https://github.com/nnsuite/testcases/raw/master/DeepLearningModels/tensorflow-lite/Mobilenet_1.0_224_quant/mobilenet_v1_1.0_224_quant.tflite
@@ -53,16 +54,16 @@ v4l2src -- tee -- textoverlay -- videoconvert -- ximagesink
             --- videoscale -- tensor_converter -- tensor_filter -- tensor_sink
 ```
 
-Displays video sink.
+Displays a video sink.
 
-1. 'tensor_filter' for image recognition. (classification with 224x224 image).
-2. 'tensor_sink' updates recognition result to display in textoverlay.
+1. `tensor_filter` for image recognition. (classification with 224x224 image).
+2. `tensor_sink` updates recognition result to display in textoverlay.
 
 - Run example
 ```bash
 $ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_example_filter  # run C/C++ example
-$ ./nnstreamer_example_filter.py  # run python example
+$ ./nnstreamer_example_filter.py  # run Python example
 ```
 
 - Screenshot
