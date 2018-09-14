@@ -15,5 +15,11 @@
         - after v0.0.2: tensorflow, caffe/caffe2, ...
     B. User's custom binaries (.so files) should be able to be treated as yet another neural network models assuming that it has implemented some APIs we have defined.
         - v0.0.1: tensor_filter:custom
+5. The output can be retrieved by:
+    A. memcpy-less shared memory operation at SINK element. (implemented as ```tensor_sink``` since v0.0.1)
+    B. ROS Topic Publish (v0.0.3 target. probable as ```tensor_ros_sink```)
+    C. GStreamer probing (v0.0.3+ target)
+    D. gstreamer off-the-shelf sink plugins via tensor-to-media conversions (implemented as ```tensor_decoder```. Partially implemented at v0.0.1 and v0.0.3.)
+
     
 WIP. Many More Coming!
