@@ -40,6 +40,14 @@ $ rm -rf build
 $ cd bin    
 ```
 
+- Download tensorflow-lite model file and labels.
+```bash
+$ mkdir tflite_model
+$ cd tflite_model
+$ wget https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite/Mobilenet_1.0_224_quant/mobilenet_v1_1.0_224_quant.tflite
+$ wget https://raw.githubusercontent.com/nnsuite/testcases/master/DeepLearningModels/tensorflow-lite/Mobilenet_1.0_224_quant/labels.txt
+$ cd ..
+```
 ## Example : filter for image classification
 
 ```bash
