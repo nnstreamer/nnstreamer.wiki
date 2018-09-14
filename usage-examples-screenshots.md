@@ -30,7 +30,7 @@ $ cd ..
 
 ## Example : filter for image classification
 
-```
+```bash
 v4l2src -- tee -- textoverlay -- videoconvert -- ximagesink
             |
             --- videoscale -- tensor_converter -- tensor_filter -- tensor_sink
@@ -45,7 +45,7 @@ Displays video sink.
 2. 'tensor_sink' updates recognition result to display in textoverlay.
 
 - Run example
-```
+```bash
 $ cd build/nnstreamer_example/example_filter
 $ mkdir tflite_model
 # cd tflite_model
@@ -78,7 +78,7 @@ Displays two video sinks,
 In pipeline, converter-decoder passes video frame.
 
 - Run example
-```
+```bash
 $ cd build/nnstreamer_example/example_cam
 $ ./nnstreamer_example_cam
 ```
@@ -93,21 +93,21 @@ Two simple examples to use tensor sink.
 
 #### 1. 100 buffers passed to tensor sink
 
-```
+```bash
 videotestsrc -- tensor_converter -- tensor_sink
 ```
 
 Displays nothing, this sample code shows how to get buffer from tensor sink.
 
 - Run example
-```
+```bash
 $ cd build/nnstreamer_example/example_sink
 $ ./nnstreamer_sink_example
 ```
 
 #### 2. launch two pipelines
 
-```
+```bash
 videotestsrc -- tensor_converter -- tensor_sink
 [push buffer from tensor_sink to appsrc]
 appsrc -- tensordec -- videoconvert -- ximagesink
@@ -118,7 +118,7 @@ Displays video sink.
 Tensor sink receives buffer and pushes it into appsrc in 2nd pipeline.
 
 - Run example
-```
+```bash
 $ cd build/nnstreamer_example/example_sink
 $ ./nnstreamer_sink_example_play
 ```
