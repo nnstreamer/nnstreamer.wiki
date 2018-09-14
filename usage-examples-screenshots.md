@@ -90,7 +90,6 @@ In pipeline, converter-decoder passes video frame.
 
 - Run example
 ```bash
-$ cd build/nnstreamer_example/example_cam
 $ ./nnstreamer_example_cam
 ```
 
@@ -112,7 +111,6 @@ Displays nothing, this sample code shows how to get buffer from tensor sink.
 
 - Run example
 ```bash
-$ cd build/nnstreamer_example/example_sink
 $ ./nnstreamer_sink_example
 ```
 
@@ -130,6 +128,5 @@ Tensor sink receives buffer and pushes it into appsrc in 2nd pipeline.
 
 - Run example
 ```bash
-$ cd build/nnstreamer_example/example_sink
 $ ./nnstreamer_sink_example_play
 ```
