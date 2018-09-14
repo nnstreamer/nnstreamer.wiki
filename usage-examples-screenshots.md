@@ -1,8 +1,7 @@
 # How to run examples
 
-## Build examples (Ubuntu)
-
-See [Getting started](https://github.com/nnsuite/nnstreamer/blob/tizen/Documentation/getting-started.md) : **Approach 2.** Build with Cmake
+## Build examples (Ubuntu 16.04)
+* https://github.com/nnsuite/nnstreamer/blob/tizen/Documentation/getting-started.md
 
 - Build source code
 ```bash
