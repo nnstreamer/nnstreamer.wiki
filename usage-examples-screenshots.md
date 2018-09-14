@@ -56,9 +56,6 @@ v4l2src -- tee -- textoverlay -- videoconvert -- ximagesink
             --- videoscale -- tensor_converter -- tensor_filter -- tensor_sink
 ```
 
-NNStreamer example for image recognition.
-- Download tflite model 'Mobilenet_1.0_224_quant' from [Here](https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite)
-
 Displays video sink.
 
 1. 'tensor_filter' for image recognition. (classification with 224x224 image).
