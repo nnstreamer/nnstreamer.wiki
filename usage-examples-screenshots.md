@@ -2,8 +2,6 @@
 
 ## Build examples (Ubuntu)
 
-Use Cmake.
-
 See [Getting started](https://github.com/nnsuite/nnstreamer/blob/tizen/Documentation/getting-started.md) : **Approach 2.** Build with Cmake
 
 - Build example (set your path for NNST_ROOT, then gst plugin path is ```$NNST_ROOT/lib```)
@@ -17,14 +15,14 @@ $ export NNST_ROOT=$HOME/nnstreamer  # set your own path to install libs and hea
 $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
 $ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib
 
-$ cd workspace/nnstreamer   # move to nnstreamer directory (git cloned)
+$ git clone https://github.com/nnsuite/nnstreamer.git nnstreamer.git
+$ cd nnstreamer.git
 $ mkdir -p build  # We recommend to build in a "build" directory
 $ cd build
-$ rm -rf *        # Ensure the build directory is empty
 $ cmake -DCMAKE_INSTALL_PREFIX=${NNST_ROOT} \
     -DINCLUDE_INSTALL_DIR=${NNST_ROOT}/include \
     -DGST_INSTALL_DIR=${NNST_ROOT}/lib ..
-$ make install    # Install nnstreamer plugin libraries into $NNST_ROOT/lib
+$ make install
 $ cd ..
 ```
 
