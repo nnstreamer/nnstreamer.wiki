@@ -4,8 +4,7 @@
 
 See [Getting started](https://github.com/nnsuite/nnstreamer/blob/tizen/Documentation/getting-started.md) : **Approach 2.** Build with Cmake
 
-- Build example (set your path for NNST_ROOT, then gst plugin path is ```$NNST_ROOT/lib```)
-
+- Build source code
 ```bash
 $ sudo apt-get install python-gi python3-gi  # for python example
 $ sudo apt-get install python-gst-1.0 python3-gst-1.0
@@ -17,7 +16,7 @@ $ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib
 
 $ git clone https://github.com/nnsuite/nnstreamer.git nnstreamer.git
 $ cd nnstreamer.git
-$ mkdir -p build  # We recommend to build in a "build" directory
+$ mkdir -p build   
 $ cd build
 $ cmake -DCMAKE_INSTALL_PREFIX=${NNST_ROOT} \
     -DINCLUDE_INSTALL_DIR=${NNST_ROOT}/include \
@@ -28,6 +27,7 @@ $ cd ..
 
 - Set-up testing environment
 ```bash
+$ cd nnstreamer.git
 $ mkdir bin
 $ cp build/nnstreamer_example/example_filter/nnstreamer_example_filter bin/
 $ cp nnstreamer_example/example_filter/nnstreamer_example_filter.py bin/
@@ -35,10 +35,10 @@ $ cp build/nnstreamer_example/example_cam/nnstreamer_example_cam bin/
 $ cp build/nnstreamer_example/example_sink/nnstreamer_sink_example bin/
 $ cp build/nnstreamer_example/example_sink/nnstreamer_sink_example_play bin/
 $ rm -rf build
-$ cd bin    
+$ mv ./bin $NNST_ROOT   
 ```
 
-- Download tensorflow-lite model file and labels.
+- Download tensorflow-lite model & labels.
 ```bash
 $ mkdir tflite_model
 $ cd tflite_model
@@ -61,8 +61,9 @@ Displays video sink.
 
 - Run example
 ```bash
+$ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_example_filter  # run C/C++ example
-$ python nnstreamer_example_filter.py  # run python example
+$ ./nnstreamer_example_filter.py  # run python example
 ```
 
 - Screenshot
@@ -88,6 +89,7 @@ In pipeline, converter-decoder passes video frame.
 
 - Run example
 ```bash
+$ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_example_cam
 ```
 
@@ -109,6 +111,7 @@ Displays nothing, this sample code shows how to get buffer from tensor sink.
 
 - Run example
 ```bash
+$ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_sink_example
 ```
 
@@ -126,5 +129,6 @@ Tensor sink receives buffer and pushes it into appsrc in 2nd pipeline.
 
 - Run example
 ```bash
+$ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_sink_example_play
 ```
