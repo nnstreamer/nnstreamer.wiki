@@ -21,7 +21,7 @@ $ cd workspace/nnstreamer   # move to nnstreamer directory (git cloned)
 $ mkdir -p build  # We recommend to build in a "build" directory
 $ cd build
 $ rm -rf *        # Ensure the build directory is empty
-cmake -DCMAKE_INSTALL_PREFIX=${NNST_ROOT} \
+$ cmake -DCMAKE_INSTALL_PREFIX=${NNST_ROOT} \
     -DINCLUDE_INSTALL_DIR=${NNST_ROOT}/include \
     -DGST_INSTALL_DIR=${NNST_ROOT}/lib ..
 $ make install    # Install nnstreamer plugin libraries into $NNST_ROOT/lib
