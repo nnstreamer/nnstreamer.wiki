@@ -1,11 +1,13 @@
 # [tensor_converter](https://github.com/nnsuite/nnstreamer/blob/master/gst/tensor_converter/README.md)
 ### Input
+One sink pad of
 1. video/x-raw (RGB, BGRx, GRAY8)
     - It is recommended to have 4 x N for width.
 2. audio/x-raw
 3. text/x-raw **(WIP)**
 
 ### Output
+One source pad of
 1. other/tensor for video/x-raw
     - type = uint8
     - dimension = #colorbytes : width : height ( array[height][width][#colorbytes] ).
@@ -26,9 +28,11 @@
 
 # [tensor_filter](https://github.com/nnsuite/nnstreamer/blob/master/gst/tensor_filter/README.md)
 ### Input
+One sink pad of either
 1. other/tensor
 2. other/tensors **(WIP)**
 ### Output
+One source pad of either
 1. other/tensor
 2. other/tensors **(WIP)**
 ### Properties
@@ -62,6 +66,7 @@
 
 # [tensor_sink](https://github.com/nnsuite/nnstreamer/blob/master/gst/tensor_sink/README.md)
 ### Input
+One sink pad either of
 1. other/tensor
 2. other/tensors
 ### Output
@@ -76,9 +81,9 @@ N/A
     - Emit signal for new data, eos. (TRUE/FALSE) (@jaeyun-jung. Please elaborate.)
 # [tensor_transform](https://github.com/nnsuite/nnstreamer/blob/master/gst/tensor_transform/README.md)
 ### Input
-other/tensor
+1 x other/tensor
 ### Output
-other/tensor
+1 x other/tensor
 ### Properties
 - silent
     - TRUE (default): no debug print out.
@@ -104,9 +109,9 @@ other/tensor
             - ```A:B:C:D``` (@jijoongmoon: please elaborate)
 # [tensor_mux](https://github.com/nnsuite/nnstreamer/tree/master/gst/tensor_mux) (NO README)
 ### Input
-Request pads of other/tensor (up to 16 for default GST configurations)
+Request pads (up to 16 for default GST configuration) of other/tensor
 ### Output
-other/tensors (The number of tensor in tensors is determined by the number of sink pads)
+1 x other/tensors (The number of tensor in tensors is determined by the number of sink pads)
 ### Properties
 - silent
     - TRUE (default): no debug print out.
@@ -114,9 +119,9 @@ other/tensors (The number of tensor in tensors is determined by the number of si
 
 # [tensor_demux](https://github.com/nnsuite/nnstreamer/tree/master/gst/tensor_demux) (NO README)
 ### Input
-other/tensors
+1 x other/tensors
 ### Output
-Request pads of other/tensor. (The number of pads is determined by the number of tensor-s in tensors and tensorpick property)
+Request pads (up to 16) of other/tensor. (The number of pads is determined by the number of tensor-s in tensors and tensorpick property)
 ### Properties
 - silent
     - TRUE (default): no debug print out.
@@ -128,10 +133,20 @@ Request pads of other/tensor. (The number of pads is determined by the number of
 # tensor_merge
 **TBD**
 
-# tensor_split
+# [tensor_split](https://github.com/nnsuite/nnstreamer/tree/master/gst/tensor_split) (NO README)
 ### Input
+1 x other/tensor as always sink pad
 ### Output
+Request source pads of other/tensor. The number of pads is determined by the tensorseg property.
 ### Properties
+- silent
+    - TRUE (default): no debug print out.
+    - FALSE: a lot of debug print out
+- tensorseg
+    - Specifies how the given tensor is divided into multiple instances of tensor.
+    - Its format is comma (,) separated dimensions. Note that other characters ("," ";" "/") are supported as a separator as well. Dimensions are colon (:) separated numbers. Thus, the values look like this: ```1:100:100:2,1:100:100:1```, which separated ```1:100:100:3``` into ```1:100:100:2```(src0) and ```1:100:100:3```(src1)
+
+- tensorpick
 
 # tensor_aggregator
 ### Input
