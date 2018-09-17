@@ -106,15 +106,24 @@ other/tensor
 ### Input
 Request pads of other/tensor (up to 16 for default GST configurations)
 ### Output
-other/tensors
+other/tensors (The number of tensor in tensors is determined by the number of sink pads)
 ### Properties
+- silent
+    - TRUE (default): no debug print out.
+    - FALSE: a lot of debug print out
 
 # [tensor_demux](https://github.com/nnsuite/nnstreamer/tree/master/gst/tensor_demux) (NO README)
 ### Input
 other/tensors
 ### Output
-Request pads of other/tensor
+Request pads of other/tensor. (The number of pads is determined by the number of tensor-s in tensors and tensorpick property)
 ### Properties
+- silent
+    - TRUE (default): no debug print out.
+    - FALSE: a lot of debug print out
+- tensorpick
+    - Specify which tensor-s to be chosen and sent via source pads.
+    - Users may specify the list of tensors with comma(,) separated string: e.g., "tensorpick=0,1,4"
 
 # tensor_merge
 **TBD**
