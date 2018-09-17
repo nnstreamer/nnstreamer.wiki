@@ -2,4 +2,4 @@
 
 # Design
 
-All nnstreamer plugins are gstreamer plugins. The inter-plugin data types are defined in [AD: Data Type, Caps, and Flow Design]
+All nnstreamer plugins are gstreamer plugins. The inter-plugin data types are defined in [[AD: Data Type, Caps, and Flow Design]]
