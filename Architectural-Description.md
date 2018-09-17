@@ -11,4 +11,3 @@
 
 [[AD: Input/Output/Properties of All Elements]]
 
-[[AD: Plugin Cheat Sheet]]
