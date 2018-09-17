@@ -16,7 +16,7 @@
         - FPB > 1 means that there will be multiple samples for each instance of tensor.
 3. other/tensor for text/x-raw. **(WIP)**
 
-### Property
+### Properties
 - silent
     - TRUE (default): no debug print out.
     - FALSE: a lot of debug print out
@@ -31,7 +31,7 @@
 ### Output
 1. other/tensor
 2. other/tensors **(WIP)**
-### Property
+### Properties
 - silent
     - TRUE (default): no debug print out.
     - FALSE: a lot of debug print out
@@ -59,29 +59,84 @@
     - If this is specified, it may act as "assert" so that you can ensure the dimensions of output tensors. Or, it may - custom
     - If there is any additional properties to be supplied to the framework, you may specify such with ```custom``` property.
     - Note that the property value of ```custom``` is directly forwarded to the corresponding ```.so``` model.
-# tensor_sink
 
-# tensor_transform
+# [tensor_sink](https://github.com/nnsuite/nnstreamer/blob/master/gst/tensor_sink/README.md)
+### Input
+1. other/tensor
+2. other/tensors
+### Output
+N/A
+### Properties
+- silent
+    - TRUE (default): no debug print out.
+    - FALSE: a lot of debug print out
+- signal-rate
+    - Number of data signal per second. 0: unlimited. max 500.  (@jaeyun-jung. Please elaborate.)
+- emit-signal
+    - Emit signal for new data, eos. (TRUE/FALSE) (@jaeyun-jung. Please elaborate.)
+# [tensor_transform](https://github.com/nnsuite/nnstreamer/blob/master/gst/tensor_transform/README.md)
+### Input
+other/tensor
+### Output
+other/tensor
+### Properties
+- silent
+    - TRUE (default): no debug print out.
+    - FALSE: a lot of debug print out
+- mode
+    - The mode to operate.
+        - dimchg: Change dimensions
+        - typecast: Convert element types of a tensor
+        - arithmetic: Apply arithmetic operations to the elements of a tensor
+        - transpose: Transpose the dimensions of a tensor
+- option
+    - Additional operations for the operating mode.
+    - For the following modes, "option" is supposed to have:
+        - ```mode = dimchg```, How to change the dimension, which rank is going to be inserted to where.
+            - E.g., ```mode=dimchg,option=0:2``` will do ```[H][W][C] ==> [C][H][W]```, which is equivalent to ```C:W:H ==> W:H:C```.
+            - @jijoongmoon has reported that this is not reliable. He will later report with the failng cases.
+        - ```mode = typecast```, The target type. ```uint8, int8, ...```
+            - @hello-ahn If you need additional operations for type-casting, you may add additional options.
+            - E.g., "option=float,normalize1bp" to do uint8/0 --> -1.0 / uint8/255 --> +1.0 / ...
+        - ```mode = arithmetic```, The operators to be applied.
+            - ```add:N```, ```mul:N```. N is the operand.
+        - ```mode = transpose```, The dimension values for transpose
+            - ```A:B:C:D``` (@jijoongmoon: please elaborate)
+# [tensor_mux](https://github.com/nnsuite/nnstreamer/tree/master/gst/tensor_mux) (NO README)
+### Input
+Request pads of other/tensor (up to 16 for default GST configurations)
+### Output
+other/tensors
+### Properties
 
-# tensor_mux
-
-# tensor_demux
-TBD
+# [tensor_demux](https://github.com/nnsuite/nnstreamer/tree/master/gst/tensor_demux) (NO README)
+### Input
+other/tensors
+### Output
+Request pads of other/tensor
+### Properties
 
 # tensor_merge
+**TBD**
 
 # tensor_split
+### Input
+### Output
+### Properties
 
 # tensor_aggregator
+### Input
+### Output
+### Properties
 
 # tensor_load
-TBD
+**TBD**
 
 # tensor_save
-TBD
+**TBD**
 
 # tensor_source
-TBD
+**TBD**
 
 # tensor_ros_sink
-TBD
+**TBD**
