@@ -22,4 +22,4 @@ Element-to-Queue / Queue-to-element stream data transmission included. (yes.. qu
 
 
 
-WIP. Many More Coming!
+If you want to suggest additional requirements or refine the requirements, please raise an issue.
