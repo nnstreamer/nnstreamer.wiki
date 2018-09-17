@@ -119,8 +119,9 @@ $ ./nnstreamer_sink_example
 
 ```bash
 videotestsrc -- tensor_converter -- tensor_sink
+                                                appsrc -- tensordec -- videoconvert -- ximagesink
 [push buffer from tensor_sink to appsrc]
-appsrc -- tensordec -- videoconvert -- ximagesink
+
 ```
 
 Displays video sink.
