@@ -22,4 +22,4 @@
     D. gstreamer off-the-shelf sink plugins via tensor-to-media conversions (implemented as ```tensor_decoder```. Partially implemented at v0.0.1 and v0.0.3.)
 
     
-WIP. Many More Coming!
+If you want to suggest additional requirements or refine the requirements, please raise an issue.
