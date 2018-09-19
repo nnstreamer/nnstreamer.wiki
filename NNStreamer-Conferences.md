@@ -1,5 +1,5 @@
 
-Prior to the NNStreamer Workshop in Seoul, Suwon, a small group met to discuss the further development of the NNStreamer neural-network work for the Gstreamer. This "mini-summit" covered a wide range of topics, but was driven by a straightforward set of goals: the continuing improvement of tensor capabilities in Linux/Tizen and the merging of the neural network patches into the mainline. 
+Prior to the NNStreamer Workshop, a small group of core cpntributors have met to discuss the further development of NNStreamer. This "mini-summit" covered a wide range of topics, but was driven by a straightforward set of goals: the continuing improvement of tensor handling capabilities in Linux/Tizen and the merging of the neural network patches into the mainline. 
 
 
 Past
