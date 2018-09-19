@@ -3,12 +3,12 @@ Prior to the NNStreamer Workshop in Seoul, Suwon, a small group met to discuss t
 
 
 Past
-* [[NNStreamer Mini Summit #1 Sep-18-2018]]
+* [[NNStreamer Mini Summit #1 Sep-18-2018]] (2018/9/18)
 
 Upcoming
 * GStreamer Conference 2018 Presentation
 * SOSCON 2018 Presentation
-* NNStreamer Mini Summit #2 Oct-??-2018
+* [[NNStreamer Mini Summit #2 Oct-2018]] (2018/10/?? Date TBD)
 
 Planning
 * NNStreamer Workshop, 2018 (Time and place TBD)
