@@ -6,7 +6,8 @@ Past
 * [[NNStreamer Mini Summit #1 Sep-18-2018]]
 
 Upcoming
-* Gstreamer Conference 2018 Presentation
+* GStreamer Conference 2018 Presentation
 
-Planned
+Planning
+* NNStreamer Workshop, 2018
 * To Be Added
