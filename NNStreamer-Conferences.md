@@ -12,6 +12,6 @@ Upcoming
 
 Planning
 * NNStreamer Workshop, 2018 (Time and place TBD)
-* LinuxCon/ELCE/LKF/...? (need volunteers from core contributors)
+* LinuxCon/ELCE/KLF/KCC/...? (need volunteers from core contributors)
 * Academic Conferences (talk / poster / paper)
 * To Be Added
