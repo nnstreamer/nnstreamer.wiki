@@ -1,6 +1,6 @@
 
 ## Sep-18-2018
-The participants were MyugJoo Ham, Jijoong Moon, Geunsik Lim, Sangjung Woo, Wook Song, Jaeyun Jung, Jinhyuck Park, Hyoungjoo Ahn, and Sewon Oh. Together they represented several companies working in the area of NNStreamer based on Gstreamer; they brought a lot of experience with customer needs to the table. The discussion was somewhat unstructured - no formal agenda existed - but a lot of useful topics were covered. 
+The participants were MyungJoo Ham, Jijoong Moon, Geunsik Lim, Sangjung Woo, Wook Song, Jaeyun Jung, Jinhyuck Park, Hyoungjoo Ahn, and Sewon Oh. Together they represented several companies working in the area of NNStreamer based on Gstreamer; they brought a lot of experience with customer needs to the table. The discussion was somewhat unstructured - no formal agenda existed - but a lot of useful topics were covered. 
 
 * Pictures:
 
