@@ -10,4 +10,4 @@ Welcome to the nnstreamer wiki!
 
 [[Guide for Contributor: Coding Convention & Hints]]
 
-[NNStreamer Mini summit](NNStreamer--Mini-summit)
+[[NNStreamer Conferences]]
