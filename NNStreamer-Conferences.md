@@ -1,5 +1,5 @@
 
-Prior to the NNStreamer Workshop, a small group of core cpntributors have met to discuss the further development of NNStreamer. This "mini-summit" covered a wide range of topics, but was driven by a straightforward set of goals: the continuing improvement of tensor handling capabilities in Linux/Tizen and the merging of the neural network patches into the mainline. 
+Prior to the NNStreamer Workshop, a small group of core contributors have met to discuss the further development of NNStreamer. This "mini-summit" covered a wide range of topics, but was driven by a straightforward set of goals: the continuing improvement of tensor handling capabilities in Linux/Tizen and the merging of the neural network patches into the mainline. 
 
 
 Past
