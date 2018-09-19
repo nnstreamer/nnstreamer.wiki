@@ -7,6 +7,7 @@ Past
 
 Upcoming
 * GStreamer Conference 2018 Presentation
+* SOSCON 2018 Presentation
 
 Planning
 * NNStreamer Workshop, 2018
