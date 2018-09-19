@@ -8,7 +8,10 @@ Past
 Upcoming
 * GStreamer Conference 2018 Presentation
 * SOSCON 2018 Presentation
+* NNStreamer Mini Summit #2 Oct-??-2018
 
 Planning
-* NNStreamer Workshop, 2018
+* NNStreamer Workshop, 2018 (Time and place TBD)
+* LinuxCon/ELCE/LKF/...? (need volunteers from core contributors)
+* Academic Conferences (talk / poster / paper)
 * To Be Added
