@@ -9,3 +9,5 @@ Welcome to the nnstreamer wiki!
 [[Design External Save Format for other/tensor and other/tensors Stream for TypeFind]]
 
 [[Guide for Contributor: Coding Convention & Hints]]
+
+[[NNStreamer Mini summit]]
