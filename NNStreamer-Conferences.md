@@ -9,10 +9,10 @@ Upcoming
 * GStreamer Conference 2018 Presentation [GStConf2018 NNStreamer](https://gstreamer.freedesktop.org/conference/2018/talks-and-speakers.html#nnstreamer-neural-networks-as-filters)
 * SOSCON 2018 Presentation [Soscon 2018](https://www.soscon.net/)
 * [[NNStreamer Mini Summit #2 Oct-2018]] (2018/10/?? Date TBD)
-* [[nnsuite workshop 18Q3 Oct-2018]] (2018/10/?? Date TBD)
+* [[nnsuite workshop 18Q4 Oct-2018]] (2018/10/?? Date TBD)
 
 Planning
-* NNStreamer Workshop, 2018 (Time and place TBD)
+* NNStreamer Workshop, 19Q1 (Time and place TBD)
 * LinuxCon/ELCE/KLF/KCC/...? (need volunteers from core contributors)
 * Academic Conferences (talk / poster / paper)
 * To Be Added
