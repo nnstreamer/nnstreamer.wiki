@@ -17,4 +17,5 @@ Planning
 * NNStreamer Workshop, 19Q1 (Time and place TBD)
 * LinuxCon/ELCE/KLF/KCC/...? (need volunteers from core contributors)
 * Academic Conferences (talk / poster / paper)
+    * USENIX ATC 2019
 * To Be Added
