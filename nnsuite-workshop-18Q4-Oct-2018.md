@@ -1,7 +1,12 @@
 Coordinator: @wooksong
+
 Participants: @nnstreamer + nnstreamer-app-developers
+
 Date/Time: TBD (doodle in progress)
+
 Place: TBD
+
+
 
 Topics
 * nnstreamer applications
