@@ -1,6 +1,7 @@
 ## Description
 This document is created for composing build environment about Tensorflow-lite at local PC rather than mobile device.
-The source codes are stored at [here](https://github.sec.samsung.net/hello-ahn/tflite-local) with MNIST tflite model.
+The source codes are stored at [here](https://github.com/testcases) with MNIST tflite model.
+If there are missing models, please contact @helloahn .
 
 ## Preparation
 we need ingredients likes below.
@@ -103,4 +104,3 @@ target_link_libraries( output
 
 ## For more information
 * [Tensorflow Lite API Document](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/contrib/lite/g3doc/apis.md)
-* [Sample Project Repository](https://github.sec.samsung.net/hello-ahn/tflite-local)

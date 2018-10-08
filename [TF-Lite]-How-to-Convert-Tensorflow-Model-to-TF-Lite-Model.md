@@ -77,6 +77,3 @@ append `http://localhost:8000/default.tar.gz` at the archive address
 ...
 ```
 
-## Test
-
-you can test the converted ssd model with the [toy example project](https://github.sec.samsung.net/hello-ahn/tflite-local/tree/ssd)
