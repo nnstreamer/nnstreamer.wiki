@@ -9,7 +9,7 @@ Upcoming
 * GStreamer Conference 2018 Presentation
 * SOSCON 2018 Presentation
 * [[NNStreamer Mini Summit #2 Oct-2018]] (2018/10/?? Date TBD)
-* [[nnstreamer + nns* workshop 18Q3 Oct-2018]] (2018/10/?? Date TBD)
+* [[nnsuite workshop 18Q3 Oct-2018]] (2018/10/?? Date TBD)
 
 Planning
 * NNStreamer Workshop, 2018 (Time and place TBD)
