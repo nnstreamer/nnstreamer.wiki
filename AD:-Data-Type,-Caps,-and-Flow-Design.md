@@ -55,7 +55,7 @@ Be careful! Colon-separated tensor dimension expression has the opposite order t
 The GStreamer pad capability of ```other/tensors``` is as follows:
 ```
 other/tensors
-    num_tensors = (int) [1, 65535]  # To be updated (it must be [1, GST_MAX_MEMCHUNK_PER_BUFFER] !)
+    num_tensors = (int) [1, 16]  # GST_MAX_MEMCHUNK_PER_BUFFER
     framerate = (fraction) [0/1, 2147483647/1]
     types = (string) Typestrings
     dimensions = (string) Dimensions
