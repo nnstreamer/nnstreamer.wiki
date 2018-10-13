@@ -20,6 +20,7 @@ $ cd build
 $ cmake -DCMAKE_INSTALL_PREFIX=${NNST_ROOT} \
     -DINCLUDE_INSTALL_DIR=${NNST_ROOT}/include \
     -DGST_INSTALL_DIR=${NNST_ROOT}/lib ..
+$ make
 $ make install
 $ cd ..
 ```
