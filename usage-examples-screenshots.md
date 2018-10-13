@@ -162,7 +162,7 @@ $ ./nnstreamer_sink_example
 
 #### 2. launch two pipelines
 
-```bash
+```
 videotestsrc -- tensor_converter -- tensor_sink
                                                 appsrc -- tensordec -- videoconvert -- ximagesink
 [push buffer from tensor_sink to appsrc]
