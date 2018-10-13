@@ -10,6 +10,8 @@ $ sudo apt-get update
 $ sudo apt-get install nnstreamer
 ```
 
+As of 2018/10/13, we support 16.04 and 18.04
+
 ## Build examples (Ubuntu 16.04)
 * https://github.com/nnsuite/nnstreamer/blob/tizen/Documentation/getting-started.md
 
