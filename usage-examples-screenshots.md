@@ -64,7 +64,7 @@ $ cd ..
 
 # Usage Examples
 
-## Example : camera live-view image classification. w/ gst-launch
+## Example : camera live-view image classification. w/ gst-launch, decoded by tensor_decoder
 
 ```bash
 $ EXPORT GST_PLUGIN_PATH=${NNSTREAMER_SO_LOCATION}
@@ -90,7 +90,7 @@ The stream pipeline in this example is:
 The same stream pipeline implementation with C-API is at ```/nnstreamer_example/example_decoder_image_labelling/```
 
 
-## Example : filter for image classification
+## Example : camera live-view image classification, decoded by user application.
 
 ```bash
 v4l2src -- tee -- textoverlay -- videoconvert -- ximagesink
@@ -176,12 +176,4 @@ Tensor sink receives buffer and pushes it into appsrc in 2nd pipeline.
 ```bash
 $ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_sink_example_play
-```
-
-
-
-Execute image recognition and display the result embedded in the video.
-You need to have .tflite and label files.
-```bash
-$ gst-launch-1.0 textoverlay name=overlay font-desc="Sans, 26" ! videoconvert ! ximagesink name=img_test    v4l2src name=cam_src ! videoscale ! video/x-raw,width=640,height=480,format=RGB ! tee name=t_raw   t_raw. ! queue ! overlay.video_sink    t_raw. ! queue ! videoscale ! video/x-raw,width=224,height=224 ! tensor_converter ! tensor_filter framework=tensorflow-lite model=tflite_model/mobilenet_v1_1.0_224_quant.tflite ! tensor_decoder output-type=2 mode=image_labeling mode-option-1=tflite_model/labels.txt  ! overlay.text_sink
 ```
