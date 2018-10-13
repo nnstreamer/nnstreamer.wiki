@@ -1,5 +1,15 @@
 # How to run examples
 
+## Use PPA
+
+If you don't mind building binaries, you can directly download from PPA with daily releases:
+
+```bash
+$ sudo add-apt-repository ppa:nnstreamer/ppa
+$ sudo apt-get update
+$ sudo apt-get install nnstreamer
+```
+
 ## Build examples (Ubuntu 16.04)
 * https://github.com/nnsuite/nnstreamer/blob/tizen/Documentation/getting-started.md
 
