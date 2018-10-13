@@ -122,6 +122,3 @@ In general, tensor_* chooses the most recent timestamp when there are multiple c
 
 
 
-
-
-WIP.
