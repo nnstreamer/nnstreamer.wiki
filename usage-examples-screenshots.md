@@ -78,6 +78,9 @@ The stream pipeline in this example is:
                                       +- [ queue ] --------------------------------------------------------------------------------------+
 ```
 
+The same stream pipeline implementation with C-API is at ```/nnstreamer_example/example_decoder_image_labelling/```
+
+
 ## Example : filter for image classification
 
 ```bash
