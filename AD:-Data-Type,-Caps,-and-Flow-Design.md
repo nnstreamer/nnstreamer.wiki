@@ -100,10 +100,16 @@ In principle and by default,
 
 ### Leaky Queues
 
+In some usage cases, we may need to drop frames from a queue. With the timestamp values of frames, a queue may drop frames with different policies according to GStreamer applications. Such policies include:
+
+* Drop more recent frames, keep older frames
+* Drop older frames, keep newer frames
+
+Note that in the case of many multi-modal neural networks, mux/merge elements are supposed to drop any older frames with incoming frames in the incoming (sink pad) queue.
 
 ## Synchronization of frames in source pads with Demux and Split
 
-
+This is an obvious case. The timestamp is copied to all source pads from the sink pads. We do not preserve original timestamps in Merge or Mux; thus, the processed timestamp after Mux or Merge will only be applied.
 
 ## Synchronization with Aggregator
 
@@ -112,7 +118,9 @@ Moreover, unlike mux and merge, which merges entries into one entry, aggregator,
 
 ### Timestamping rules
 
-### Leaky Queues
+In general, tensor_* chooses the most recent timestamp when there are multiple candidates. For example, if we are merging/muxing/aggregating two frames from sinkpads, ```T``` and ```T+a```, where ```a > 0```, the source pads are supposed to have ```T+a```.
+
+
 
 
 
