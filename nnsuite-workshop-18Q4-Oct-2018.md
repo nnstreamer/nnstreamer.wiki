@@ -2,9 +2,9 @@ Coordinator: @wooksong
 
 Participants: @nnstreamer + nnstreamer-app-developers
 
-Date/Time: TBD (doodle in progress)
+Date/Time: 2018/10/18
 
-Place: TBD
+Place: Yangjae, Seoul
 
 
 
