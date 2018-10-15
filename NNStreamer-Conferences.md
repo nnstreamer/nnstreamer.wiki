@@ -11,7 +11,7 @@ Upcoming
 * SOSCON 2018 Presentation [Soscon 2018](https://www.soscon.net/)
     * Reuse GStConf 2018 Materials
 * [[nnsuite workshop 18Q4 Oct-2018]] (2018/10/18, Seoul)
-* [[NNStreamer Mini Summit #3 Nov-2018]] (Date TBD)
+* [[NNStreamer Mini Summit #2 Nov-2018]] (Date TBD)
 
 Planning
 * NNStreamer Workshop, 19Q1 (Time and place TBD)
