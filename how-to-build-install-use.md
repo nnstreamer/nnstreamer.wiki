@@ -5,3 +5,5 @@
 [[CLI usage examples]]
 
 [PPA for nnstreamer & its related modules](https://github.com/nnsuite/nnstreamer/wiki/PPA-for-nnstreamer-&-its-related-modules)
+
+[[Using nnstreamer in Android]]
