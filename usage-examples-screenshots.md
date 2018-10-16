@@ -122,9 +122,9 @@ $ ./nnstreamer_example_filter.py  # run Python example
 ## Example : video mixer with NNStreamer plug-in
 
 ```
-v4l2src -- tee ------------------------------------------ videomixer -- videoconvert -- ximagesink (Mixed)
-            |                                                 |
-            --- tensor_converter -- tensordec -- videoscale ---
+v4l2src -- tee --------------------------------------------- videomixer -- videoconvert -- ximagesink (Mixed)
+            |                                                      |
+            --- tensor_converter -- tensor_decoder -- videoscale ---
             |
             --- videoconvert -- ximagesink (Original)
 ```
@@ -168,7 +168,7 @@ $ ./nnstreamer_sink_example
 
 ```
 videotestsrc -- tensor_converter -- tensor_sink
-                                                appsrc -- tensordec -- videoconvert -- ximagesink
+                                                appsrc -- tensor_decoder -- videoconvert -- ximagesink
 [push buffer from tensor_sink to appsrc]
 
 ```
