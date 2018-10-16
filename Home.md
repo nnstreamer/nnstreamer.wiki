@@ -11,3 +11,5 @@ Welcome to the nnstreamer wiki!
 [[Guide for Contributor: Coding Convention & Hints]]
 
 [[NNStreamer Conferences]]
+
+[[Release Notes]]
