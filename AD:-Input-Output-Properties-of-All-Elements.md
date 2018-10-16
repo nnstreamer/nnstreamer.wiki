@@ -13,9 +13,9 @@ One source pad of
     - dimension = #colorbytes : width : height ( array[height][width][#colorbytes] ).
 2. other/tensor for audio/x-raw
     - type = uint8/int8/uint16/int16 depending on incoming media stream
-    - dimension = #channels : #frame-per-bufer ( array[#FPB][#Ch] ).
-        - Frame-per-buffer (FPB) is the property value, whose default is 1.
-        - FPB > 1 means that there will be multiple samples for each instance of tensor.
+    - dimension = #channels : #frames-per-tensor ( array[#FPT][#Ch] ).
+        - Frames-per-tensor (FPT) is the property value, whose default is 1.
+        - FPT > 1 means that there will be multiple samples for each instance of tensor.
 3. other/tensor for text/x-raw. **(WIP)**
 
 ### Properties
@@ -23,7 +23,7 @@ One source pad of
     - TRUE (default): no debug print out.
     - FALSE: a lot of debug print out
 - frames-per-tensor
-    - FPB value. The default value is 1.
+    - FPT value. The default value is 1.
     - It is possible to set it 2 or larger for video/x-raw as well. (Need to verify: @jaeyun-jung )
 
 # [tensor_filter](https://github.com/nnsuite/nnstreamer/blob/master/gst/tensor_filter/README.md)
@@ -76,9 +76,11 @@ N/A
     - TRUE (default): no debug print out.
     - FALSE: a lot of debug print out
 - signal-rate
-    - Number of data signal per second. 0: unlimited. max 500.  (@jaeyun-jung. Please elaborate.)
+    - The number of new data signals per second. 0: unlimited. max 500. (Default value is 0.)
+    - If signal-rate is larger than 0, tensor_sink will calculate the time to emit a signal with this value.
 - emit-signal
-    - Emit signal for new data, eos. (TRUE/FALSE) (@jaeyun-jung. Please elaborate.)
+    - The flag to emit the signals for new data, stream start, and eos. (TRUE/FALSE, default TRUE)
+
 # [tensor_transform](https://github.com/nnsuite/nnstreamer/blob/master/gst/tensor_transform/README.md)
 ### Input
 1 x other/tensor
@@ -148,10 +150,27 @@ Request source pads of other/tensor. The number of pads is determined by the ten
 
 - tensorpick
 
-# tensor_aggregator
+# [tensor_aggregator](https://github.com/nnsuite/nnstreamer/blob/master/gst/tensor_aggregator/README.md)
 ### Input
+1 x other/tensor
 ### Output
+1 x other/tensor
 ### Properties
+- silent
+    - TRUE (default): no debug print out.
+    - FALSE: a lot of debug print out
+- frames-in
+    - The number of frames in incoming buffer. (Default value is 1.)
+- frames-out
+    - The number of frames in outgoing buffer. (Default value is 1.)
+- frames-flush
+    - The number of frames to flush. (Default value is 0.)
+    - If set 0 (default value), all outgoing frames will be flushed.
+- frames-dim
+    - The dimension index of frames in tensor.
+    - tensor_aggregator will change the dimension of outgoing tensor with this value.
+- concat
+    - The flag to concatenate output buffer with the axis ```frames-dim```. (TRUE/FALSE, default TRUE)
 
 # tensor_load
 **TBD**
