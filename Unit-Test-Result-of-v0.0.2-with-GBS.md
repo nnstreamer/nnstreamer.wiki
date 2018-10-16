@@ -2,7 +2,7 @@
 - Unit Test / Gtest NNStreamer Test Cases: 42/42 Passed
 - Unit Test / GSTLaunch based Test Cases: 199/199 Passed
 
-
+Total: 256 of 256 Cases Passed.
 
 
 ```
