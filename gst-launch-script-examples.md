@@ -1,0 +1,94 @@
+gst-launch-1.0 -v -m --gst-debug=3 \
+v4l2src ! videoscale ! video/x-raw,width=640,height=480,format=RGB ! tee name=t_raw \
+textoverlay name=overlay font-desc=\"Sans, 24\" ! videoconvert ! ximagesink \
+t_raw. ! queue ! overlay.video_sink \
+t_raw. ! queue ! videoscale ! video/x-raw,width=224,height=224 ! tensor_converter ! \
+tensor_filter framework=tensorflow-lite model=./tflite_model/mobilenet_v1_1.0_224_quant.tflite ! \
+tensor_decoder output-type=2 mode=image_labeling mode-option-1=./tflite_model/labels.txt ! overlay.text_sink
+
+===============================================================================
+
+gst-launch-1.0 -v \
+videotestsrc pattern=1 ! video/x-raw-yuv,width=200,height=200 \
+    ! tee name=t \
+videomixer name=mix \
+      sink_0::xpos=0   sink_0::ypos=0    sink_0::zorder=0\
+      sink_1::xpos=100 sink_1::ypos=0    sink_1::zorder=1\
+      sink_2::xpos=200 sink_2::ypos=200  sink_2::zorder=2\
+      sink_3::xpos=0   sink_3::ypos=200  sink_3::zorder=3\
+    ! ffmpegcolorspace ! xvimagesink \
+videotestsrc pattern="black" ! video/x-raw-yuv,width=400,height=400 \
+    ! mix.sink_0 \
+t. ! queue ! mix.sink_1 \
+t. ! queue ! mix.sink_2 \
+t. ! queue ! mix.sink_3 
+
+
+gst-launch-1.0 --gst-plugin-path=/home/jyun/dev/lib \
+v4l2src name=cam_src ! \
+video/x-raw,width=640,height=480,format=RGB,framerate=\(fraction\)30/1 ! tee name=t_raw \
+videomixer name=mix \
+sink_0::xpos=0 sink_0::ypos=0 sink_0::zorder=0 sink_0::alpha=0.7 \
+sink_1::xpos=50 sink_1::ypos=50 sink_1::zorder=1 sink_1::alpha=0.5 ! \
+videoconvert ! xvimagesink \
+t_raw. ! queue ! tensor_converter ! tensordec ! tee name=t_tensor \
+t_raw. ! queue ! mix.sink_0 \
+t_tensor. ! queue ! mix.sink_1 \
+t_tensor. ! queue ! videoconvert ! xvimagesink
+
+videobox border-alpha=0 alpha=0.6 top=-20 left=-20 ! video/x-raw,width=160,height=120
+
+
+gst-launch-1.0 --gst-plugin-path=/home/jyun/dev/lib \
+v4l2src name=cam_src ! \
+video/x-raw,width=640,height=480,format=RGB,framerate=\(fraction\)30/1 ! tee name=t_raw \
+videomixer name=mix \
+sink_0::xpos=0 sink_0::ypos=0 sink_0::zorder=0 sink_0::alpha=0.7 \
+sink_1::xpos=50 sink_1::ypos=50 sink_1::zorder=1 sink_1::alpha=0.5 ! \
+videoconvert ! xvimagesink \
+t_raw. ! queue ! tensor_converter ! tensordec ! videoconvert ! xvimagesink \
+t_raw. ! queue ! mix.sink_0 \
+t_raw. ! queue ! tensor_converter ! tensordec ! mix.sink_1
+
+
+===============================================================================
+
+gst-launch-1.0 \
+  v4l2src name=cam_src ! \
+  video/x-raw,width=640,height=480,format=RGB,framerate=\(fraction\)15/1 ! \
+  videomixer name=mix sink_0::xpos=0 sink_0::ypos=0 sink_1::xpos=0 ! \
+  videoconvert ! xvimagesink \
+  videotestsrc ! \
+  video/x-raw,width=320,height=240,format=RGB,framerate=\(fraction\)15/1 ! mix.
+
+gst-launch-1.0 \
+  v4l2src name=cam_src ! \
+  videoconvert ! video/x-raw,width=640,height=480,format=RGB,framerate=\(fraction\)30/1 ! \
+  videobox border-alpha=0 top=0 left=0 ! \
+  videomixer name=mix sink_0::alpha=0.7 sink_1::alpha=0.5 ! \
+  videoconvert ! xvimagesink \
+  videotestsrc ! \
+  video/x-raw,format=RGB,framerate=\(fraction\)5/1,width=320,height=240 ! mix.
+
+
+v4l2src name=cam_src ! \
+videoconvert ! video/x-raw,width=640,height=480,format=RGB,framerate=\(fraction\)30/1 ! tee name=t ! \
+queue ! videoconvert ! videomixer name=mix ! xvimagesink \
+t. ! queue ! tensor_converter ! tensordec ! videoconvert ! mix.
+
+
+
+ gst-launch -e videomixer name=mix ! ffmpegcolorspace ! xvimagesink \
+   videotestsrc pattern=1 ! video/x-raw-yuv, framerate=5/1, width=320, height=180 ! videobox border-alpha=0 top=0 left=0 ! mix. \
+   videotestsrc pattern=15 ! video/x-raw-yuv, framerate=5/1, width=320, height=180 ! videobox border-alpha=0 top=0 left=-320 ! mix. \
+   videotestsrc pattern=13 ! video/x-raw-yuv, framerate=5/1, width=320, height=180 ! videobox border-alpha=0 top=-180 left=0 ! mix. \
+   videotestsrc pattern=0 ! video/x-raw-yuv, framerate=5/1, width=320, height=180 ! videobox border-alpha=0 top=-180 left=-320 ! mix. \
+   videotestsrc pattern=3 ! video/x-raw-yuv, framerate=5/1, width=640, height=360 ! mix.
+
+
+gst-launch-1.0 -v -m --gst-debug=3 \ 
+    videomixer name=mix sink_0::xpos=0 sink_0::ypos=0 sink_1::xpos=0 sink_1::ypos=0 !  videoconvert ! glvideosink sync=false \ 
+    filesrc location=bbb_sunflower_720p_24fps_equal.mp4 ! qtdemux name=demux \ 
+    demux.video_0 ! h264parse ! omxh264dec ! tee name=t \ 
+    t.src_0 ! queue ! mix.sink_0 \ 
+    t.src_1 ! queue ! mix.sink_1
