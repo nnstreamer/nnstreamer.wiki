@@ -72,7 +72,7 @@ $ cd ..
 ## Example : camera live-view image classification. w/ gst-launch, decoded by tensor_decoder
 
 ```bash
-$ EXPORT GST_PLUGIN_PATH=${NNSTREAMER_SO_LOCATION}
+$ export GST_PLUGIN_PATH=${NNSTREAMER_SO_LOCATION}
 $ ${NNSTREAMER_GIT_LOCATION}/common/getTestModels.sh
 $ gst-launch-1.0 textoverlay name=overlay font-desc="Sans, 26" ! \
     videoconvert ! ximagesink name=img_test \
