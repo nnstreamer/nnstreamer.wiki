@@ -1,3 +1,19 @@
+
+### Script of nnstreamer_example_filter
+
+* https://github.com/nnsuite/nnstreamer/blob/master/nnstreamer_example/example_filter/nnstreamer_example_filter.c
+
+gst-launch-1.0 -v -m --gst-debug=3 \
+v4l2src name=cam_src ! videoscale ! \
+video/x-raw,width=640,height=480,format=RGB ! tee name=t_raw \
+t_raw. ! queue ! textoverlay name=tensor_res font-desc="Sans, 24" ! \
+videoconvert ! ximagesink name=img_tensor \
+t_raw. ! queue ! videoscale ! video/x-raw,width=%d,height=%d ! tensor_converter ! \
+tensor_filter framework=tensorflow-lite model=%s ! \
+tensor_sink name=tensor_sink  width, height, g_app.tflite_info.model_path \
+
+
+### Script with tensorflow lite model (e.g., Mobilenet)
 gst-launch-1.0 -v -m --gst-debug=3 \
 v4l2src ! videoscale ! video/x-raw,width=640,height=480,format=RGB ! tee name=t_raw \
 textoverlay name=overlay font-desc=\"Sans, 24\" ! videoconvert ! ximagesink \
