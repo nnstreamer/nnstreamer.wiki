@@ -23,7 +23,8 @@ $ sudo apt-get install python-gi python3-gi  # for python example
 $ sudo apt-get install python-gst-1.0 python3-gst-1.0
 $ sudo apt-get install python-gst-1.0-dbg python3-gst-1.0-dbg
 
-$ export NNST_ROOT=$HOME/nnstreamer  # set your own path to install libs and header files
+# set your own path to install libs and header files
+$ export NNST_ROOT=$HOME/nnstreamer  
 $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
 $ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib
 
