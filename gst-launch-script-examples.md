@@ -34,7 +34,8 @@ tensor_filter framework=tensorflow-lite model=./tflite_model/mobilenet_v1_1.0_22
 tensor_sink name=tensor_sink  
 ```
 
-### Script of nnstreamer_example_filter using tensorflow lite model (e.g., Mobilenet)
+### Script of nnstreamer_example_filter using tensorflow lite model (e.g., Mobilenet)j
+* ltrace -f -tt  -e gst_element_get_type -e memcpy  -o mytracing1.log  ...
 ```bash
 gst-launch-1.0 -v -m --gst-debug=3 \
 v4l2src ! videoscale ! video/x-raw,width=640,height=480,format=RGB ! tee name=t_raw \
