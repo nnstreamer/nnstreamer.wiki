@@ -1,3 +1,3 @@
 * PPT File
-* Demo Scenaro
+* Demo Scenario
 * Demo Docker or VM Image
