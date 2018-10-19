@@ -1,3 +1,19 @@
+### Script of Producer/Consumer
+
+####  gstreamer: producer
+$ ffmpeg -f x11grab -r 15 -s 1280x720 -i :0.0+0,0 -vcodec rawvideo -pix_fmt yuv420p -threads 0 -f v4l2 /dev/video0
+
+$ gst-launch-1.0 videotestsrc ! v4l2sink device=/dev/video0
+
+$ wget http://file-examples.com/wp-content/uploads/2017/04/file_example_MP4_640_3MG.mp4
+$ gst-launch-1.0  filesrc location=./file_example_MP4_640_3MG.mp4 ! decodebin ! videoconvert ! v4l2sink device=/dev/video0
+
+#### gstreamer: consumer
+$ gst-launch-1.0 v4l2src device=/dev/video0 ! xvimagesink
+
+$ ./nnstreamer_example_filter
+
+
 
 ### Script of nnstreamer_example_filter
 
