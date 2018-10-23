@@ -183,3 +183,27 @@ Tensor sink receives buffer and pushes it into appsrc in 2nd pipeline.
 $ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_sink_example_play
 ```
+
+## Example : camera live-view image classification, decoded by user application.
+
+```bash
+v4l2src -- tee -- cairooverlay -- videoconvert -- ximagesink
+            |
+            --- videoscale -- tensor_converter -- tensor_transform ... -- tensor_filter -- tensor_sink
+```
+
+Displays a video sink.
+
+1. `tensor_transform` for typecasting and regularization of `other/tensor` from previous element.
+2. `tensor_filter` for SSD(Single Shot object Detection).
+3. `tensor_sink` updates recognition result to display in cairooverlay.
+
+- Run example
+```bash
+$ cd $NNST_ROOT/bin/ 
+$ ./nnstreamer_example_object_detection  # run C/C++ example
+```
+
+- Screenshot
+
+<img src="./example-screenshot/exam_object_detection_result.png" width="320">
