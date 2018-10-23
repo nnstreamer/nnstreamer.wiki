@@ -3,7 +3,7 @@
 There are multiple synchronization policies for tensor_mux and tensor_merge.
 Note that timestamping policies may be included.
 
-== slowest (default)
+# slowest (default)
 
 ```
           src_0              src_1                 src_2
@@ -23,7 +23,7 @@ Note that timestamping policies may be included.
 
 * Timestamp policy: (TBD) @jijoongmon: please write.
 
-== fastest
+# fastest
 (Design WIP)
 
-== ...
+# ...
