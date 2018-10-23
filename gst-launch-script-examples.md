@@ -46,7 +46,7 @@ tensor_filter framework=tensorflow-lite model=./tflite_model/mobilenet_v1_1.0_22
 tensor_decoder output-type=2 mode=image_labeling mode-option-1=./tflite_model/labels.txt ! overlay.text_sink 
 ```
 
-===============================================================================
+## Others
 
 gst-launch-1.0 -v \
 videotestsrc pattern=1 ! video/x-raw-yuv,width=200,height=200 \
@@ -91,7 +91,7 @@ t_raw. ! queue ! mix.sink_0 \
 t_raw. ! queue ! tensor_converter ! tensordec ! mix.sink_1
 
 
-===============================================================================
+## with CAM plugin
 
 gst-launch-1.0 \
   v4l2src name=cam_src ! \
