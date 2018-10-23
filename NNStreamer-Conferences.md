@@ -14,7 +14,8 @@ Upcoming
 * [[NNStreamer Mini Summit #2 Nov-2018]] (Date TBD)
 
 Planning
-* NNStreamer Workshop, 19Q1 (Time and place TBD)
+* NNStreamer Workshop, 18Q4 or 19Q1 (Time and place TBD)
+    * Idea 1: nnstreamer hackerton w/ beer.
 * LinuxCon/ELCE/KLF/KCC/...? (need volunteers from core contributors)
 * Academic Conferences (talk / poster / paper)
     * USENIX ATC 2019
