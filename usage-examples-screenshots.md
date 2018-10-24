@@ -194,7 +194,7 @@ v4l2src -- tee -- cairooverlay -- videoconvert -- ximagesink
 
 Displays a video sink.
 
-1. `tensor_transform` for typecasting and regularization of `other/tensor` from the previous element.
+1. `tensor_transform` for typecasting(`uint_8` to `float32`) and regularization of `other/tensor` extracted from the previous element.
 2. `tensor_filter` for SSD(Single Shot object Detection). It generates `other/tensors` as the output.
 3. `tensor_sink` updates recognition result to display in `cairooverlay`.
 
