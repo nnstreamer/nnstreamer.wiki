@@ -30,15 +30,17 @@ As of 2018/10/13, we support 16.04 and 18.04
 
 - Build source code
 ```bash
-$ sudo apt-get install python-gi python3-gi  # for python example
+# Install packages for python example
+$ sudo apt-get install python-gi python3-gi  
 $ sudo apt-get install python-gst-1.0 python3-gst-1.0
 $ sudo apt-get install python-gst-1.0-dbg python3-gst-1.0-dbg
 
-# set your own path to install libs and header files
+# Set your own path to install libs and header files
 $ export NNST_ROOT=$HOME/nnstreamer  
 $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
 $ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib
 
+# Dowload source, then compile it.
 $ git clone https://github.com/nnsuite/nnstreamer.git nnstreamer.git
 $ cd nnstreamer.git
 $ mkdir -p build   
