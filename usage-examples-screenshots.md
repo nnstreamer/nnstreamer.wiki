@@ -5,9 +5,9 @@
 * [Usage Examples](#usage-examples)
   * [Example : camera live-view image classification. w/ gst-launch, decoded by tensor_decoder](#example--camera-live-view-image-classification-w-gst-launch-decoded-by-tensor_decoder)
   * [Example : camera live-view image classification, decoded by user application](#example--camera-live-view-image-classification-decoded-by-user-application)
+  * [Example : camera live-view object detection, decoded by user application](#example--camera-live-view-object-detection-decoded-by-user-application)
   * [Example : video mixer with NNStreamer plug-in](#example--video-mixer-with-nnstreamer-plug-in)
   * [Example : tensor sink](#example--tensor-sink)
-  * [Example : camera live-view object detection, decoded by user application](#example--camera-live-view-object-detection-decoded-by-user-application)
 
 
 # Preparing nnstreamer for execution.
@@ -118,7 +118,7 @@ v4l2src -- tee -- textoverlay -- videoconvert -- ximagesink
 Displays a video sink.
 
 1. `tensor_filter` for image recognition. (classification with 224x224 image).
-2. `tensor_sink` updates recognition result to display in textoverlay.
+2. Example application gets the buffer from `tensor_sink`, then updates recognition result to display in `textoverlay`.
 
 - Run example
 ```bash
@@ -130,6 +130,30 @@ $ ./nnstreamer_example_filter.py  # run Python example
 - Screenshot
 
 <img src="./example-screenshot/exam_filter_keyboard.png" width="320"> <img src="./example-screenshot/exam_filter_mouse.png" width="320">
+
+## Example : camera live-view object detection, decoded by user application.
+
+```bash
+v4l2src -- tee -- cairooverlay -- videoconvert -- ximagesink
+            |
+            --- videoscale -- tensor_converter -- tensor_transform ... -- tensor_filter -- tensor_sink
+```
+
+Displays a video sink.
+
+1. `tensor_transform` for typecasting(`uint_8` to `float32`) and regularization of `other/tensor` extracted from the previous element.
+2. `tensor_filter` for SSD(Single Shot object Detection). It generates `other/tensors` as the output.
+3. Example application gets the buffer from `tensor_sink`, then updates recognition result to display in `cairooverlay`.
+
+- Run example
+```bash
+$ cd $NNST_ROOT/bin/ 
+$ ./nnstreamer_example_object_detection  # run C/C++ example
+```
+
+- Screenshot
+
+<img src="./example-screenshot/exam_object_detection_result.png" width="640">
 
 ## Example : video mixer with NNStreamer plug-in
 
@@ -194,27 +218,3 @@ Tensor sink receives buffer and pushes it into appsrc in 2nd pipeline.
 $ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_sink_example_play
 ```
-
-## Example : camera live-view object detection, decoded by user application.
-
-```bash
-v4l2src -- tee -- cairooverlay -- videoconvert -- ximagesink
-            |
-            --- videoscale -- tensor_converter -- tensor_transform ... -- tensor_filter -- tensor_sink
-```
-
-Displays a video sink.
-
-1. `tensor_transform` for typecasting(`uint_8` to `float32`) and regularization of `other/tensor` extracted from the previous element.
-2. `tensor_filter` for SSD(Single Shot object Detection). It generates `other/tensors` as the output.
-3. `tensor_sink` updates recognition result to display in `cairooverlay`.
-
-- Run example
-```bash
-$ cd $NNST_ROOT/bin/ 
-$ ./nnstreamer_example_object_detection  # run C/C++ example
-```
-
-- Screenshot
-
-<img src="./example-screenshot/exam_object_detection_result.png" width="640">
