@@ -1,5 +1,16 @@
-# Preparing nnstreamer for execution.
+# Table of Contents
+* [Preparing nnstreamer for execution](#preparing-nnstreamer-for-execution)
+  * [Use PPA](#use-ppa)
+  * [Build examples (Ubuntu 16.04)](#build-examples-ubuntu-1604)
+* [Usage Examples](#usage-examples)
+  * [Example : camera live-view image classification. w/ gst-launch, decoded by tensor_decoder](#example--camera-live-view-image-classification-w-gst-launch-decoded-by-tensor_decoder)
+  * [Example : camera live-view image classification, decoded by user application](#example--camera-live-view-image-classification-decoded-by-user-application)
+  * [Example : video mixer with NNStreamer plug-in](#example--video-mixer-with-nnstreamer-plug-in)
+  * [Example : tensor sink](#example--tensor-sink)
+  * [Example : camera live-view object detection, decoded by user application](#example--camera-live-view-object-detection-decoded-by-user-application)
 
+
+# Preparing nnstreamer for execution.
 ## Use PPA
 
 If you don't mind building binaries, you can directly download from PPA with daily releases:
