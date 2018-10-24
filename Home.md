@@ -12,5 +12,6 @@ Welcome to the nnstreamer wiki!
 * Developer Guide
     - [[How to build, install, and use|how-to-build-install-use]]
     - [[Usage examples and screenshots|usage-examples-screenshots]]
+       - [[Example: GStreamer launch scripts|gst launch script examples]]
     - [[Guide for Contributor: Coding Convention & Hints]]
     - [[Maintainers and Reviewers per Topics]]
