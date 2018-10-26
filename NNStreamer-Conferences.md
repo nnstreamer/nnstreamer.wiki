@@ -7,11 +7,11 @@ Past
 * SOSCON 2018 Presentation [Soscon 2018](https://www.soscon.net/) (2018/10/17-18)
     * [SOSCON 2018 Presentation Slides](./slides/2018_SOSCON_Ham_181017.pdf) (Korean)
 * [[nnsuite workshop 18Q4 Oct-2018]] (2018/10/18, Seoul)
-
-Upcoming
 * GStreamer Conference 2018 Presentation [GStConf2018 NNStreamer](https://gstreamer.freedesktop.org/conference/2018/talks-and-speakers.html#nnstreamer-neural-networks-as-filters) (2018/10/25-26)
     * [[Gstreamer Conference 2018 Presentation Materials]]
     * [GSTCON 2018 Presentation Slides](./slides/2018_GSTCON_Ham_181026.pdf)
+
+Upcoming
 * [[NNStreamer Mini Summit #2 Nov-2018]] (Date TBD)
 
 Planning
