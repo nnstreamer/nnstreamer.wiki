@@ -8,6 +8,7 @@
     * (M) performance / @leemgs @ohsewon
         - Performance trace / profiling / regression testing (and test cases) / tools
         - Guarantee memcpy-less-ness / ...
+    * (M) Android Sample App / @leemgs
     * (L) tensor_ros_src (TBD)
     * (L) tensor_source::RADAR (TBD)
     * (L) tensor_filter::caffe2 (TBD)
@@ -27,3 +28,5 @@
     * Build/CI/CD / @leemgs @ohsewon
     * Aggregator / @jijoongmoon
     * Project:NS / @jijoongmoon
+    * Tizen release / @myungjoo
+    * Ubuntu release / @again4you
