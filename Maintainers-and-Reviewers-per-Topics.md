@@ -5,6 +5,8 @@
     * (M) tensor_filter::tensorflow / @helloahn
     * (M) tensor_decoder::main / @jinhyuck-park
     * (M) tensor_source::LIDAR (TBD)
+    * (M) performance / @leemgs @ohsewon
+        - Performance trace / profiling / regression testing / tools
     * (L) tensor_ros_src (TBD)
     * (L) tensor_source::RADAR (TBD)
     * (L) tensor_filter::caffe2 (TBD)
