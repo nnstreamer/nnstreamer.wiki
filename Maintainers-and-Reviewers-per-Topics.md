@@ -1,32 +1,33 @@
-* Multi-tensor
-    - @jijoongmoon @jaeyun-jung
+* New features
+    * (H) Project:FX
+        - @again4you @wooksong
+    * (H) tensor_ros_sink
+        - @again4you @wooksong
+    * (M) tensor_source::LIDAR (TBD)
+    * (M) tensor_filter::tensorflow
+        - @helloahn
+    * (L) tensor_ros_src (TBD)
+    * (L) tensor_source::RADAR (TBD)
+    * (L) tensor_filter::caffe2 (TBD)
+    * (L) tensor_filter::caffe (TBD)
 
-* Multi-stream Synchronization
-    - @jijoongmoon @jaeyun-jung
-
-* Tensorflow/Tensorflow-lite
-    - @helloahn @jinhyuck-park
-
-* Custom Filters
-    - TBD
-
-* Decoders
-    - @jinhyuck-park
-
-* Build/CI/CD
-    - @leemgs @ohsewon
-
-* Example Apps
-    - TBD
-
-* Caffe/Caffe2
-    - TBD
-
-* Aggregator
-    - @jijoongmoon
-
-* ROS-sink/src
-    - @again4you @wooksong
+* Adding sub features
+    * Multi-stream Synchronization
+        - @jijoongmoon @jaeyun-jung
+    * tensor_decoder
+        - @jinhyuck-park
+    * example_apps & testcases
+        - ...
 
 
-    
+* Maintenance phase
+    * Multi-tensor
+        - @jijoongmoon @jaeyun-jung
+    * Tensorflow-lite
+        - @helloahn @jinhyuck-park
+    * Build/CI/CD
+        - @leemgs @ohsewon
+    * Aggregator
+        - @jijoongmoon
+    * Project:NS
+        - @jijoongmoon
