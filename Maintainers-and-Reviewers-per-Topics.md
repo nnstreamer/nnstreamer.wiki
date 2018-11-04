@@ -7,6 +7,7 @@
     * (M) tensor_source::LIDAR (TBD)
     * (M) performance / @leemgs @ohsewon
         - Performance trace / profiling / regression testing (and test cases) / tools
+        - Guarantee memcpy-less-ness / ...
     * (L) tensor_ros_src (TBD)
     * (L) tensor_source::RADAR (TBD)
     * (L) tensor_filter::caffe2 (TBD)
