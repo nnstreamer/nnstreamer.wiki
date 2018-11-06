@@ -14,6 +14,7 @@ Past
 Upcoming
 * [[NNStreamer Mini Summit #2 Nov-2018]] (Date TBD)
 * [[ICCE 2019 TAOS-CI Presentation]] (2019/1/11-13)
+* [[Naver Tech Talk 2018/12/18]]
 
 
 Planning
