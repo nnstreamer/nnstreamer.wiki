@@ -3,13 +3,13 @@
 There are multiple synchronization policies for tensor_mux and tensor_merge.
 They are based on PTS ( presentation timestamp in nanoseconds (as a GstClockTime) ) and assume that every tensor buffer has PTS and can be accessed by GST_BUFFER_PTS(buf).
 
-However, there is stream which does not have PTS such as application/octet-stream, then tensor_converter generate timestamp and set PTS. If framerate is given, then tensor_converter generate proper PTS with framerate. For the case without framerate, then it generates PTS with running time which is calculated as absolute-time - base-time.
+However, there is stream which does not have PTS such as application/octet-stream. In such cases, tensor_converter generates timestamp and set PTS. If framerate is given, tensor_converter generates proper PTS according to framerate and for the case without framerate, PTS is decided with running time which is calculated as absolute-time - base-time.
 
 Currently, three synchronization policies are implemented. 
 
 # No Synchronization : Default
 
-With "nosync" mode, it merge or mux tensors in an order of updated. 
+With "nosync" mode, it merges or mux tensors in an order of updated. 
 Just merge/mux buffers from pads without concern of synchronization. First comes, first merge/mux.
 
 For the case of merge/mux element which has three pads with different framerate (30/1, 20/1,10/1), it push merged or muxed buffer as below.
