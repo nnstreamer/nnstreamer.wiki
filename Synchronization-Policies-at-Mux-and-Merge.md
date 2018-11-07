@@ -3,7 +3,7 @@
 There are multiple synchronization policies for tensor_mux and tensor_merge.
 They are based on PTS ( presentation timestamp in nanoseconds (as a GstClockTime) ) and assume that every tensor buffer has PTS and can be accessed by GST_BUFFER_PTS(buf).
 
-However, there is stream which does not have PTS such as application/octet-stream, then tensor_converter generate timestamp and set PTS. If framerate is given, then tensor_converter generate proper PTS with framerate. For the case without framerate, then it generate PTS with running time which is calculated with absolute-time - base-time.
+However, there is stream which does not have PTS such as application/octet-stream, then tensor_converter generate timestamp and set PTS. If framerate is given, then tensor_converter generate proper PTS with framerate. For the case without framerate, then it generates PTS with running time which is calculated with absolute-time - base-time.
 
 Currently, three synchronization policies are implemented. 
 
