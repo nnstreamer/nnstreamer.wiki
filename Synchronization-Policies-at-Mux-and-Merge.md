@@ -30,7 +30,7 @@ For the case of merge/mux element which has three pads with different framerate 
 
 # Slowest
 
-"Slowest" policy (sync_option=slowest) synchronize tensors based on slowest timestamp among pads.
+"Slowest" policy (sync_mode=slowest) synchronize tensors based on slowest timestamp among pads.
 
 Finding slowest timestamp among pads and used as base timestamp. It drops buffers which is earlier than this base timestamp. However if the difference with timestamp of previous buffer is smaller than with current buffer, then previous buffer is used.
 For the case of three pad with different framerates, It merged/muxed
@@ -47,7 +47,7 @@ As you can see, second and third buffers of srcpad0 are dropped. Because it is s
 
 # BasePad
   
-The other is "Base Pad" policy. Base timestamp is decided with designated pad which is given by user with sync_option.
+The other is "Base Pad" policy (sync_mode=basepad sync_option=pad#:duration). Base timestamp is decided with designated pad which is given by user with sync_option.
 
 Sync_option consists of two variables and first denotes the base pad number and second is duration in nanoseconds ( as a GstClockTime ). In this policy, every buffer which has pts is within duration from base time stamp is merged/muxed. For the case of buffer with greater pts than base timestamp plus duration, previous buffer is going to used instead. 
 
