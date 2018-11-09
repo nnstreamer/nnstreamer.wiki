@@ -14,6 +14,7 @@ Place: Yangjae, Seoul
 Topics
 * nnstreamer release (On Nov-30-2018)
    * Code coverage: 71% (passed)
+      * For more details, visit http://nnsuite.mooo.com. 
    * Unit test from the given apps: Passed
    * Coverity: Passed
    * Svace: Passed (But, there were open source issue such as Gstreamer base, OpenCV)
