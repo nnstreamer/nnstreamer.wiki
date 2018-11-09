@@ -12,7 +12,7 @@ Past
     * [GSTCON 2018 Presentation Slides](./slides/2018_GSTCON_Ham_181026.pdf)
 
 Upcoming
-* [[NNStreamer Mini Summit #2 Nov-2018]] (Date TBD)
+* [[NNStreamer Mini Summit #2 Nov 12 2018]]
 * [[ICCE 2019 TAOS-CI Presentation]] (2019/1/11-13)
 * [[Naver Tech Talk 2018/12/18]] (There will be YouTube video clips in Korean)
 
