@@ -15,3 +15,4 @@ Welcome to the nnstreamer wiki!
        - [[Example: GStreamer launch scripts|gst launch script examples]]
     - [[Guide for Contributor: Coding Convention & Hints]]
     - [[Maintainers and Reviewers per Topics]]
+    - [[Pipeviz GUI Tool Compatibility]]
