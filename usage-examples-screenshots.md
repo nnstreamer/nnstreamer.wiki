@@ -15,7 +15,7 @@
 
 If you don't mind building binaries, you can directly download from PPA with daily releases:
 
-```bash
+```
 $ sudo add-apt-repository ppa:nnstreamer/ppa
 $ sudo apt-get update
 $ sudo apt-get install nnstreamer
@@ -29,7 +29,7 @@ As of 2018/10/13, we support 16.04 and 18.04
 * https://github.com/nnsuite/nnstreamer/blob/tizen/Documentation/getting-started.md
 
 - Build source code
-```bash
+```
 # Install packages for python example
 $ sudo apt-get install python-gi python3-gi  
 $ sudo apt-get install python-gst-1.0 python3-gst-1.0
@@ -53,11 +53,12 @@ $ cd ..
 ```
 
 - Set-up testing environment
-```bash
+```
 $ cd nnstreamer.git
 $ mkdir bin
 $ cp build/nnstreamer_example/example_filter/nnstreamer_example_filter bin/
 $ cp nnstreamer_example/example_filter/nnstreamer_example_filter.py bin/
+$ cp build/nnstreamer_example/example_object_detection/nnstreamer_example_object_detection bin/
 $ cp build/nnstreamer_example/example_cam/nnstreamer_example_cam bin/
 $ cp build/nnstreamer_example/example_sink/nnstreamer_sink_example bin/
 $ cp build/nnstreamer_example/example_sink/nnstreamer_sink_example_play bin/
@@ -66,12 +67,18 @@ $ mv ./bin/* $NNST_ROOT/bin/
 ```
 
 - Download tensorflow-lite model & labels.
-```bash
+```
 $ cd $NNST_ROOT/bin/ 
-$ mkdir tflite_model
+$ mkdir tflite_model       # for the example image classification
 $ cd tflite_model
 $ wget https://github.com/nnsuite/testcases/raw/master/DeepLearningModels/tensorflow-lite/Mobilenet_v1_1.0_224_quant/mobilenet_v1_1.0_224_quant.tflite
 $ wget https://github.com/nnsuite/testcases/raw/master/DeepLearningModels/tensorflow-lite/Mobilenet_v1_1.0_224_quant/labels.txt
+$ cd ..
+$ mkdir tflite_model_ssd   # for the example object detection
+$ cd tflite_model_ssd
+$ wget https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite/ssd_mobilenet_v2_coco/ssd_mobilenet_v2_coco.tflite
+$ wget https://github.com/nnsuite/testcases/blob/master/DeepLearningModels/tensorflow-lite/ssd_mobilenet_v2_coco/box_priors.txt
+$ wget https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite/ssd_mobilenet_v2_coco/coco_labels_list.txt
 $ cd ..
 ```
 
@@ -84,7 +91,7 @@ $ cd ..
 
 ## Example : camera live-view image classification. w/ gst-launch, decoded by tensor_decoder
 
-```bash
+```
 $ export GST_PLUGIN_PATH=${NNSTREAMER_SO_LOCATION}
 $ ${NNSTREAMER_GIT_LOCATION}/common/getTestModels.sh
 $ gst-launch-1.0 textoverlay name=overlay font-desc="Sans, 26" ! \
@@ -113,7 +120,7 @@ The same stream pipeline implementation with C-API is at ```/nnstreamer_example/
 
 ## Example : camera live-view image classification, decoded by user application.
 
-```bash
+```
 v4l2src -- tee -- textoverlay -- videoconvert -- ximagesink
             |
             --- videoscale -- tensor_converter -- tensor_filter -- tensor_sink
@@ -125,7 +132,7 @@ Displays a video sink.
 2. Example application gets the buffer from `tensor_sink`, then updates recognition result to display in `textoverlay`.
 
 - Run example
-```bash
+```
 $ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_example_filter  # run C/C++ example
 $ ./nnstreamer_example_filter.py  # run Python example
@@ -137,7 +144,7 @@ $ ./nnstreamer_example_filter.py  # run Python example
 
 ## Example : camera live-view object detection, decoded by user application.
 
-```bash
+```
 v4l2src -- tee -- cairooverlay -- videoconvert -- ximagesink
             |
             --- videoscale -- tensor_converter -- tensor_transform -- tensor_filter -- tensor_sink
@@ -150,7 +157,7 @@ Displays a video sink.
 3. Example application gets the buffer from `tensor_sink`, then updates recognition result to display in `cairooverlay`.
 
 - Run example
-```bash
+```
 $ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_example_object_detection  # run C/C++ example
 ```
@@ -177,7 +184,7 @@ Displays two video sinks,
 In pipeline, converter-decoder passes video frame.
 
 - Run example
-```bash
+```
 $ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_example_cam
 ```
@@ -192,14 +199,14 @@ Two simple examples to use tensor sink.
 
 #### 1. 100 buffers passed to tensor sink
 
-```bash
+```
 videotestsrc -- tensor_converter -- tensor_sink
 ```
 
 Displays nothing, this sample code shows how to get buffer from tensor sink.
 
 - Run example
-```bash
+```
 $ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_sink_example
 ```
@@ -218,7 +225,7 @@ Displays video sink.
 Tensor sink receives buffer and pushes it into appsrc in 2nd pipeline.
 
 - Run example
-```bash
+```
 $ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_sink_example_play
 ```
