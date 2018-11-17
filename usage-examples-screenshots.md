@@ -46,7 +46,6 @@ $ cd nnstreamer.git
 $ mkdir -p build   
 $ cd build
 $ cmake -DCMAKE_INSTALL_PREFIX=${NNST_ROOT} \
-    -DINCLUDE_INSTALL_DIR=${NNST_ROOT}/include \
     -DGST_INSTALL_DIR=${NNST_ROOT}/lib ..
 $ make
 $ make install
@@ -141,7 +140,7 @@ $ ./nnstreamer_example_filter.py  # run Python example
 ```bash
 v4l2src -- tee -- cairooverlay -- videoconvert -- ximagesink
             |
-            --- videoscale -- tensor_converter -- tensor_transform ... -- tensor_filter -- tensor_sink
+            --- videoscale -- tensor_converter -- tensor_transform -- tensor_filter -- tensor_sink
 ```
 
 Displays a video sink.
