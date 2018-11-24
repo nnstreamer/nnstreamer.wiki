@@ -10,12 +10,11 @@ Past
 * GStreamer Conference 2018 Presentation [GStConf2018 NNStreamer](https://gstreamer.freedesktop.org/conference/2018/talks-and-speakers.html#nnstreamer-neural-networks-as-filters) (2018/10/25-26)
     * [[Gstreamer Conference 2018 Presentation Video]]
     * [GSTCON 2018 Presentation Slides](./slides/2018_GSTCON_Ham_181026.pdf)
+* [[NNStreamer Mini Summit #2 Nov 12 2018]]
 
 Upcoming
-* [[NNStreamer Mini Summit #2 Nov 12 2018]]
-* [[ICCE 2019 TAOS-CI Presentation]] (2019/1/11-13)
 * [[Naver Tech Talk 2018/12/18]] (There will be YouTube video clips in Korean)
-
+* [[ICCE 2019 TAOS-CI Presentation]] (2019/1/11-13)
 
 Planning
 * NNStreamer Workshop, 18Q4 or 19Q1 (Time and place TBD)
