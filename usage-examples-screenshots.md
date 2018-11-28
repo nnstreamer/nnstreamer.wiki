@@ -62,8 +62,8 @@ $ cp build/nnstreamer_example/example_object_detection/nnstreamer_example_object
 $ cp build/nnstreamer_example/example_cam/nnstreamer_example_cam bin/
 $ cp build/nnstreamer_example/example_sink/nnstreamer_sink_example bin/
 $ cp build/nnstreamer_example/example_sink/nnstreamer_sink_example_play bin/
+$ mv ./bin $NNST_ROOT/
 $ rm -rf build
-$ mv ./bin/* $NNST_ROOT/bin/  
 ```
 
 - Download tensorflow-lite model & labels.
