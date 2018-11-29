@@ -106,7 +106,7 @@ $ gst-launch-1.0 textoverlay name=overlay font-desc="Sans, 26" ! \
     tensor_filter framework=tensorflow-lite \
     model=tflite_model/mobilenet_v1_1.0_224_quant.tflite ! \
     tensor_decoder mode=image_labeling \
-    mode-option-1=tflite_model/labels.txt ! \
+    option1=tflite_model/labels.txt ! \
     overlay.text_sink
 
 ```
