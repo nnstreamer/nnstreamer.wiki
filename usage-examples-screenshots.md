@@ -1,4 +1,4 @@
-:fire: Not that you also have to modify https://github.com/nnsuite/TAOS-CI/blob/master/ci/taos/plugins-staging/pr-audit-nnstreamer-ubuntu-apptest.sh if you have to update this wiki page. 
+:fire: Note that you also have to modify https://github.com/nnsuite/TAOS-CI/blob/master/ci/taos/plugins-staging/pr-audit-nnstreamer-ubuntu-apptest.sh if you have to update this wiki page. 
 
 # Table of Contents
 * [Preparing nnstreamer for execution](#preparing-nnstreamer-for-execution)
