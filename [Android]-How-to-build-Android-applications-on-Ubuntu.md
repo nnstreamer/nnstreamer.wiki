@@ -1,4 +1,6 @@
 
+This manual is successfully evaluated and verified on Ubuntu 16.04 LTS x86_64 distribution. 
+
 ### Reference
 * https://developer.android.com/ndk/guides/
 * https://developer.android.com/studio/intro/
