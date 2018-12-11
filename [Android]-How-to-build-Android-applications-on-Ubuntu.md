@@ -1,5 +1,7 @@
 
 ### Reference
+* https://developer.android.com/ndk/guides/
+* https://developer.android.com/studio/intro/
 * https://gstreamer.freedesktop.org/documentation/tutorials/android/index.html
 * https://gitlab.freedesktop.org/gstreamer/cerbero
 * https://github.com/centricular/cerbero-docs/blob/master/start.md
