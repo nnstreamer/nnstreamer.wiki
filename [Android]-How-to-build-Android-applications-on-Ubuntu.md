@@ -49,10 +49,10 @@ export PAHT=$PATH:$ANDROID_HOME
 ### Troubleshooting
 
 * Q: Install missing platform(s) and sync project
-* A: Just press a link to install required packages
+   * A: Just press a link to install required packages
 
 * Q: Failed to update the version of the Android Gradle plugin.
-* A: Just press a link to install required packages
+   * A: Just press a link to install required packages
 
 * Q: error: undefined reference to 'gst_plugin_coreelements_register'
-* A: You need to use gradle of Android studio instead of nkd-build command
+   * A: You need to use gradle of Android studio instead of nkd-build command
