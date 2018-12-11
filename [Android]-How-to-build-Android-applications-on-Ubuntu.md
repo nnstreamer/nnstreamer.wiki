@@ -41,7 +41,7 @@ export PATH=$ANDROID_NDK:$PATH
 
 export ANDROID_SDK=$HOME/Android/Sdk
 export ANDROID_HOME=$HOME/Android/Sdk
-export PAHT=$PATH:$ANDROID_HOME
+export PATH=$PATH:$ANDROID_HOME
 
 ```
 
