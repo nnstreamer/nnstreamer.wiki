@@ -60,3 +60,13 @@ export PATH=$PATH:$ANDROID_HOME
 
 * Q: error: undefined reference to 'gst_plugin_coreelements_register'
    * A: You need to use gradle of Android studio instead of nkd-build command
+
+* Q: /usr/bin/ld.gold: error: cannot open crti.o with gradle
+   * A: I recommend that you try to use NDK r16b instead of latest version such as NDK r18b/ndk-bundle of Android Studio)
+
+* Q: How to run Android emulator on AWS/X86_64 EC2
+   * A: You can not basically run the Android emulator on AWS/X86_64 because a AWS instance is running on KVM hypervisor. 
+
+* Q: Cannot generate armeabi and mips libraries
+   * A: Officially, NDK r18b does not support out-of-date CPU (armeabi) and unpopular CPU (mips).
+
