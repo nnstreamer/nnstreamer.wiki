@@ -247,3 +247,6 @@ $ find . -name *.so | xargs ls -alh
 $ readelf  -s ./libgstreamer_android.so  | wc -l
 30760
 ```
+
+* Q: Can we generate .apk on Ubuntu console?
+   * A: Sure, If you have to write just C/C++ source code, please use 'ndk-build' command. If you have to develop JNI-based JAVA GUI applications, you can use 'gradlew' command on Ubuntu console.
