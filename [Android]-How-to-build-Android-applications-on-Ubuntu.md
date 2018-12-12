@@ -66,7 +66,7 @@ export PATH=$PATH:$ANDROID_HOME
    * A: I recommend that you try to use NDK r16b instead of latest version such as NDK r18b/ndk-bundle of Android Studio)
 
 * Q:  Android emulator on AWS/X86_64 EC2 (Your CPU does not support required features (VT-x or SVM).
-   * A: You can not basically run the Android emulator on AWS/X86_64 because a AWS instance is running on KVM hypervisor. You must develop on a Linux computer that supports VT-x or SVM. Or use an Android virtual devices based on an ARM syste image. However, in this case, it is 10x slower than hardware accelerated virtualization. 
+   * A: You can not basically run the Android emulator on AWS/X86_64 because a AWS instance is running on KVM hypervisor. You must develop on a Linux computer that supports VT-x or SVM. Or use an Android virtual devices based on an ARM syste image. However, in this case, it is 10x slower than hardware accelerated virtualization.  [Genymotion Cloud](https://aws.amazon.com/marketplace/seller-profile?id=933724b4-d35f-4266-905e-e52e4792bc45) provides Android operating system on EC2 commercially.
 
 * Q: Cannot generate armeabi and mips libraries
    * A: Officially, NDK r18b does not support out-of-date CPU (armeabi) and unpopular CPU (mips). 
