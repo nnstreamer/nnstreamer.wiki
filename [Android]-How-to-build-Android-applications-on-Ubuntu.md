@@ -72,7 +72,7 @@ export PATH=$PATH:$ANDROID_HOME
    * A: Officially, NDK r18b does not support out-of-date CPU (armeabi) and unpopular CPU (mips).
 
 * Q: what is the file size of 5 test applications that is released by Gstreamer community
-   * A: There are 122 static libraries in prebuilt Gstreamer binary. Specified static libraries is selected by Android.mk. Then, ndk-build generates libgstreamer-android.so for a JNI-based Android Java application. 
+   * A: There are 122 static libraries (800MiB) in prebuilt Gstreamer binary. Specified static libraries is selected by Android.mk. Then, ndk-build generates libgstreamer-android.so for a JNI-based Android Java application. 
 
 ```bash
 $ ls -al
