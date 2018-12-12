@@ -72,9 +72,16 @@ export PATH=$PATH:$ANDROID_HOME
    * A: Officially, NDK r18b does not support out-of-date CPU (armeabi) and unpopular CPU (mips).
 
 * Q: Which storage capacity do we have to consider to install all Gstreamer libraries on Android platform?
-   * A: In case of ARM64, there are 122 static libraries (800MiB) in ./lib/ folder of prebuilt Gstreamer binary. 
+   * A: In case of ARM64, there are 122 static libraries (750MiB) in ./lib/ folder of prebuilt Gstreamer binary. 
 ```bash
-$ ls -al ./lib/*.a -S
+$ du -sh ./*
+472M    ./arm
+749M    ./arm64 (The arm64 folder is bigger than the others due to libavcodec.a.)
+466M    ./armv7
+328M    ./x86
+546M    ./x86_64
+
+$ cd arm64/lib/ ; ls -al ./lib/*.a -S
 -rw-r--r-- 1 ubuntu ubuntu 170384372 Oct  6 00:37 ./lib/libavcodec.a
 -rw-r--r-- 1 ubuntu ubuntu  51669238 Oct  6 00:37 ./lib/libavformat.a
 -rw-rw-r-- 1 ubuntu ubuntu  25866618 Oct  6 11:16 ./lib/libvpx.a
