@@ -54,6 +54,16 @@ export PATH=$PATH:$ANDROID_HOME
 
 ```
 
+### How to generate gst-android prebuilt binaries
+You can cross-compile GStreamer for Android from a Linux host using the configuration file 'config/cross-android.cbc'. 
+```bash
+git clone https://gitlab.freedesktop.org/gstreamer/cerbero
+echo "alias cerbero='/var/www/gst-android/cerbero/cerbero-uninstalled'" >> ~/.bashrc
+cerbero -c config/cross-android-arm64.cbc bootstrap
+cerbero -c config/cross-android-arm64.cbc package gstreamer-1.0
+
+```
+
 
 ### Troubleshooting
 
