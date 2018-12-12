@@ -65,11 +65,11 @@ export PATH=$PATH:$ANDROID_HOME
 * Q: /usr/bin/ld.gold: error: cannot open crti.o with gradle
    * A: I recommend that you try to use NDK r16b instead of latest version such as NDK r18b/ndk-bundle of Android Studio)
 
-* Q: How to run Android emulator on AWS/X86_64 EC2
-   * A: You can not basically run the Android emulator on AWS/X86_64 because a AWS instance is running on KVM hypervisor. 
+* Q:  Android emulator on AWS/X86_64 EC2 (Your CPU does not support required features (VT-x or SVM).
+   * A: You can not basically run the Android emulator on AWS/X86_64 because a AWS instance is running on KVM hypervisor. You must develop on a Linux computer that supports VT-x or SVM. Or use an Android virtual devices based on an ARM syste image. However, in this case, it is 10x slower than hardware accelerated virtualization. 
 
 * Q: Cannot generate armeabi and mips libraries
-   * A: Officially, NDK r18b does not support out-of-date CPU (armeabi) and unpopular CPU (mips).
+   * A: Officially, NDK r18b does not support out-of-date CPU (armeabi) and unpopular CPU (mips). 
 
 * Q: Which storage capacity do we have to consider to install all Gstreamer libraries on Android platform?
    * A: In case of ARM64, there are 122 static libraries (750MiB) in ./lib/ folder of prebuilt Gstreamer binary. 
