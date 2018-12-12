@@ -73,10 +73,6 @@ export PATH=$PATH:$ANDROID_HOME
 
 * Q: Which storage capacity do we have to consider to install all Gstreamer libraries on Android platform?
    * A: In case of ARM64, there are 122 static libraries (800MiB) in ./lib/ folder of prebuilt Gstreamer binary. 
-
-* Q: what is the file size of 5 test applications that is released by Gstreamer community
-   * A: Specified static libraries is selected by Android.mk. Then, ndk-build generates libgstreamer-android.so for a JNI-based Android Java application. 
-
 ```bash
 $ ls -al ./lib/*.a -S
 -rw-r--r-- 1 ubuntu ubuntu 170384372 Oct  6 00:37 ./lib/libavcodec.a
@@ -201,11 +197,13 @@ $ ls -al ./lib/*.a -S
 -rw-r--r-- 1 ubuntu ubuntu     46734 Oct  5 22:30 ./lib/liboggkate.a
 -rw-r--r-- 1 ubuntu ubuntu     27928 Oct  5 19:07 ./lib/libcharset.a
 -rw-r--r-- 1 ubuntu ubuntu      8518 Oct  5 19:30 ./lib/libgthread-2.0.a
-
 ```
 
-$ ls -al
+* Q: what is the file size of 5 test applications that is released by Gstreamer community
+   * A: Specified static libraries is selected by Android.mk. Then, ndk-build generates libgstreamer-android.so for a JNI-based Android Java application. 
 
+```bash
+$ ls -al
 -rw-rw-r-- 1 ubuntu ubuntu 10494336 12월 12 07:44 android-tutorial-1-debug.apk
 -rw-rw-r-- 1 ubuntu ubuntu 22468768 12월 12 07:44 android-tutorial-2-debug.apk
 -rw-rw-r-- 1 ubuntu ubuntu 27790487 12월 12 07:44 android-tutorial-3-debug.apk
