@@ -71,3 +71,39 @@ export PATH=$PATH:$ANDROID_HOME
 * Q: Cannot generate armeabi and mips libraries
    * A: Officially, NDK r18b does not support out-of-date CPU (armeabi) and unpopular CPU (mips).
 
+* Q: what is the file size of 5 test applications that is released by Gstreamer community
+   * A: There are 122 static libraries in prebuilt Gstreamer binary. Specified static libraries is selected by Android.mk. Then, ndk-build generates libgstreamer-android.so for a JNI-based Android Java application. 
+
+```bash
+$ ls -al
+
+-rw-rw-r-- 1 ubuntu ubuntu 10494336 12월 12 07:44 android-tutorial-1-debug.apk
+-rw-rw-r-- 1 ubuntu ubuntu 22468768 12월 12 07:44 android-tutorial-2-debug.apk
+-rw-rw-r-- 1 ubuntu ubuntu 27790487 12월 12 07:44 android-tutorial-3-debug.apk
+-rw-rw-r-- 1 ubuntu ubuntu 58496669 12월 12 07:44 android-tutorial-4-debug.apk
+-rw-rw-r-- 1 ubuntu ubuntu 58506609 12월 12 07:44 android-tutorial-5-debug.apk
+$ mkdir android-tutorial-5-debug ; cd android-tutorial-5-debug
+$ unzip ../android-tutorial-5-debug.apk
+$ du -sh ./
+8.0K    ./AndroidManifest.xml
+80K     ./META-INF
+636K    ./assets
+1.6M    ./classes.dex
+117M    ./lib
+1.4M    ./res
+184K    ./resources.arsc
+$ find . -name *.so | xargs ls -alh
+-rw-rw-r-- 1 ubuntu ubuntu 1.1M Dec 31  1979 ./lib/arm64-v8a/libc++_shared.so
+-rw-rw-r-- 1 ubuntu ubuntu  31M Dec 31  1979 ./lib/arm64-v8a/libgstreamer_android.so <---------  HERE!!!
+-rw-rw-r-- 1 ubuntu ubuntu  26K Dec 31  1979 ./lib/arm64-v8a/libtutorial-5.so
+-rw-rw-r-- 1 ubuntu ubuntu 642K Dec 31  1979 ./lib/armeabi-v7a/libc++_shared.so
+-rw-rw-r-- 1 ubuntu ubuntu  22M Dec 31  1979 ./lib/armeabi-v7a/libgstreamer_android.so <---------  HERE!!!
+-rw-rw-r-- 1 ubuntu ubuntu  30K Dec 31  1979 ./lib/armeabi-v7a/libtutorial-5.so
+-rw-rw-r-- 1 ubuntu ubuntu 1.1M Dec 31  1979 ./lib/x86/libc++_shared.so
+-rw-rw-r-- 1 ubuntu ubuntu  31M Dec 31  1979 ./lib/x86/libgstreamer_android.so <---------  HERE!!!
+-rw-rw-r-- 1 ubuntu ubuntu  30K Dec 31  1979 ./lib/x86/libtutorial-5.so
+-rw-rw-r-- 1 ubuntu ubuntu 1.1M Dec 31  1979 ./lib/x86_64/libc++_shared.so
+-rw-rw-r-- 1 ubuntu ubuntu  31M Dec 31  1979 ./lib/x86_64/libgstreamer_android.so <---------  HERE!!!
+-rw-rw-r-- 1 ubuntu ubuntu  27K Dec 31  1979 ./lib/x86_64/libtutorial-5.so
+
+```
