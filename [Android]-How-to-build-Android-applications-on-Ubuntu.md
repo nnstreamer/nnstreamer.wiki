@@ -13,7 +13,7 @@ This manual is successfully evaluated and verified on Ubuntu 16.04 LTS x86_64 di
    * wget https://dl.google.com/android/repository/android-ndk-r16b-linux-x86_64.zip
 * Download Android SDK (= Android Studio)
    * wget https://dl.google.com/dl/android/studio/ide-zips/3.2.0.26/android-studio-ide-181.5014246-linux.zip
-* Download Gstream prebuilt binary
+* Download Gstreamr-Android prebuilt binary
    * firefox https://gstreamer.freedesktop.org/data/pkg/android/
 * Download example applications for GStreamer
    * git clone https://gitlab.freedesktop.org/gstreamer/gst-docs.git
