@@ -80,7 +80,11 @@ cerbero -c config/cross-android-arm64.cbc package gstreamer-1.0
    * A: I recommend that you try to use NDK r16b instead of latest version such as NDK r18b/ndk-bundle of Android Studio)
 
 * Q:  Android emulator on AWS/X86_64 EC2 (Your CPU does not support required features (VT-x or SVM).
-   * A: You can not basically run the Android emulator on AWS/X86_64 because a AWS instance is running on KVM hypervisor. You must develop on a Linux computer that supports VT-x or SVM. Or use an Android virtual devices based on an ARM syste image. However, in this case, it is 10x slower than hardware accelerated virtualization.  [Genymotion Cloud](https://aws.amazon.com/marketplace/seller-profile?id=933724b4-d35f-4266-905e-e52e4792bc45) provides Android operating system on EC2 commercially.
+   * A: You can not basically run the Android emulator on AWS/X86_64 because a AWS instance is running on KVM hypervisor. You must develop on a Linux computer that supports VT-x or SVM. Or use an Android virtual devices based on an ARM system image. However, in this case, it is 10x slower than hardware accelerated virtualization.  [Genymotion Cloud](https://aws.amazon.com/marketplace/seller-profile?id=933724b4-d35f-4266-905e-e52e4792bc45) 
+ of a market place provides Android operating system on EC2 commercially using the nested virtualization approach.
+      * https://android.stackexchange.com/questions/176017/how-to-run-android-apps-on-amazon-ec2
+      * https://docs.genymotion.com/latest/Content/Home.htm
+      * https://medium.com/genymobile/android-os-now-available-as-an-amazon-machine-image-72748130436b
 
 * Q: Cannot generate armeabi and mips libraries
    * A: Officially, NDK r18b does not support out-of-date CPU (armeabi) and unpopular CPU (mips). 
@@ -258,5 +262,5 @@ $ readelf  -s ./libgstreamer_android.so  | wc -l
 30760
 ```
 
-* Q: Can we generate .apk on Ubuntu console?
+* Q: Can we generate .apk on the Ubuntu console?
    * A: Sure, If you have to write just C/C++ source code, please use 'ndk-build' command. If you have to develop JNI-based JAVA GUI applications, you can use 'gradlew' command on Ubuntu console.
