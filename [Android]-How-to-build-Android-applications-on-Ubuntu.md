@@ -33,6 +33,7 @@ systemProp.http.proxyPort=8080
 
 
 ### Setting of environment variables
+Note that Android studio use 'Gradle' instead of 'ndk-build' command to build Android applications.
 ```bash
 $ vi ~/.bashrc
 
