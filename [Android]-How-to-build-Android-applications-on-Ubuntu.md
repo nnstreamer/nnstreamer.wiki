@@ -17,6 +17,10 @@ This manual is successfully evaluated and verified on Ubuntu 16.04 LTS x86_64 di
    * firefox https://gstreamer.freedesktop.org/data/pkg/android/
 * Download example applications for GStreamer
    * git clone https://gitlab.freedesktop.org/gstreamer/gst-docs.git
+   * commit ba2cddfc17c42432cbb6f1766ea3a25bbb6fa3b0
+      * Author: Tim-Philipp M?ler <tim@centricular.com>
+      * Date: Sat Dec 8 23:28:57 2018 +0000
+      * Description: Sync version with other modules
 
 
 ### Firewall setting 
