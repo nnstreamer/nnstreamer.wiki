@@ -86,6 +86,13 @@ cerbero -c config/cross-android-arm64.cbc package gstreamer-1.0
       * https://docs.genymotion.com/latest/Content/Home.htm
       * https://medium.com/genymobile/android-os-now-available-as-an-amazon-machine-image-72748130436b
 
+        ```bash
+        cat /sys/module/kvm_intel/parameters/nested
+        egrep -c ‘(vmx|svm)’ /proc/cpuinfo
+        cat /sys/hypervisor/properties/capabilities
+        ```
+
+
 * Q: Cannot generate armeabi and mips libraries
    * A: Officially, NDK r18b does not support out-of-date CPU (armeabi) and unpopular CPU (mips). 
 
