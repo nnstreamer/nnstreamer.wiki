@@ -15,6 +15,7 @@ $ gst-launch-1.0  filesrc location=./file_example_MP4_640_3MG.mp4 ! decodebin ! 
 
 ```bash
 $ gst-launch-1.0 v4l2src device=/dev/video0 ! xvimagesink
+(Tip: In case of remote connection such as VNC, run "gst-launch-1.0 v4l2src device=/dev/video0 ! videoconvert ! ximagesink")
 
 $ ./nnstreamer_example_filter
 ```
