@@ -94,8 +94,7 @@ $ cd ..
 ## Example : camera live-view image classification. w/ gst-launch, decoded by tensor_decoder
 
 ```
-$ export GST_PLUGIN_PATH=${NNSTREAMER_SO_LOCATION}
-$ ${NNSTREAMER_GIT_LOCATION}/common/getTestModels.sh
+$ cd $NNST_ROOT/bin/
 $ gst-launch-1.0 textoverlay name=overlay font-desc="Sans, 26" ! \
     videoconvert ! ximagesink name=img_test \
     v4l2src name=cam_src ! videoscale ! video/x-raw,width=640,height=480,format=RGB ! \
