@@ -11,14 +11,17 @@ Past
     * [[Gstreamer Conference 2018 Presentation Video]]
     * [GSTCON 2018 Presentation Slides](./slides/2018_GSTCON_Ham_181026.pdf)
 * [[NNStreamer Mini Summit #2 Nov 12 2018]]
+* [[Naver Tech Talk 2018/12/18]] (There will be YouTube video clips in Korean)
 
 Upcoming
-* [[Naver Tech Talk 2018/12/18]] (There will be YouTube video clips in Korean)
 * [[ICCE 2019 TAOS-CI Presentation]] (2019/1/11-13)
+* [[NNStreamer Mini Summit #3]] Jan 2019
 
 Planning
 * NNStreamer Workshop, 18Q4 or 19Q1 (Time and place TBD)
     * Idea 1: nnstreamer hackerton w/ beer.
+* USENIX ATC 2019
+* EUROSYS 2019
 * To Be Added
 
 Papers
@@ -26,4 +29,5 @@ Papers
     * TBD 2019. Casual introduction of NNStreamer to Linux related events along with 1. releases 2. applciations.
 * Academic Conferences (talk / poster / paper)
     * USENIX ATC 2019. Full paper manuscript being ready, Submission: 2019/1/10. About nnstreaner 0.1.0-1rc1 itself.
-    * TBD 2019. proably worth full paper Contents: our experiences with the NN applications, how they are being optimized and how the implementation becomes so easy.
+    * Posters (USENIX ATC / EUROSYS): applications of nnstreamer, tutorials on writing nnstreamer applications.
+    * TBD 2019. probably worth a full paper: our experiences with the NN applications, how they are being optimized and how the implementation becomes so easy.
