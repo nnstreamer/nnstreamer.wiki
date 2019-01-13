@@ -17,4 +17,4 @@
 
 # Test Results
 - Passed all CI tests
-- Passed SVACE and other "occasional" tests.
+- Passed other "occasional" tests.
