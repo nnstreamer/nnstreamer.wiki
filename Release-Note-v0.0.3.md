@@ -1,4 +1,4 @@
-Changes
+# Changes
 - Support external recurrencies with tensor_repo (more test cases are to be released later)
 - Support multi-operators with a single instance of tensor_transform (with a few limitations on the supported orders of operators)
 - Support split
@@ -14,3 +14,7 @@ Changes
 - Timestamp handling / Synchronization support
 - AWS App Testing Enabled (testing nnstreamer application with virtual camera devices in AWS)
 - arm64 support added
+
+# Test Results
+- Passed all CI tests
+- Passed SVACE and other "occasional" tests.
