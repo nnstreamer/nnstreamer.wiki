@@ -28,12 +28,12 @@ Note that this may install tensorflow packaged by us.
 As of 2018/10/13, we support 16.04 and 18.04
 
 ## Build examples (Ubuntu 16.04)
-* https://github.com/nnsuite/nnstreamer/blob/tizen/Documentation/getting-started.md
+* https://github.com/nnsuite/nnstreamer/blob/master/Documentation/getting-started.md
 
 - Build source code
 ```
 # Install packages for python example
-$ sudo apt-get install python-gi python3-gi  
+$ sudo apt-get install python-gi python3-gi
 $ sudo apt-get install python-gst-1.0 python3-gst-1.0
 $ sudo apt-get install python-gst-1.0-dbg python3-gst-1.0-dbg
 
@@ -43,29 +43,21 @@ $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
 $ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib
 
 # Dowload source, then compile it.
+# Build and install nnstreamer
 $ git clone https://github.com/nnsuite/nnstreamer.git nnstreamer.git
 $ cd nnstreamer.git
-$ mkdir -p build   
-$ cd build
-$ cmake -DCMAKE_INSTALL_PREFIX=${NNST_ROOT} \
-    -DGST_INSTALL_DIR=${NNST_ROOT}/lib ..
-$ make
-$ make install
-$ cd ..
-```
-
-- Set-up testing environment
-```
-$ cd nnstreamer.git
-$ mkdir bin
-$ cp build/nnstreamer_example/example_filter/nnstreamer_example_filter bin/
-$ cp nnstreamer_example/example_filter/nnstreamer_example_filter.py bin/
-$ cp build/nnstreamer_example/example_object_detection/nnstreamer_example_object_detection bin/
-$ cp build/nnstreamer_example/example_cam/nnstreamer_example_cam bin/
-$ cp build/nnstreamer_example/example_sink/nnstreamer_sink_example bin/
-$ cp build/nnstreamer_example/example_sink/nnstreamer_sink_example_play bin/
-$ mv ./bin $NNST_ROOT/
+$ meson --werror --prefix=${NNST_ROOT} --libdir=lib --bindir=bin --includedir=include build
+$ ninja -C build install
 $ rm -rf build
+$ cd ..
+
+# Build and install examples
+$ git clone https://github.com/nnsuite/nnstreamer-example.git nnstreamer-example.git
+$ cd nnstreamer-example.git
+$ meson --werror --prefix=${NNST_ROOT} --libdir=lib --bindir=bin --includedir=include build
+$ ninja -C build install
+$ rm -rf build
+$ cd ..
 ```
 
 - Download tensorflow-lite model & labels.
@@ -78,9 +70,9 @@ $ wget https://github.com/nnsuite/testcases/raw/master/DeepLearningModels/tensor
 $ cd ..
 $ mkdir tflite_model_ssd   # for the example object detection
 $ cd tflite_model_ssd
-$ wget https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite/ssd_mobilenet_v2_coco/ssd_mobilenet_v2_coco.tflite
-$ wget https://github.com/nnsuite/testcases/blob/master/DeepLearningModels/tensorflow-lite/ssd_mobilenet_v2_coco/box_priors.txt
-$ wget https://github.com/nnsuite/testcases/tree/master/DeepLearningModels/tensorflow-lite/ssd_mobilenet_v2_coco/coco_labels_list.txt
+$ wget https://github.com/nnsuite/testcases/raw/master/DeepLearningModels/tensorflow-lite/ssd_mobilenet_v2_coco/ssd_mobilenet_v2_coco.tflite
+$ wget https://github.com/nnsuite/testcases/raw/master/DeepLearningModels/tensorflow-lite/ssd_mobilenet_v2_coco/box_priors.txt
+$ wget https://github.com/nnsuite/testcases/raw/master/DeepLearningModels/tensorflow-lite/ssd_mobilenet_v2_coco/coco_labels_list.txt
 $ cd ..
 ```
 
@@ -135,8 +127,8 @@ Displays a video sink.
 - Run example
 ```
 $ cd $NNST_ROOT/bin/ 
-$ ./nnstreamer_example_filter  # run C/C++ example
-$ ./nnstreamer_example_filter.py  # run Python example
+$ ./nnstreamer_example_image_classification     # run C/C++ example
+$ ./nnstreamer_example_image_classification.py  # run Python example
 ```
 
 - Screenshot
@@ -160,7 +152,7 @@ Displays a video sink.
 - Run example
 ```
 $ cd $NNST_ROOT/bin/ 
-$ ./nnstreamer_example_object_detection  # run C/C++ example
+$ ./nnstreamer_example_object_detection_tflite  # run C/C++ example
 ```
 
 - Screenshot
