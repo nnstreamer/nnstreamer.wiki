@@ -99,7 +99,6 @@ $ gst-launch-1.0 textoverlay name=overlay font-desc="Sans, 26" ! \
     tensor_decoder mode=image_labeling \
     option1=tflite_model/labels.txt ! \
     overlay.text_sink
-
 ```
 
 The stream pipeline in this example is:
@@ -108,20 +107,19 @@ The stream pipeline in this example is:
                                       +- [ queue ] --------------------------------------------------------------------------------------+
 ```
 
-The same stream pipeline implementation with C-API is at ```/nnstreamer_example/example_decoder_image_labelling/```
+The same stream pipeline implementation with C-API is at ```nnstreamer-example.git/native/example_decoder_image_labelling/```
 
 
 ## Example : camera live-view image classification, decoded by user application.
 
 ```
-v4l2src -- tee -- textoverlay -- videoconvert -- ximagesink
-            |
-            --- videoscale -- tensor_converter -- tensor_filter -- tensor_sink
+[ CAM ] -- [ videoscale ] -- [ tee ] -+- [ queue ] -- [ textoverlay ] -- [ videoconvert ] -- [ ximagesink ]
+                                      +- [ queue ] -- [ videoscale ] -- [ tensor_converter ] -- [ tensor_filter ] -- [ tensor_sink ]
 ```
 
 Displays a video sink.
 
-1. `tensor_filter` for image recognition. (classification with 224x224 image).
+1. `tensor_filter` for image recognition. (classification with 224x224 image)
 2. Example application gets the buffer from `tensor_sink`, then updates recognition result to display in `textoverlay`.
 
 - Run example
@@ -138,9 +136,8 @@ $ ./nnstreamer_example_image_classification.py  # run Python example
 ## Example : camera live-view object detection, decoded by user application.
 
 ```
-v4l2src -- tee -- cairooverlay -- videoconvert -- ximagesink
-            |
-            --- videoscale -- tensor_converter -- tensor_transform -- tensor_filter -- tensor_sink
+[ CAM ] -- [ videoscale ] -- [ tee ] -+- [ queue ] -- [ videoconvert ] -- [ cairooverlay ] -- [ ximagesink ]
+                                      +- [ queue ] -- [ videoscale ] -- [ tensor_converter ] -- [ tensor_transform ] -- [ tensor_filter ] -- [ tensor_sink ]
 ```
 
 Displays a video sink.
@@ -162,11 +159,9 @@ $ ./nnstreamer_example_object_detection_tflite  # run C/C++ example
 ## Example : video mixer with NNStreamer plug-in
 
 ```
-v4l2src -- tee --------------------------------------------- videomixer -- videoconvert -- ximagesink (Mixed)
-            |                                                      |
-            --- tensor_converter -- tensor_decoder -- videoscale ---
-            |
-            --- videoconvert -- ximagesink (Original)
+[ CAM ] -- [ videoscale ] -- [ tee ] -+- [ queue ] ----------------------------------------------------------------+- [ videomixer ] -- [ videoconvert ] -- [ ximagesink (Mixed) ]
+                                      +- [ queue ] -- [ tensor_converter ] -- [ tensor_decoder ] -- [ videoscale ]-+
+                                      +- [ queue ] -- [ videoconvert ] -- [ ximagesink (Original) ]
 ```
 
 Displays two video sinks,
@@ -193,7 +188,7 @@ Two simple examples to use tensor sink.
 #### 1. 100 buffers passed to tensor sink
 
 ```
-videotestsrc -- tensor_converter -- tensor_sink
+[ videotestsrc ] -- [ tensor_converter ] -- [ tensor_sink ]
 ```
 
 Displays nothing, this sample code shows how to get buffer from tensor sink.
@@ -207,8 +202,8 @@ $ ./nnstreamer_sink_example
 #### 2. launch two pipelines
 
 ```
-videotestsrc -- tensor_converter -- tensor_sink
-                                                appsrc -- tensor_decoder -- videoconvert -- ximagesink
+[ videotestsrc ] -- [ tensor_converter ] -- [ tensor_sink ]
+                                                 [ appsrc ] -- [ tensor_decoder ] -- [ videoconvert ] -- [ ximagesink ]
 [push buffer from tensor_sink to appsrc]
 
 ```
