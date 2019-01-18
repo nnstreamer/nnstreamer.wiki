@@ -1,27 +1,6 @@
 
 This manual is successfully evaluated and verified on Ubuntu 16.04 LTS x86_64 distribution. 
 
-### Reference
-* https://developer.android.com/ndk/guides/
-* https://developer.android.com/studio/intro/
-* https://gstreamer.freedesktop.org/documentation/tutorials/android/index.html
-* https://gitlab.freedesktop.org/gstreamer/cerbero
-* https://github.com/centricular/cerbero-docs/blob/master/start.md
-
-### Pre-requisites
-* Download Android NDK
-   * wget https://dl.google.com/android/repository/android-ndk-r16b-linux-x86_64.zip
-* Download Android SDK (= Android Studio)
-   * wget https://dl.google.com/dl/android/studio/ide-zips/3.2.0.26/android-studio-ide-181.5014246-linux.zip
-* Download Gstreamr-Android prebuilt binary
-   * firefox https://gstreamer.freedesktop.org/data/pkg/android/
-* Download example applications for GStreamer
-   * git clone https://gitlab.freedesktop.org/gstreamer/gst-docs.git
-   * commit ba2cddfc17c42432cbb6f1766ea3a25bbb6fa3b0
-      * Author: Tim-Philipp M?ler <tim@centricular.com>
-      * Date: Sat Dec 8 23:28:57 2018 +0000
-      * Description: Sync version with other modules
-
 
 ### Firewall setting 
 ```bash
@@ -53,8 +32,30 @@ export ANDROID_HOME=$HOME/Android/Sdk
 export PATH=$PATH:$ANDROID_HOME
 
 ```
+### Pre-requisites
+* Download Android NDK
+   * wget https://dl.google.com/android/repository/android-ndk-r16b-linux-x86_64.zip
+* Download Android SDK (= Android Studio)
+   * wget https://dl.google.com/dl/android/studio/ide-zips/3.2.0.26/android-studio-ide-181.5014246-linux.zip
+* Download Gstreamr-Android prebuilt binary
+   * firefox https://gstreamer.freedesktop.org/data/pkg/android/
 
-### How to generate prebuilt binaries for gst-android 
+### How to compile Android application source code
+* https://developer.android.com/ndk/guides/
+* https://developer.android.com/studio/intro/
+* https://gstreamer.freedesktop.org/documentation/tutorials/android/index.html
+* Download example applications for GStreamer
+   * git clone https://gitlab.freedesktop.org/gstreamer/gst-docs.git
+   * commit ba2cddfc17c42432cbb6f1766ea3a25bbb6fa3b0
+      * Author: Tim-Philipp M?ler <tim@centricular.com>
+      * Date: Sat Dec 8 23:28:57 2018 +0000
+      * Description: Sync version with other modules
+
+### Cerbero: How to generate prebuilt binaries for gst-android 
+* https://gitlab.freedesktop.org/gstreamer/cerbero
+* https://github.com/centricular/cerbero-docs/blob/master/start.md
+
+
 You can cross-compile GStreamer for Android from a Linux host using the configuration file 'config/cross-android.cbc'. 
 ```bash
 git clone https://gitlab.freedesktop.org/gstreamer/cerbero
