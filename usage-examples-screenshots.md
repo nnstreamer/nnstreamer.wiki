@@ -89,7 +89,7 @@ $ cd ..
 $ cd $NNST_ROOT/bin/
 $ gst-launch-1.0 textoverlay name=overlay font-desc="Sans, 26" ! \
     videoconvert ! ximagesink name=img_test \
-    v4l2src name=cam_src ! videoscale ! video/x-raw,width=640,height=480,format=RGB ! \
+    v4l2src name=cam_src ! videoconvert ! video/x-raw,width=640,height=480,format=RGB ! \
     tee name=t_raw \
     t_raw. ! queue ! overlay.video_sink \
     t_raw. ! queue ! videoscale ! video/x-raw,width=224,height=224 ! \
@@ -103,8 +103,8 @@ $ gst-launch-1.0 textoverlay name=overlay font-desc="Sans, 26" ! \
 
 The stream pipeline in this example is:
 ```
-[ CAM ] -- [ videoscale ] -- [ tee ] -+- [ queue ] -- [ videoscale ] -- [ tensor_converter ] -- [ tensor_filter ] -- [ tensor_decoder ] -+- [ textoverlay ] -- [ videoconvert ] -- [ ximagesink ]
-                                      +- [ queue ] --------------------------------------------------------------------------------------+
+[ CAM ] -- [ videoconvert ] -- [ tee ] -+- [ queue ] -- [ videoscale ] -- [ tensor_converter ] -- [ tensor_filter ] -- [ tensor_decoder ] -+- [ textoverlay ] -- [ videoconvert ] -- [ ximagesink ]
+                                        +- [ queue ] --------------------------------------------------------------------------------------+
 ```
 
 The same stream pipeline implementation with C-API is at ```nnstreamer-example.git/native/example_decoder_image_labelling/```
@@ -113,8 +113,8 @@ The same stream pipeline implementation with C-API is at ```nnstreamer-example.g
 ## Example : camera live-view image classification, decoded by user application.
 
 ```
-[ CAM ] -- [ videoscale ] -- [ tee ] -+- [ queue ] -- [ textoverlay ] -- [ videoconvert ] -- [ ximagesink ]
-                                      +- [ queue ] -- [ videoscale ] -- [ tensor_converter ] -- [ tensor_filter ] -- [ tensor_sink ]
+[ CAM ] -- [ videoconvert ] -- [ tee ] -+- [ queue ] -- [ textoverlay ] -- [ videoconvert ] -- [ ximagesink ]
+                                        +- [ queue ] -- [ videoscale ] -- [ tensor_converter ] -- [ tensor_filter ] -- [ tensor_sink ]
 ```
 
 Displays a video sink.
@@ -136,8 +136,8 @@ $ ./nnstreamer_example_image_classification.py  # run Python example
 ## Example : camera live-view object detection, decoded by user application.
 
 ```
-[ CAM ] -- [ videoscale ] -- [ tee ] -+- [ queue ] -- [ videoconvert ] -- [ cairooverlay ] -- [ ximagesink ]
-                                      +- [ queue ] -- [ videoscale ] -- [ tensor_converter ] -- [ tensor_transform ] -- [ tensor_filter ] -- [ tensor_sink ]
+[ CAM ] -- [ videoconvert ] -- [ tee ] -+- [ queue ] -- [ videoconvert ] -- [ cairooverlay ] -- [ ximagesink ]
+                                        +- [ queue ] -- [ videoscale ] -- [ tensor_converter ] -- [ tensor_transform ] -- [ tensor_filter ] -- [ tensor_sink ]
 ```
 
 Displays a video sink.
@@ -159,9 +159,9 @@ $ ./nnstreamer_example_object_detection_tflite  # run C/C++ example
 ## Example : video mixer with NNStreamer plug-in
 
 ```
-[ CAM ] -- [ videoscale ] -- [ tee ] -+- [ queue ] ----------------------------------------------------------------+- [ videomixer ] -- [ videoconvert ] -- [ ximagesink (Mixed) ]
-                                      +- [ queue ] -- [ tensor_converter ] -- [ tensor_decoder ] -- [ videoscale ]-+
-                                      +- [ queue ] -- [ videoconvert ] -- [ ximagesink (Original) ]
+[ CAM ] -- [ videoconvert ] -- [ tee ] -+- [ queue ] ----------------------------------------------------------------+- [ videomixer ] -- [ videoconvert ] -- [ ximagesink (Mixed) ]
+                                        +- [ queue ] -- [ tensor_converter ] -- [ tensor_decoder ] -- [ videoscale ]-+
+                                        +- [ queue ] -- [ videoconvert ] -- [ ximagesink (Original) ]
 ```
 
 Displays two video sinks,
