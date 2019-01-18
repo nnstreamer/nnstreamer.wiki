@@ -40,7 +40,7 @@ export PATH=$PATH:$ANDROID_HOME
 * Download Gstreamr-Android prebuilt binary
    * firefox https://gstreamer.freedesktop.org/data/pkg/android/
 
-### How to compile Android application source code
+### .apk: How to compile Android application source code
 * https://developer.android.com/ndk/guides/
 * https://developer.android.com/studio/intro/
 * https://gstreamer.freedesktop.org/documentation/tutorials/android/index.html
