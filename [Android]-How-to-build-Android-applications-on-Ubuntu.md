@@ -1,5 +1,5 @@
 
-This manual is successfully evaluated and verified on Ubuntu 16.04 LTS x86_64 distribution. 
+This manual is written for developing GStreamer-based Android application (.apk). It is successfully evaluated and verified on Ubuntu 16.04 LTS x86_64 distribution. 
 
 
 ### Firewall setting 
