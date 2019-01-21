@@ -16,7 +16,7 @@ Element-to-Queue / Queue-to-element stream data transmission included. (yes.. qu
 5. The code quality should be kept high enough to be
     - Upstreamable to gstreamer-plugins-good.
     - Readable to external contributors.
-
+6. Independent sub-plugings, run-time attachable/detachable. Independently built.
 
 
 
