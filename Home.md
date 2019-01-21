@@ -3,6 +3,7 @@ Welcome to the nnstreamer wiki!
 * Announcements
     - [[Release Notes]]
     - [[NNStreamer Conferences]]
+    - [[Development Plans]]
 
 * Design
     - [[Architectural Description]]
