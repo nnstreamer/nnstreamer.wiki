@@ -8,9 +8,9 @@ This manual is written for developing GStreamer-based Android application (.apk)
 1. Proxy: File - Settings Appearance & Behavior - System Settings - HTTP Proxy 
 2. SSL certificate: File - Settings - Tools - Server Certificates 
 3. Check gradle.properties
+systemProp.http.proxyHost=10.112.1.184
+systemProp.https.proxyHost=10.112.1.184
 systemProp.https.proxyPort=8080
-systemProp.http.proxyHost=192.168.1.1
-systemProp.https.proxyHost=192.168.1.1
 systemProp.http.proxyPort=8080
 ```
 
