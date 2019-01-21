@@ -30,6 +30,16 @@ As of 2018/10/13, we support 16.04 and 18.04
 ## Build examples (Ubuntu 16.04)
 * https://github.com/nnsuite/nnstreamer/blob/master/Documentation/getting-started.md
 
+- Install related packages before building nnstreamer and examples.
+1. ninja-build, meson (>=0.40)
+2. liborc (>=0.4.17, optional)
+3. tensorflow, protobuf (>=3.4.0)
+4. tensorflow-lite
+
+- Build options (meson)
+1. enable-tensorflow : default true, add option to disable tensorflow (-Denable-tensorflow=false)
+2. enable-tensorflow-lite : default true, add option to disable tensorflow-lite (-Denable-tensorflow-lite=false)
+
 - Build source code
 ```
 # Install packages for python example
@@ -38,9 +48,9 @@ $ sudo apt-get install python-gst-1.0 python3-gst-1.0
 $ sudo apt-get install python-gst-1.0-dbg python3-gst-1.0-dbg
 
 # Set your own path to install libs and header files
-$ export NNST_ROOT=$HOME/nnstreamer  
+$ export NNST_ROOT=$HOME/nnstreamer
 $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
-$ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib
+$ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib/gstreamer-1.0
 
 # Dowload source, then compile it.
 # Build and install nnstreamer
@@ -76,10 +86,7 @@ $ wget https://github.com/nnsuite/testcases/raw/master/DeepLearningModels/tensor
 $ cd ..
 ```
 
-
-
 ***
-
 
 # Usage Examples
 
@@ -89,7 +96,7 @@ $ cd ..
 $ cd $NNST_ROOT/bin/
 $ gst-launch-1.0 textoverlay name=overlay font-desc="Sans, 26" ! \
     videoconvert ! ximagesink name=img_test \
-    v4l2src name=cam_src ! videoconvert ! video/x-raw,width=640,height=480,format=RGB ! \
+    v4l2src name=cam_src ! videoconvert ! videoscale ! video/x-raw,width=640,height=480,format=RGB ! \
     tee name=t_raw \
     t_raw. ! queue ! overlay.video_sink \
     t_raw. ! queue ! videoscale ! video/x-raw,width=224,height=224 ! \
@@ -103,8 +110,8 @@ $ gst-launch-1.0 textoverlay name=overlay font-desc="Sans, 26" ! \
 
 The stream pipeline in this example is:
 ```
-[ CAM ] -- [ videoconvert ] -- [ tee ] -+- [ queue ] -- [ videoscale ] -- [ tensor_converter ] -- [ tensor_filter ] -- [ tensor_decoder ] -+- [ textoverlay ] -- [ videoconvert ] -- [ ximagesink ]
-                                        +- [ queue ] --------------------------------------------------------------------------------------+
+[CAM] - [videoconvert] - [videoscale] - [tee] -+- [queue] - [videoscale] - [tensor_converter] - [tensor_filter] - [tensor_decoder] -+- [textoverlay] - [videoconvert] - [ximagesink]
+                                               +- [queue] --------------------------------------------------------------------------+
 ```
 
 The same stream pipeline implementation with C-API is at ```nnstreamer-example.git/native/example_decoder_image_labelling/```
@@ -113,8 +120,8 @@ The same stream pipeline implementation with C-API is at ```nnstreamer-example.g
 ## Example : camera live-view image classification, decoded by user application.
 
 ```
-[ CAM ] -- [ videoconvert ] -- [ tee ] -+- [ queue ] -- [ textoverlay ] -- [ videoconvert ] -- [ ximagesink ]
-                                        +- [ queue ] -- [ videoscale ] -- [ tensor_converter ] -- [ tensor_filter ] -- [ tensor_sink ]
+[CAM] - [videoconvert] - [videoscale] - [tee] -+- [queue] - [textoverlay] - [videoconvert] - [ximagesink]
+                                               +- [queue] - [videoscale] - [tensor_converter] - [tensor_filter] - [tensor_sink]
 ```
 
 Displays a video sink.
@@ -136,8 +143,8 @@ $ ./nnstreamer_example_image_classification.py  # run Python example
 ## Example : camera live-view object detection, decoded by user application.
 
 ```
-[ CAM ] -- [ videoconvert ] -- [ tee ] -+- [ queue ] -- [ videoconvert ] -- [ cairooverlay ] -- [ ximagesink ]
-                                        +- [ queue ] -- [ videoscale ] -- [ tensor_converter ] -- [ tensor_transform ] -- [ tensor_filter ] -- [ tensor_sink ]
+[CAM] - [videoconvert] - [videoscale] - [tee] -+- [queue] - [videoconvert] - [cairooverlay] - [ximagesink]
+                                               +- [queue] - [videoscale] - [tensor_converter] - [tensor_transform] - [tensor_filter] - [tensor_sink]
 ```
 
 Displays a video sink.
@@ -159,15 +166,15 @@ $ ./nnstreamer_example_object_detection_tflite  # run C/C++ example
 ## Example : video mixer with NNStreamer plug-in
 
 ```
-[ CAM ] -- [ videoconvert ] -- [ tee ] -+- [ queue ] ----------------------------------------------------------------+- [ videomixer ] -- [ videoconvert ] -- [ ximagesink (Mixed) ]
-                                        +- [ queue ] -- [ tensor_converter ] -- [ tensor_decoder ] -- [ videoscale ]-+
-                                        +- [ queue ] -- [ videoconvert ] -- [ ximagesink (Original) ]
+[CAM] - [videoconvert] - [videoscale] - [tee] -+- [queue] -------------------------------------------------------+- [videomixer] - [videoconvert] -- [ximagesink (Mixed)]
+                                               +- [queue] - [tensor_converter] - [tensor_decoder] - [videoscale]-+
+                                               +- [queue] - [videoconvert] - [ximagesink (Original)]
 ```
 
 Displays two video sinks,
 
 1. Original from cam
-2. Mixed : original + scaled (tensor_converter-tensor_dec-videoscale)
+2. Mixed : original + scaled (tensor_converter-tensor_decoder-videoscale)
 
 In pipeline, converter-decoder passes video frame.
 
@@ -188,7 +195,7 @@ Two simple examples to use tensor sink.
 #### 1. 100 buffers passed to tensor sink
 
 ```
-[ videotestsrc ] -- [ tensor_converter ] -- [ tensor_sink ]
+[videotestsrc] - [tensor_converter] - [tensor_sink]
 ```
 
 Displays nothing, this sample code shows how to get buffer from tensor sink.
@@ -202,8 +209,8 @@ $ ./nnstreamer_sink_example
 #### 2. launch two pipelines
 
 ```
-[ videotestsrc ] -- [ tensor_converter ] -- [ tensor_sink ]
-                                                 [ appsrc ] -- [ tensor_decoder ] -- [ videoconvert ] -- [ ximagesink ]
+[videotestsrc] - [tensor_converter] - [tensor_sink]
+                                                   [appsrc] - [tensor_decoder] - [videoconvert] - [ximagesink]
 [push buffer from tensor_sink to appsrc]
 
 ```
