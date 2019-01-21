@@ -5,4 +5,4 @@ Agenda
 - Android support
 - Sharing Yocto experiences
 
-Banquet: https://store.naver.com/restaurants/detail?id=33500262 , sponsored by Samsung.
+Banquet: https://store.naver.com/restaurants/detail?id=33500262
