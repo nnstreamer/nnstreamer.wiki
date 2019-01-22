@@ -1,14 +1,43 @@
 2019.1Q
 - https://github.com/nnsuite/nnstreamer/issues/998
 
-2020
-- Distributed NN Pipeline
-- Qos and Soft Real-Time Scheduling
-- N-bit Tensor Support (e.g., 5bit tensor)
-    - Need to look at NPU tensor formats.
 
-2021
-- Training in the pipeline.
+
+***
+
+- Contiuous Tasks: BC3, NR2, NR3, NR4
+- **Bold**: key feature of the release.
+- (s) : start of the task
+- (c) : continuing the task
+- (p) : partial ("core" only)
+- Release versions are tentative. If we have notable key features, second digit will be incremented.
+
+|    | Release | Plat/Prod     | External     | Build/CI | NNFW | Upstream | NFR |
+| :---- | :------ | :---------- | :--------- | :------------ | :----------- | :---------- | :----------- |
+|  2019.1 | 0.1.0 <br /> | PP1-a <br /> PP5 |  | **BC1**  | **NN2** | | **NR5-a** |
+| 2019 1Q   | 0.2.0 | PP1-b <br /> **PP2** <br /> PP3 | **E1** | BC4 <br /> BC5 <br /> BC6 | | | NR1(s)<br />NR5-b/c<br />NR6 |
+| 2019 2Q | 0.3.0 | PP1-c <br /> **PP4** | **E2**|  | **NN1**| | NR1(c)<br />NR7 |
+| 2019 3Q | 1.0.0 |         |  E4<br />**E6**     |          | NN3<br />**NN4** |   | NR8<br />NR9  |
+| 2019 4Q | 1.1.0 | PP6 | **E3** | BC2<br />BC7 | NN5 | **UP1**(p)<br />**UP2** |   |
+
+
+<table>
+<tr>
+  <th>Year</th>
+  <th>Version</th>
+  <th>Key Feature</th>
+</tr>
+<tr>
+  <td rowspan=3>2020</td>
+  <td rowspan=3>2.x</td>
+  <td>Soft Real-Time and Qos Support (throttling filters)</td>
+</tr>
+<tr><td>Distributed NN Pipeline</td></tr>
+<tr><td>N-bit Tensor Support (for quantization)</td></tr>
+<tr><td>2021</td><td>3.0</td><td>In-Pipeline Model (Re)Training</td></tr>
+</table>
+
+***
 
 
 Item Lists
@@ -65,38 +94,3 @@ Item Lists
     * 9 tensor_scaler: first, determine if we need this? (MT/SIMD/Pyramid implementation)
 
 
-
-
-***
-
-- Contiuous Tasks: BC3, NR2, NR3, NR4
-- **Bold**: key feature of the release.
-- (s) : start of the task
-- (c) : continuing the task
-- (p) : partial ("core" only)
-- Release versions are tentative. If we have notable key features, second digit will be incremented.
-
-|    | Release | Plat/Prod     | External     | Build/CI | NNFW | Upstream | NFR |
-| :---- | :------ | :---------- | :--------- | :------------ | :----------- | :---------- | :----------- |
-|  2019.1 | 0.1.0 <br /> | PP1-a <br /> PP5 |  | **BC1**  | **NN2** | | **NR5-a** |
-| 2019 1Q   | 0.2.0 | PP1-b <br /> **PP2** <br /> PP3 | **E1** | BC4 <br /> BC5 <br /> BC6 | | | NR1(s)<br />NR5-b/c<br />NR6 |
-| 2019 2Q | 0.3.0 | PP1-c <br /> **PP4** | **E2**|  | **NN1**| | NR1(c)<br />NR7 |
-| 2019 3Q | 1.0.0 |         |  E4<br />**E6**     |          | NN3<br />**NN4** |   | NR8<br />NR9  |
-| 2019 4Q | 1.1.0 | PP6 | **E3** | BC2<br />BC7 | NN5 | **UP1**(p)<br />**UP2** |   |
-
-
-<table>
-<tr>
-  <th>Year</th>
-  <th>Version</th>
-  <th>Key Feature</th>
-</tr>
-<tr>
-  <td rowspan=3>2020</td>
-  <td rowspan=3>2.x</td>
-  <td>Soft Real-Time and Qos Support (throttling filters)</td>
-</tr>
-<tr><td>Distributed NN Pipeline</td></tr>
-<tr><td>N-bit Tensor Support (for quantization)</td></tr>
-<tr><td>2021</td><td>3.0</td><td>In-Pipeline Model (Re)Training</td></tr>
-</table>
