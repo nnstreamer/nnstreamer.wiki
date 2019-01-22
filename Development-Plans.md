@@ -82,6 +82,24 @@ Item Lists
 | 2019 2Q | 0.3.0 | PP1-c <br /> **PP4** | **E2**|  | **NN1**| | NR1(c)<br />NR7 |
 | 2019 3Q | 1.0.0 |         |  E4<br />**E6**     |          | NN3<br />**NN4** |   | NR8<br />NR9  |
 | 2019 4Q | 1.0.1 | PP6 | **E3** | BC2<br />BC7 | NN5 | **UP1**(p)<br />**UP2** |   |
-| 2020    | 1.1.0 <td colspan=6> Upstreamable Quality |
-| 2020    | 2.0   <td colspan=6> N-bit Tensor Support (for NPU quantization) <br /> Distributed NN Pipeline <br />Soft-Real-Time and QoS Support
-| 2021    | 3.0   <td colspan=6> In-Pipeline Model (Re)Training.
+
+
+<table>
+<tr>
+  <th>Year</th>
+  <th>Version</th>
+  <th>Key Feature</th>
+</tr>
+<tr>
+  <td rowspan=4>2020</td>
+  <td>1.1.0</td>
+  <td>Upstreamable Quality</td>
+</tr>
+<tr>
+  <td rowspan=3>2.x</td>
+  <td>Soft Real-Time and Qos Support (throttling filters)</td>
+</tr>
+<tr><td>Distributed NN Pipeline</td></tr>
+<tr><td>N-bit Tensor Support (for quantization)</td></tr>
+<tr><td>2021</td><td>3.0</td><td>In-Pipeline Model (Re)Training</td></tr>
+</table>
