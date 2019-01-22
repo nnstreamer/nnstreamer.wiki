@@ -5,6 +5,7 @@
 - Distributed NN Pipeline
 - Qos and Soft Real-Time Scheduling
 - N-bit Tensor Support (e.g., 5bit tensor)
+    - Need to look at NPU tensor formats.
 
 2021
 - Training in the pipeline.
