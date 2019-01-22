@@ -3,7 +3,10 @@
 
 Item Lists
 - [PP] Platform / Product
-    * 1 Tizen Release (Public OBS + Review.tizen.org)
+    * 1 Tizen Release
+        * a Public OBS (devel)
+        * b Review.tizen.org
+        * c Public OBS (Tizen:Unified)
     * 2 Android Example App (nnstreamer-example.git)
     * 3 Android Execution of Project:NS pipeline
     * 4 Yocto Release (Need survey on Yocto releasing procedures)
@@ -52,5 +55,5 @@ Item Lists
 
 |    |     | Platform/Product     | External     | Build / CI | NNFW | Upstream | NFR |
 | :---- | :------ | :---------- | -----------: | ------------: | -----------: | --------------: | ------------: |
-|  2019 1Q | 0.1.0 | Android App <br />Example | Tizen Cell Contents | More Stuff   | And Again    |
+|  2019 1Q | 0.1.0 | PP1-a <br /> |  | BC1  | NN2 (cont)   | | NR3 (cont) <br /> NR5-a |
 |     | Put Pipes In | Like this | |
