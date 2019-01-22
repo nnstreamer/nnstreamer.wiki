@@ -79,8 +79,20 @@ cerbero -c config/cross-android-arm64.cbc package gstreamer-1.0
 * Q: error: undefined reference to 'gst_plugin_coreelements_register'
    * A: You need to use 'gradle' of Android studio instead of 'nkd-build' command.
 
-* Q: gradle generates the "/usr/bin/ld.gold: error: cannot open crti.o: ..." error message
-   * A: We recommend that you try to use NDK r16b instead of latest version such as NDK r18b/ndk-bundle of Android Studio).
+* Q: 'gradle' command generates the "/usr/bin/ld.gold: error: cannot open crti.o: ..." error message
+   * A: Do not install NDK in the Android Studio. Note that you must use NDK r16b (old version) instead of latest version such as NDK r18b/ndk-bundle of Android Studio). Please specify NDK path at "File - Project Structure - SDK Location - Android NDK Location".  
+
+
+* Q: Can we generate .apk on the Ubuntu console?
+   * A: Sure, If you have to write just C/C++ source code, please use 'ndk-build' command. If you have to develop JNI-based JAVA GUI applications, you can use 'gradlew' command on Ubuntu console.
+   ```
+   $ cd gst-docs/examples/tutorials/android/android-tutorial-1
+   $ ndk-build
+   $ cd gst-docs/examples/tutorials/android/
+   $ ../gradlew build
+   $ find . -name *.apk
+   ```
+
 
 * Q:  Android emulator on AWS/X86_64 EC2 (Your CPU does not support required features (VT-x or SVM).
    * A: You can not basically run the Android emulator on AWS/X86_64 because a AWS instance is running on KVM hypervisor. You must develop on a Linux computer that supports VT-x or SVM. Or use an Android virtual devices based on an ARM system image. However, in this case, it is 10x slower than hardware accelerated virtualization.  [Genymotion Cloud](https://aws.amazon.com/marketplace/seller-profile?id=933724b4-d35f-4266-905e-e52e4792bc45) 
@@ -271,6 +283,3 @@ $ find . -name *.so | xargs ls -alh
 $ readelf  -s ./libgstreamer_android.so  | wc -l
 30760
 ```
-
-* Q: Can we generate .apk on the Ubuntu console?
-   * A: Sure, If you have to write just C/C++ source code, please use 'ndk-build' command. If you have to develop JNI-based JAVA GUI applications, you can use 'gradlew' command on Ubuntu console.
