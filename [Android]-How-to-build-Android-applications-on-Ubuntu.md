@@ -71,16 +71,16 @@ cerbero -c config/cross-android-arm64.cbc package gstreamer-1.0
 ### Troubleshooting
 
 * Q: Install missing platform(s) and sync project
-   * A: Just press a link to install required packages
+   * A: Just press a link to install required packages.
 
 * Q: Failed to update the version of the Android Gradle plugin.
-   * A: Just press a link to install required packages
+   * A: Just press a link to install required packages.
 
 * Q: error: undefined reference to 'gst_plugin_coreelements_register'
-   * A: You need to use gradle of Android studio instead of nkd-build command
+   * A: You need to use 'gradle' of Android studio instead of 'nkd-build' command.
 
 * Q: /usr/bin/ld.gold: error: cannot open crti.o with gradle
-   * A: I recommend that you try to use NDK r16b instead of latest version such as NDK r18b/ndk-bundle of Android Studio)
+   * A: We recommend that you try to use NDK r16b instead of latest version such as NDK r18b/ndk-bundle of Android Studio).
 
 * Q:  Android emulator on AWS/X86_64 EC2 (Your CPU does not support required features (VT-x or SVM).
    * A: You can not basically run the Android emulator on AWS/X86_64 because a AWS instance is running on KVM hypervisor. You must develop on a Linux computer that supports VT-x or SVM. Or use an Android virtual devices based on an ARM system image. However, in this case, it is 10x slower than hardware accelerated virtualization.  [Genymotion Cloud](https://aws.amazon.com/marketplace/seller-profile?id=933724b4-d35f-4266-905e-e52e4792bc45) 
