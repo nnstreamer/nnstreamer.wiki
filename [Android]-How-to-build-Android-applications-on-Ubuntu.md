@@ -52,6 +52,8 @@ export ANDROID_SDK=$HOME/Android/Sdk
       * Date: Sat Dec 8 23:28:57 2018 +0000
       * Description: Sync version with other modules
 * Compile source code of your Android application with Android Studio (e.g., ./android-studio/bin/studio.sh)
+   * File - Sync project with Gradles (Press a circle arrow icon that is located at up-right.)
+   * Build - Build Bundle/APK - Build APK
 
 ### Cerbero: How to generate prebuilt binaries for gst-android 
 * https://gitlab.freedesktop.org/gstreamer/cerbero
