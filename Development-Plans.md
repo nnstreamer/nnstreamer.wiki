@@ -44,7 +44,9 @@ Item Lists
     * 3 Documentation (wiki, readme, AD) (CONTINUOUS TASK)
     * 4 Test cases, example apps (CONTINUOUS TASK)
     * 5 Plug & Play Subplugins for custom filter, filter, decoder
-        - Need deployment tests!
+        * a Runtime-attachable filter/decoder/custom filters
+        * b Need deployment tests
+        * c Independently built filter/decoder/custom filters
     * 6 Performance overhead analysis & how-to-do survey
     * 7 Open-sourcing MTCNN example, release as an advanced example.
     * 8 QUEUE! We need to learn more about queue and synchronization.
@@ -54,6 +56,6 @@ Item Lists
 
 
 |    |     | Platform/Product     | External     | Build / CI | NNFW | Upstream | NFR |
-| :---- | :------ | :---------- | -----------: | ------------: | -----------: | --------------: | ------------: |
+| :---- | :------ | :---------- | :--------- | :------------ | :----------- | :---------- | :----------- |
 |  2019 1Q | 0.1.0 | PP1-a <br /> |  | BC1  | NN2 (cont)   | | NR3 (cont) <br /> NR5-a |
 |     | Put Pipes In | Like this | |
