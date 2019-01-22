@@ -1,5 +1,5 @@
 
-This manual is written for developing Android application (.apk) based on GStreamer. The manual is successfully evaluated and verified on Ubuntu 16.04 LTS x86_64 distribution. 
+This manual is written for developing Android application (.apk) based on GStreamer. The manual is successfully evaluated and verified on Ubuntu 16.04 LTS x86_64 distribution. We assume that you dowload the required files into /var/www/gst-android/ folder. 
 
 
 ### Firewall setting 
@@ -88,8 +88,7 @@ cerbero -c config/cross-android-arm64.cbc package gstreamer-1.0
    ```
    $ cd gst-docs/examples/tutorials/android/android-tutorial-1
    $ ndk-build
-   $ cd gst-docs/examples/tutorials/android/
-   $ ../gradlew build
+   $ ../gradlew build -Dorg.gradle.java.home=/var/www/gst-android/android-studio/jre
    $ find . -name *.apk
    ```
 
