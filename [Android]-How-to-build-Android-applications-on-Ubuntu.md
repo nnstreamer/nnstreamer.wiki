@@ -21,7 +21,7 @@ Note that Android studio use 'Gradle' instead of 'ndk-build' command to build An
 ```bash
 $ vi ~/.bashrc
 
-## Prebuilt Gstreamer binary for Android, gst-root-android
+## Gstreamr-Android prebuilt binary setting, gst-root-android
 export GSTREAMER_ROOT_ANDROID=/var/www/gst-android/gst_root_android
 
 ## Android NDK/SDK setting
