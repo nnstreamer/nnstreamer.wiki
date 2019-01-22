@@ -4,7 +4,7 @@ This manual is written for developing GStreamer-based Android application (.apk)
 
 ### Firewall setting 
 ```bash
-## Android Studio
+## Proxy setting to run Android Studio in the office
 1. Proxy: File - Settings Appearance & Behavior - System Settings - HTTP Proxy 
 2. SSL certificate: File - Settings - Tools - Server Certificates 
 3. Check gradle.properties
