@@ -9,6 +9,7 @@ Welcome to the nnstreamer wiki!
     - [[Architectural Description]]
     - [[Design External Save Format for other/tensor and other/tensors Stream for TypeFind]]
     - [[Synchronization Policies at Mux and Merge]]
+    - [[Some Ideas about NNStreamer in Training & Deploy Model for Edge Device]]
 
 * Developer Guide
     - [[How to build, install, and use|how-to-build-install-use]]
