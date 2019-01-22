@@ -9,9 +9,10 @@ This manual is written for developing Android application (.apk) based on GStrea
 2. SSL certificate: File - Settings - Tools - Server Certificates 
 3. Check gradle.properties
 systemProp.http.proxyHost=10.112.1.184
+systemProp.http.proxyPort=8080
 systemProp.https.proxyHost=10.112.1.184
 systemProp.https.proxyPort=8080
-systemProp.http.proxyPort=8080
+
 ```
 
 
