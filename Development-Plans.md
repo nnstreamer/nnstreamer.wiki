@@ -47,6 +47,7 @@ Item Lists
     * 5 Keras (Low Priority)
 - [UP] Upstream Preparation & Public Relations
     * 1 main body: after Build/CI items are cleared.
+        * Partially, we can start with core elements. (start as early as possible)
     * 2 typefind: after tensor_save/load is implemented. 
 - [NR] NFR (Non-Functional Requirements)
     * 1 Dynamic pipeline topology without pause/resume (LONG-TERM TASK. Requiring to touch a lot of elements)
@@ -81,7 +82,7 @@ Item Lists
 | 2019 1Q   | 0.2.0 | PP1-b <br /> **PP2** <br /> PP3 | **E1** | BC4 <br /> BC5 <br /> BC6 | | | NR1(s)<br />NR5-b/c<br />NR6 |
 | 2019 2Q | 0.3.0 | PP1-c <br /> **PP4** | **E2**|  | **NN1**| | NR1(c)<br />NR7 |
 | 2019 3Q | 1.0.0 |         |  E4<br />**E6**     |          | NN3<br />**NN4** |   | NR8<br />NR9  |
-| 2019 4Q | 1.0.1 | PP6 | **E3** | BC2<br />BC7 | NN5 | **UP1**(p)<br />**UP2** |   |
+| 2019 4Q | 1.1.0 | PP6 | **E3** | BC2<br />BC7 | NN5 | **UP1**(p)<br />**UP2** |   |
 
 
 <table>
@@ -91,11 +92,7 @@ Item Lists
   <th>Key Feature</th>
 </tr>
 <tr>
-  <td rowspan=4>2020</td>
-  <td>1.1.0</td>
-  <td>Upstreamable Quality</td>
-</tr>
-<tr>
+  <td rowspan=3>2020</td>
   <td rowspan=3>2.x</td>
   <td>Soft Real-Time and Qos Support (throttling filters)</td>
 </tr>
