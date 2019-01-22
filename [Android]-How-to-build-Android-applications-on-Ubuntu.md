@@ -21,17 +21,17 @@ Note that Android studio use 'Gradle' instead of 'ndk-build' command to build An
 ```bash
 $ vi ~/.bashrc
 
-## gst-root-android, Android NDK/SDK
+## Prebuilt Gstreamer binary for Android, gst-root-android
 export GSTREAMER_ROOT_ANDROID=/var/www/gst-android/gst_root_android
 
-#export ANDROID_NDK=$HOME/Android/Sdk/ndk-bundle
+## Android NDK/SDK setting
+# export ANDROID_NDK=$HOME/Android/Sdk/ndk-bundle
 export ANDROID_NDK=/var/www/gst-android/android-ndk-r16b
 export PATH=$ANDROID_NDK:$PATH
 
-export ANDROID_SDK=$HOME/Android/Sdk
 export ANDROID_HOME=$HOME/Android/Sdk
 export PATH=$PATH:$ANDROID_HOME
-
+export ANDROID_SDK=$HOME/Android/Sdk
 ```
 ### Pre-requisites
 * Download Android NDK
