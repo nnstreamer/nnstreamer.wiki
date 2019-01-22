@@ -84,12 +84,14 @@ cerbero -c config/cross-android-arm64.cbc package gstreamer-1.0
 
 
 * Q: Can we generate .apk on the Ubuntu console?
-   * A: Sure, If you have to write just C/C++ source code, please use 'ndk-build' command. If you have to develop JNI-based JAVA GUI applications, you can use 'gradlew' command on Ubuntu console.
+   * A: Sure, Please refer to https://developer.android.com/studio/build/building-cmdline. If you have to write just C/C++ source code, please use 'ndk-build' command. If you have to develop JNI-based JAVA GUI applications, you can use 'gradlew' command on Ubuntu console.
    ```
    $ cd gst-docs/examples/tutorials/android/android-tutorial-1
    $ ndk-build
    $ ../gradlew build -Dorg.gradle.java.home=/var/www/gst-android/android-studio/jre
    $ find . -name *.apk
+   $ adb install -r {path-to-your-bild-folder}/{yourAppName}.apk
+   $ ../gradlew clean
    ```
 
 
