@@ -45,12 +45,13 @@ export ANDROID_SDK=$HOME/Android/Sdk
 * https://developer.android.com/ndk/guides/
 * https://developer.android.com/studio/intro/
 * https://gstreamer.freedesktop.org/documentation/tutorials/android/index.html
-* Download example applications for GStreamer
+* Download example applications for GStreamer from gst-docs.git repository
    * git clone https://gitlab.freedesktop.org/gstreamer/gst-docs.git
    * commit ba2cddfc17c42432cbb6f1766ea3a25bbb6fa3b0
       * Author: Tim-Philipp M?ler < tim@centricular.com >
       * Date: Sat Dec 8 23:28:57 2018 +0000
       * Description: Sync version with other modules
+* Compile source code of your Android application with Android Studio (e.g., ./android-studio/bin/studio.sh)
 
 ### Cerbero: How to generate prebuilt binaries for gst-android 
 * https://gitlab.freedesktop.org/gstreamer/cerbero
