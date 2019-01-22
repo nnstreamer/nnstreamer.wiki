@@ -79,7 +79,7 @@ cerbero -c config/cross-android-arm64.cbc package gstreamer-1.0
 * Q: error: undefined reference to 'gst_plugin_coreelements_register'
    * A: You need to use 'gradle' of Android studio instead of 'nkd-build' command.
 
-* Q: /usr/bin/ld.gold: error: cannot open crti.o with gradle
+* Q: gradle generates the "/usr/bin/ld.gold: error: cannot open crti.o: ..." error message
    * A: We recommend that you try to use NDK r16b instead of latest version such as NDK r18b/ndk-bundle of Android Studio).
 
 * Q:  Android emulator on AWS/X86_64 EC2 (Your CPU does not support required features (VT-x or SVM).
