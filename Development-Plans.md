@@ -2,50 +2,53 @@
 - https://github.com/nnsuite/nnstreamer/issues/998
 
 Item Lists
-- Platform / Product
-    - Tizen Release (Public OBS + Review.tizen.org)
-    - Android Example App (nnstreamer-example.git)
-    - Android Execution of Project:NS pipeline
-    - Yocto Release (Need survey on Yocto releasing procedures)
-    - Ubuntu (PPA)
-    - "Demonstration Only": iOS, macOS, Windows, OBS (openSUSE) for SUSE/Fedora
-- External (or any new plugin needs)
-    - ROS1
-    - ROS2 (Required by future products)
-    - Protobuf
-    - IIO (input only)
-    - LIDAR / RADAR (input only)
-    - save/load
-- Build / CI
-    - Meson (migration from cmake)
-    - Cerbero (don't know if we can take this as "primary" build system.)
-    - (maintenance) Launchpad-PPA, OBS, AWS + TAOS-CI
-    - Repository resturcture: nnstreamer.git will have core codes only (upstreamable)
+- [PP] Platform / Product
+    * 1 Tizen Release (Public OBS + Review.tizen.org)
+    * 2 Android Example App (nnstreamer-example.git)
+    * 3 Android Execution of Project:NS pipeline
+    * 4 Yocto Release (Need survey on Yocto releasing procedures)
+    * 5 Ubuntu (PPA)
+    * 6 "Demonstration Only": iOS, macOS, Windows, OBS (openSUSE) for SUSE/Fedora
+- [E] External (or any new plugin needs)
+    * 1 ROS1
+    * 2 ROS2 (Required by future products)
+    * 3 Protobuf
+    * 4 IIO (input only)
+    * 5 LIDAR / RADAR (input only)
+    * 6 save/load
+- [BC] Build / CI
+    * 1 Meson (migration from cmake)
+    * 2 Cerbero (don't know if we can take this as "primary" build system.)
+    * 3 (maintenance) Launchpad-PPA, OBS, AWS + TAOS-CI
+    * 4 Repository resturcture: nnstreamer.git will have core codes only (upstreamable)
         - nnstreamer-example.git for all example apps. nnstreamer-ros for ROS pkgs. nnstreamer-nnfw for NNFW subplugins, ...
         - Objectives: No external dependencies (except for those GST already has and testing) for nnstreamer.git
-    - Packaging restructure
-    - App Test (Tizen, Android, Ubuntu)
-- NNFW
-    - Caffe2 (High Priority)
-    - Tensorflow (High Priority)
-    - Caffe (Mid Priority)
-    - PyTorch (Mid Priority)
-    - Keras (Low Priority)
-- Upstream Preparation & Public Relations
-    - main body: after Build/CI items are cleared.
-    - typefind: after tensor_save/load is implemented. 
-- NFR (Non-Functional Requirements)
-    - Dynamic pipeline topology without pause/resume (LONG-TERM TASK. Requiring to touch a lot of elements)
-    - Mem check (leak, memcpy, size) (CONTINUOUS TASK. Automate this!)
-    - Documentation (wiki, readme, AD) (CONTINUOUS TASK)
-    - Test cases, example apps (CONTINUOUS TASK)
-    - Plug & Play Subplugins for custom filter, filter, decoder
+    * 5 Packaging restructure
+    * 6 App Test (Tizen, Android, Ubuntu)
+    * 7 AWS-ARM
+- [NN] NNFW
+    * 1 Caffe2 (High Priority)
+    * 2 Tensorflow (High Priority)
+    * 3 Caffe (Mid Priority)
+    * 4 PyTorch (Mid Priority)
+    * 5 Keras (Low Priority)
+- [UP] Upstream Preparation & Public Relations
+    * 1 main body: after Build/CI items are cleared.
+    * 2 typefind: after tensor_save/load is implemented. 
+- [NR] NFR (Non-Functional Requirements)
+    * 1 Dynamic pipeline topology without pause/resume (LONG-TERM TASK. Requiring to touch a lot of elements)
+    * 2 Mem check (leak, memcpy, size) (CONTINUOUS TASK. Automate this!)
+    * 3 Documentation (wiki, readme, AD) (CONTINUOUS TASK)
+    * 4 Test cases, example apps (CONTINUOUS TASK)
+    * 5 Plug & Play Subplugins for custom filter, filter, decoder
         - Need deployment tests!
-    - Performance overhead analysis & how-to-do survey
-    - Open-sourcing MTCNN example, release as an advanced example.
-    - QUEUE! We need to learn more about queue and synchronization.
+    * 6 Performance overhead analysis & how-to-do survey
+    * 7 Open-sourcing MTCNN example, release as an advanced example.
+    * 8 QUEUE! We need to learn more about queue and synchronization.
         - Search for requirements, determine if we need yet another queue implementation.
-    - tensor_scaler: first, determine if we need this? (MT/SIMD/Pyramid implementation)
+    * 9 tensor_scaler: first, determine if we need this? (MT/SIMD/Pyramid implementation)
+
+
 
 |    |     | Platform/Product     | External     | Build / CI | NNFW | Upstream | NFR |
 | :---- | :------ | :---------- | -----------: | ------------: | -----------: | --------------: | ------------: |
