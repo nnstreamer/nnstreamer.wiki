@@ -1,6 +1,15 @@
 2019.1Q
 - https://github.com/nnsuite/nnstreamer/issues/998
 
+2020
+- Distributed NN Pipeline
+- Qos and Soft Real-Time Scheduling
+- N-bit Tensor Support (e.g., 5bit tensor)
+
+2021
+- Training in the pipeline.
+
+
 Item Lists
 - [PP] Platform / Product
     * 1 Tizen Release
