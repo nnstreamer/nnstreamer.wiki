@@ -55,9 +55,10 @@ Item Lists
 
 
 Contiuous Tasks: BC3, NR2, NR3, NR4
+Bold: key feature of the release.
 
-|    |     | Platform/Product     | External     | Build / CI | NNFW | Upstream | NFR |
+|    | Release | Platform/Product     | External     | Build / CI | NNFW | Upstream | NFR |
 | :---- | :------ | :---------- | :--------- | :------------ | :----------- | :---------- | :----------- |
-|  2019.1 | 0.1.0 | PP1-a <br /> PP5 |  | BC1  | NN2 (cont)   | | NR3 (cont) <br /> NR5-a |
-| 2019 1Q   | 0.2.0 | PP1-b <br /> PP2 <br /> PP3 | E1 | BC4 <br /> BC5 <br /> BC6 | | | NR5-b/c <br /> NR6 |
-| 2019 2Q |
+|  2019.1 | 0.1.0 <br /> | PP1-a <br /> PP5 |  | **BC1**  | **NN2** | | **NR5-a** |
+| 2019 1Q   | 0.2.0 | PP1-b <br /> **PP2** <br /> PP3 | **E1** | BC4 <br /> BC5 <br /> BC6 | | | NR1 (start) <br /> NR5-b/c <br /> NR6 |
+| 2019 2Q | 0.2.1 | PP1-c <br /> PP4 | E2 | | NN1 | | NR1 (cont) |
