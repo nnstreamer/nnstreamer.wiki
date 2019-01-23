@@ -83,6 +83,7 @@ Item Lists
     * 2 Mem check (leak, memcpy, size) (CONTINUOUS TASK. Automate this!)
     * 3 Documentation (wiki, readme, AD) (CONTINUOUS TASK)
     * 4 Add or verify with new test cases, example apps, new models, new scenarios (CONTINUOUS TASK)
+        - [#822](https://github.com/nnsuite/nnstreamer/issues/822) Deep Speech
     * 5 Plug & Play Subplugins for custom filter, filter, decoder [#846](https://github.com/nnsuite/nnstreamer/issues/846)
         * a Runtime-attachable filter/decoder/custom filters
         * b Need deployment tests
