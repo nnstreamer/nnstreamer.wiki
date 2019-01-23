@@ -16,8 +16,8 @@
 | :---- | :------ | :---------- | :--------- | :------------ | :----------- | :---------- | :----------- |
 |  2019.1 | 0.1.0 <br /> | PP1-a <br /> PP5 |  | **BC1**  | **NN2** | | **NR5-a** |
 | 2019 1Q   | 0.2.0 | PP1-b <br /> **PP2** <br /> PP3 | **E1** | BC4 <br /> BC5 <br /> BC6 | | | NR1(s)<br />NR5-b/c<br />NR6 |
-| 2019 2Q | 0.3.0 | PP1-c <br /> **PP4** | **E2**|  | **NN1**| | NR1(c)<br />NR7 |
-| 2019 3Q | 1.0.0 |         |  E4<br />**E6**     |          | NN3<br />**NN4** |   | NR8<br />NR9  |
+| 2019 2Q | 0.3.0 | PP1-c <br /> **[PP4](https://github.com/nnsuite/nnstreamer/issues/1005)** | **E2**|  | **NN1**| | NR1(c)<br />NR7 |
+| 2019 3Q | 1.0.0 |         |  E4<br />**[E6](https://github.com/nnsuite/nnstreamer/issues/388)**     |          | NN3<br />**NN4** |   | NR8<br />NR9  |
 | 2019 4Q | 1.1.0 | PP6 | **E3** | BC2<br />BC7 | NN5 | **UP1**(p)<br />**UP2** |   |
 
 
@@ -48,7 +48,7 @@ Item Lists
         * c Public OBS (Tizen:Unified)
     * 2 Android Example App (nnstreamer-example.git)
     * 3 Android Execution of Project:NS pipeline
-    * 4 Yocto Release (Need survey on Yocto releasing procedures)
+    * 4 Yocto Release (Need survey on Yocto releasing procedures) [#1005](https://github.com/nnsuite/nnstreamer/issues/1005)
     * 5 Ubuntu (PPA)
     * 6 "Demonstration Only": iOS, macOS, Windows, OBS (openSUSE) for SUSE/Fedora
 - [E] External (or any new plugin needs)
@@ -57,7 +57,7 @@ Item Lists
     * 3 Protobuf
     * 4 IIO (input only)
     * 5 LIDAR / RADAR (input only)
-    * 6 save/load
+    * 6 save/load [#388](https://github.com/nnsuite/nnstreamer/issues/388)
 - [BC] Build / CI
     * 1 Meson (migration from cmake)
     * 2 Cerbero (don't know if we can take this as "primary" build system.)
