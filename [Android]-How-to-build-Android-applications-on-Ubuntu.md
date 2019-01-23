@@ -98,8 +98,9 @@ cerbero -c config/cross-android-arm64.cbc package gstreamer-1.0
 
 
 * Q:  Android emulator on AWS/X86_64 EC2 (Your CPU does not support required features (VT-x or SVM).
-   * A: You can not basically run the Android emulator on AWS/X86_64 because a AWS instance is running on KVM hypervisor. You must develop on a Linux computer that supports VT-x or SVM. Or use an Android virtual devices based on an ARM system image. However, in this case, it is 10x slower than hardware accelerated virtualization.  [Genymotion Cloud](https://aws.amazon.com/marketplace/seller-profile?id=933724b4-d35f-4266-905e-e52e4792bc45) 
- of a market place provides Android operating system on EC2 commercially using the nested virtualization approach.
+   * A: You can not basically run the Android emulator on AWS/X86_64 because a AWS instance is running on KVM hypervisor. You must develop on a Linux computer that supports VT-x or SVM. Or use an Android virtual devices based on an ARM system image by using AWS bare metal instance (It provide nested virtualization. Region: US, Virginia North. Type: i3.metal {72 VCPUs, 512 GiB}). However, in this case, it is 10x slower than hardware accelerated virtualization. 
+   * [Genymotion Cloud](https://aws.amazon.com/marketplace/seller-profile?id=933724b4-d35f-4266-905e-e52e4792bc45) 
+ of a market place provides Android operating system on EC2 commercially with the nested virtualization.
       * https://android.stackexchange.com/questions/176017/how-to-run-android-apps-on-amazon-ec2
       * https://docs.genymotion.com/latest/Content/Home.htm
       * https://medium.com/genymobile/android-os-now-available-as-an-amazon-machine-image-72748130436b
