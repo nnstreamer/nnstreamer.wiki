@@ -12,18 +12,16 @@ Past
     * [GSTCON 2018 Presentation Slides](./slides/2018_GSTCON_Ham_181026.pdf)
 * [[NNStreamer Mini Summit #2 Nov 12 2018]]
 * [[Naver Tech Talk 2018/12/18]] (There will be YouTube video clips in Korean)
+* [[ICCE 2019 TAOS-CI Presentation]] (2019/1/11-13)
 
 Upcoming
-* [[ICCE 2019 TAOS-CI Presentation]] (2019/1/11-13)
 * [[NNStreamer Mini Summit #3]] Jan 23 2019
 * [[ICSE 2019 SEIP Presentation]] (2019/5)
-* [[USENIX ATC 2019 Presentation]] (2019/7) (TBD)
+* [[USENIX ATC 2019 Presentation and Posters]] (2019/7) (TBD)
 
 Planning
 * NNStreamer Workshop, 18Q4 or 19Q1 (Time and place TBD)
     * Idea 1: nnstreamer hackerton w/ beer.
-* USENIX ATC 2019
-* EUROSYS 2019
 * To Be Added
 
 Papers
