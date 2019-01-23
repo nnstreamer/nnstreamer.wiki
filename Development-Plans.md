@@ -71,7 +71,7 @@ Item Lists
 - [NN] NNFW
     * 1 Caffe2 (High Priority)
     * 2 Tensorflow (High Priority)
-    * 3 Caffe (Mid Priority) [#421](https://github.com/nnsuite/nnstreamer/issues/421) [#421]
+    * 3 Caffe (Mid Priority) [#421](https://github.com/nnsuite/nnstreamer/issues/421)
     * 4 PyTorch (Mid Priority)
     * 5 Keras (Low Priority)
 - [UP] Upstream Preparation & Public Relations
