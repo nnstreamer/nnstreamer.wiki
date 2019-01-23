@@ -78,6 +78,8 @@ Item Lists
     * 1 main body: after Build/CI items are cleared.
         * Partially, we can start with core elements. (start as early as possible)
     * 2 typefind: after tensor_save/load is implemented. 
+    * 3 Documentation / README / Wiki / AD (CONTINUOUS TASK)
+        - [#894](https://github.com/nnsuite/nnstreamer/issues/894) Add release & deployment status page to README.md
 - [NR] NFR (Non-Functional Requirements)
     * 1 Dynamic pipeline topology without pause/resume (LONG-TERM TASK. Requiring to touch a lot of elements) [#420](https://github.com/nnsuite/nnstreamer/issues/420)
     * 2 Mem check (leak, memcpy, size) (CONTINUOUS TASK. Automate this!)
