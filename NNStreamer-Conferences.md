@@ -13,9 +13,9 @@ Past
 * [[NNStreamer Mini Summit #2 Nov 12 2018]]
 * [[Naver Tech Talk 2018/12/18]] (There will be YouTube video clips in Korean)
 * [[ICCE 2019 TAOS-CI Presentation]] (2019/1/11-13)
+* [[NNStreamer Mini Summit #3]] Jan 23 2019
 
 Upcoming
-* [[NNStreamer Mini Summit #3]] Jan 23 2019
 * [[ICSE 2019 SEIP Presentation]] (2019/5)
 * [[USENIX ATC 2019 Presentation and Posters]] (2019/7) (TBD)
 
