@@ -94,5 +94,6 @@ Item Lists
         - Search for requirements, determine if we need yet another queue implementation.
     * 9 tensor_scaler: first, determine if we need this? (MT/SIMD/Pyramid implementation)
     * 10 Performance optimization (CONTINUOUS TASK)
+        - #[871](https://github.com/nnsuite/nnstreamer/issues/871) Internal recurrence
     * 11 Minor features (CONTINUOUS TASK)
 
