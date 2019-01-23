@@ -15,7 +15,7 @@
 |    | Release | Plat/Prod     | External     | Build/CI | NNFW | Upstream | NFR |
 | :---- | :------ | :---------- | :--------- | :------------ | :----------- | :---------- | :----------- |
 |  2019.1 | 0.1.0 <br /> | PP1-a <br /> PP5 |  | **BC1**  | **NN2** | | **NR5-a** |
-| 2019 1Q   | 0.2.0 | PP1-b <br /> **PP2** <br /> PP3 | **E1** | BC4 <br /> BC5 <br /> BC6 | | | [NR1(s)](https://github.com/nnsuite/nnstreamer/issues/420)<br />NR5-b/c<br />NR6 |
+| 2019 1Q   | 0.2.0 | PP1-b <br /> **PP2** <br /> PP3 | **[E1](https://github.com/nnsuite/nnstreamer/issues/1059)** | BC4 <br /> BC5 <br /> BC6 | | | [NR1(s)](https://github.com/nnsuite/nnstreamer/issues/420)<br />NR5-b/c<br />NR6 |
 | 2019 2Q | 0.3.0 | PP1-c <br /> **[PP4](https://github.com/nnsuite/nnstreamer/issues/1005)** | **E2**|  | **[NN1](https://github.com/nnsuite/nnstreamer/issues/422)**| | [NR1(c)](https://github.com/nnsuite/nnstreamer/issues/420)<br />NR7 |
 | 2019 3Q | 1.0.0 |         |  E4<br />**[E6](https://github.com/nnsuite/nnstreamer/issues/388)**     |          | [NN3](https://github.com/nnsuite/nnstreamer/issues/421)<br />**NN4** |   | NR8<br />NR9  |
 | 2019 4Q | 1.1.0 | PP6 | **E3** | BC2<br />BC7 | NN5 | **UP1**(p)<br />**UP2** |   |
@@ -52,7 +52,7 @@ Item Lists
     * 5 Ubuntu (PPA)
     * 6 "Demonstration Only": iOS, macOS, Windows, OBS (openSUSE) for SUSE/Fedora
 - [E] External (or any new plugin needs)
-    * 1 ROS1
+    * 1 ROS1 [#1059](https://github.com/nnsuite/nnstreamer/issues/1059)
     * 2 ROS2 (Required by future products)
     * 3 Protobuf
     * 4 IIO (input only)
