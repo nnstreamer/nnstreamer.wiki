@@ -16,6 +16,8 @@ Past
 Upcoming
 * [[ICCE 2019 TAOS-CI Presentation]] (2019/1/11-13)
 * [[NNStreamer Mini Summit #3]] Jan 23 2019
+* [[ICSE 2019 SEIP Presentation]] (2019/5)
+* [[USENIX ATC 2019 Presentation]] (2019/7) (TBD)
 
 Planning
 * NNStreamer Workshop, 18Q4 or 19Q1 (Time and place TBD)
