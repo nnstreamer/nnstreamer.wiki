@@ -18,7 +18,7 @@
 | 2019 1Q   | 0.2.0 | PP1-b <br /> **[PP2](https://github.com/nnsuite/nnstreamer/issues/724)** <br /> PP3 | **[E1](https://github.com/nnsuite/nnstreamer/issues/1059)** | BC4 <br /> BC5 <br /> BC6 | | | [NR1(s)](https://github.com/nnsuite/nnstreamer/issues/420)<br />[NR5](https://github.com/nnsuite/nnstreamer/issues/846)-b/c<br />NR6 |
 | 2019 2Q | 0.3.0 | PP1-c <br /> **[PP4](https://github.com/nnsuite/nnstreamer/issues/1005)** | **E2**|  | **[NN1](https://github.com/nnsuite/nnstreamer/issues/422)**| | [NR1(c)](https://github.com/nnsuite/nnstreamer/issues/420)<br />NR7 |
 | 2019 3Q | 1.0.0 |         |  E4<br />**[E6](https://github.com/nnsuite/nnstreamer/issues/388)**     |          | [NN3](https://github.com/nnsuite/nnstreamer/issues/421)<br />**NN4** |   | NR8<br />NR9  |
-| 2019 4Q | 1.1.0 | PP6 | **E3** | BC2<br />[BC7](https://github.com/nnsuite/nnstreamer/issues/817) | NN5 | **UP1**(p)<br />**UP2** |   |
+| 2019 4Q | 1.1.0 | PP6 | **[E3](https://github.com/nnsuite/nnstreamer/issues/849)** | BC2<br />[BC7](https://github.com/nnsuite/nnstreamer/issues/817) | NN5 | **UP1**(p)<br />**UP2** |   |
 
 
 <table>
@@ -54,7 +54,7 @@ Item Lists
 - [E] External (or any new plugin needs)
     * 1 ROS1 [#1059](https://github.com/nnsuite/nnstreamer/issues/1059)
     * 2 ROS2 (Required by future products)
-    * 3 Protobuf
+    * 3 Protobuf [#849](https://github.com/nnsuite/nnstreamer/issues/849)
     * 4 IIO (input only)
     * 5 LIDAR / RADAR (input only)
     * 6 save/load [#388](https://github.com/nnsuite/nnstreamer/issues/388)
