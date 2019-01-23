@@ -16,7 +16,7 @@
 | :---- | :------ | :---------- | :--------- | :------------ | :----------- | :---------- | :----------- |
 |  2019.1 | 0.1.0 <br /> | PP1-a <br /> PP5 |  | **BC1**  | **NN2** | | **[NR5](https://github.com/nnsuite/nnstreamer/issues/846)-a** |
 | 2019 1Q   | 0.2.0 | PP1-b <br /> **[PP2](https://github.com/nnsuite/nnstreamer/issues/724)** <br /> PP3 | **[E1](https://github.com/nnsuite/nnstreamer/issues/1059)** | BC4 <br /> BC5 <br /> BC6 | | | [NR1(s)](https://github.com/nnsuite/nnstreamer/issues/420)<br />[NR5](https://github.com/nnsuite/nnstreamer/issues/846)-b/c<br />NR6 |
-| 2019 2Q | 0.3.0 | PP1-c <br /> **[PP4](https://github.com/nnsuite/nnstreamer/issues/1005)** | **E2**|  | **[NN1](https://github.com/nnsuite/nnstreamer/issues/422)**| | [NR1(c)](https://github.com/nnsuite/nnstreamer/issues/420)<br />NR7 |
+| 2019 2Q | 0.3.0 | PP1-c <br /> **[PP4](https://github.com/nnsuite/nnstreamer/issues/1005)** | **E2**|  | **[NN1](https://github.com/nnsuite/nnstreamer/issues/422)**| | [NR1(c)](https://github.com/nnsuite/nnstreamer/issues/420)<br />[NR7](https://github.com/nnsuite/nnstreamer/issues/858) |
 | 2019 3Q | 1.0.0 |         |  E4<br />**[E6](https://github.com/nnsuite/nnstreamer/issues/388)**     |          | [NN3](https://github.com/nnsuite/nnstreamer/issues/421)<br />**NN4** |   | NR8<br />NR9  |
 | 2019 4Q | 1.1.0 | PP6 | **[E3](https://github.com/nnsuite/nnstreamer/issues/849)** | BC2<br />[BC7](https://github.com/nnsuite/nnstreamer/issues/817) | NN5 | **UP1**(p)<br />**UP2** |   |
 
@@ -89,7 +89,7 @@ Item Lists
         * b Need deployment tests
         * c Independently built filter/decoder/custom filters
     * 6 Performance overhead analysis & how-to-do survey
-    * 7 Open-sourcing MTCNN example, release as an advanced example.
+    * 7 Open-sourcing MTCNN example, release as an advanced example. [#858](https://github.com/nnsuite/nnstreamer/issues/858)
     * 8 QUEUE! We need to learn more about queue and synchronization.
         - Search for requirements, determine if we need yet another queue implementation.
     * 9 tensor_scaler: first, determine if we need this? (MT/SIMD/Pyramid implementation)
