@@ -21,14 +21,10 @@ Upcoming
 * [[USENIX ATC 2019 Presentation and Posters]] (2019/7) (TBD)
 
 Planning
+* ASE Paper
+* NNStreamer Applications Posters
+* Linux conferences
+* GStreamer Conference 2019: NNStreamer 1.0 and its integrations
 * NNStreamer Workshop, 18Q4 or 19Q1 (Time and place TBD)
     * Idea 1: nnstreamer hackerton w/ beer.
-* To Be Added
 
-Papers
-* LinuxCon/ELCE/KLF/KCC/...? (need volunteers from core contributors)
-    * TBD 2019. Casual introduction of NNStreamer to Linux related events along with 1. releases 2. applciations.
-* Academic Conferences (talk / poster / paper)
-    * USENIX ATC 2019. Full paper manuscript being ready, Submission: 2019/1/10. About nnstreaner 0.1.0-1rc1 itself.
-    * Posters (USENIX ATC / EUROSYS): applications of nnstreamer, tutorials on writing nnstreamer applications.
-    * TBD 2019. probably worth a full paper: our experiences with the NN applications, how they are being optimized and how the implementation becomes so easy.
