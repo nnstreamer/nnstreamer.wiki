@@ -82,7 +82,7 @@ Item Lists
     * 1 Dynamic pipeline topology without pause/resume (LONG-TERM TASK. Requiring to touch a lot of elements) [#420](https://github.com/nnsuite/nnstreamer/issues/420)
     * 2 Mem check (leak, memcpy, size) (CONTINUOUS TASK. Automate this!)
     * 3 Documentation (wiki, readme, AD) (CONTINUOUS TASK)
-    * 4 Test cases, example apps (CONTINUOUS TASK)
+    * 4 Add or verify with new test cases, example apps, new models, new scenarios (CONTINUOUS TASK)
     * 5 Plug & Play Subplugins for custom filter, filter, decoder [#846](https://github.com/nnsuite/nnstreamer/issues/846)
         * a Runtime-attachable filter/decoder/custom filters
         * b Need deployment tests
