@@ -18,7 +18,7 @@
 | 2019 1Q   | 0.2.0 | PP1-b <br /> **[PP2](https://github.com/nnsuite/nnstreamer/issues/724)** <br /> PP3 | **[E1](https://github.com/nnsuite/nnstreamer/issues/1059)** | BC4 <br /> BC5 <br /> BC6 | | | [NR1(s)](https://github.com/nnsuite/nnstreamer/issues/420)<br />[NR5](https://github.com/nnsuite/nnstreamer/issues/846)-b/c<br />NR6 |
 | 2019 2Q | 0.3.0 | PP1-c <br /> **[PP4](https://github.com/nnsuite/nnstreamer/issues/1005)** | **[E2](https://github.com/nnsuite/nnstreamer/issues/928)**|  | **[NN1](https://github.com/nnsuite/nnstreamer/issues/422)**| | [NR1(c)](https://github.com/nnsuite/nnstreamer/issues/420)<br />[NR7](https://github.com/nnsuite/nnstreamer/issues/858) |
 | 2019 3Q | 1.0.0 |         |  E4<br />**[E6](https://github.com/nnsuite/nnstreamer/issues/388)**     |          | [NN3](https://github.com/nnsuite/nnstreamer/issues/421)<br />**NN4** |   | NR8<br />NR9  |
-| 2019 4Q | 1.1.0 | PP6 | **[E3](https://github.com/nnsuite/nnstreamer/issues/849)** | BC2<br />[BC7](https://github.com/nnsuite/nnstreamer/issues/817) | NN5 | **UP1**(p)<br />**UP2** |   |
+| 2019 4Q | 1.1.0 | PP6 | **[E3](https://github.com/nnsuite/nnstreamer/issues/849)** | BC2<br />[BC7](https://github.com/nnsuite/nnstreamer/issues/817) | NN5 | **[UP1](https://github.com/nnsuite/nnstreamer/issues/1061)**(p)<br />**UP2** |   |
 
 
 <table>
@@ -76,7 +76,7 @@ Item Lists
     * 4 PyTorch (Mid Priority)
     * 5 Keras (Low Priority)
 - [UP] Upstream Preparation & Public Relations
-    * 1 main body: after Build/CI items are cleared.
+    * 1 main body: after Build/CI items are cleared. [#1061](https://github.com/nnsuite/nnstreamer/issues/1061)
         * Partially, we can start with core elements. (start as early as possible)
     * 2 typefind: after tensor_save/load is implemented. 
     * 3 Documentation / README / Wiki / AD (CONTINUOUS TASK)
