@@ -47,8 +47,8 @@ Item Lists
         * a Public OBS (devel)
         * b Review.tizen.org
         * c Public OBS (Tizen:Unified)
-    * 2 Android Example App (nnstreamer-example.git) [#724](https://github.com/nnsuite/nnstreamer/issues/724)
-    * 3 Android Execution of Project:NS pipeline
+    * 2 Android Example GUI App (nnstreamer-example.git) [#724](https://github.com/nnsuite/nnstreamer/issues/724)
+    * 3 Android Platform Execution & Project:NS pipeline in Android
     * 4 Yocto Release (Need survey on Yocto releasing procedures) [#1005](https://github.com/nnsuite/nnstreamer/issues/1005)
     * 5 Ubuntu (PPA)
     * 6 "Demonstration Only": iOS, macOS, Windows, OBS (openSUSE) for SUSE/Fedora
