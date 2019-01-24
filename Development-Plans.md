@@ -62,6 +62,7 @@ Item Lists
     * 1 Meson (migration from cmake)
     * 2 Cerbero (don't know if we can take this as "primary" build system.)
     * 3 (maintenance) Launchpad-PPA, OBS, AWS + TAOS-CI
+        - #911 (Model files in AWS)
     * 4 Repository resturcture: nnstreamer.git will have core codes only (upstreamable)
         - nnstreamer-example.git for all example apps. nnstreamer-ros for ROS pkgs. nnstreamer-nnfw for NNFW subplugins, ...
         - Objectives: No external dependencies (except for those GST already has and testing) for nnstreamer.git
