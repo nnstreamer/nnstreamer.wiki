@@ -1,3 +1,5 @@
+## This is a draft of the release-candidate. v0.1.0 is not yet released.
+
 # Changes
 - Build system migration cmake --> meson
 - Support Tensorflow without input/output tensor memcpy
