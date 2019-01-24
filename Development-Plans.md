@@ -100,4 +100,4 @@ Item Lists
     * 10 Performance optimization (CONTINUOUS TASK)
         - #[871](https://github.com/nnsuite/nnstreamer/issues/871) Internal recurrence
     * 11 Minor features (CONTINUOUS TASK)
-
+        - #[946](https://github.com/nnsuite/nnstreamer/issues/946) Option error handinling at transform
