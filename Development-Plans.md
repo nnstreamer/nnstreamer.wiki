@@ -20,6 +20,7 @@
 | 2019 3Q | 1.0.0 |         |  E4<br />**[E6](https://github.com/nnsuite/nnstreamer/issues/388)**     |          | [NN3](https://github.com/nnsuite/nnstreamer/issues/421)<br />**NN4** |   | NR8<br />NR9  |
 | 2019 4Q | 1.1.0 | PP6 | **[E3](https://github.com/nnsuite/nnstreamer/issues/849)** | BC2<br />[BC7](https://github.com/nnsuite/nnstreamer/issues/817) | NN5 | **[UP1](https://github.com/nnsuite/nnstreamer/issues/1061)**(p)<br />**UP2** |   |
 
+Not Scheduled (and not maintenance/continous) EPIC: E5, E7. Schedule them if the needs arises.
 
 <table>
 <tr>
