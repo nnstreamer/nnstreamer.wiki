@@ -74,6 +74,7 @@ Item Lists
 - [NN] NNFW
     * 1 Caffe2 (High Priority) [#422](https://github.com/nnsuite/nnstreamer/issues/422)
     * 2 Tensorflow (High Priority)
+        - Bugs: [#1038](https://github.com/nnsuite/nnstreamer/issues/1038)
     * 3 Caffe (Mid Priority) [#421](https://github.com/nnsuite/nnstreamer/issues/421)
     * 4 PyTorch (Mid Priority)
     * 5 Keras (Low Priority)
