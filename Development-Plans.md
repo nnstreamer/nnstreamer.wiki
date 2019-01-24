@@ -58,6 +58,7 @@ Item Lists
     * 4 IIO (input only)
     * 5 LIDAR / RADAR (input only)
     * 6 save/load [#388](https://github.com/nnsuite/nnstreamer/issues/388)
+    * 7 RESTful API [#966](https://github.com/nnsuite/nnstreamer/issues/966)
 - [BC] Build / CI
     * 1 Meson (migration from cmake)
     * 2 Cerbero (don't know if we can take this as "primary" build system.)
