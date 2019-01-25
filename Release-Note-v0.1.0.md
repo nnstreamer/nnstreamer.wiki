@@ -1,4 +1,3 @@
-## This is a draft of the release-candidate. v0.1.0 is not yet released.
 
 # Changes
 - Build system migration cmake --> meson
@@ -16,3 +15,7 @@
 
 
 # Test Results
+- SSAT Test Cases: 430 of 430 Passed
+- GTest Cases: 102 (40+62) of 102 Passed
+
+![](https://github.com/nnsuite/nnstreamer/wiki/lcov-results/nnstreamer_lcov_0.1.0.png)
