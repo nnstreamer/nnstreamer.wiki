@@ -35,8 +35,12 @@ export ANDROID_SDK=$HOME/Android/Sdk
 ```
 ### Pre-requisites
 * Download Android NDK (Note that the default compiler of NDK is recently changed from GCC to Clang/LLVM.)
-   * with GCC - wget https://dl.google.com/android/repository/android-ndk-r16b-linux-x86_64.zip
-   * with Clang/LLVM - wget https://dl.google.com/android/repository/android-ndk-r18b-linux-x86_64.zip
+   * wget https://dl.google.com/android/repository/android-ndk-r16b-linux-x86_64.zip
+      * Compiler: GCC 
+      * Gstreamr-Android prebuilt binary: gstreamer-1.0-android-universal-1.14.4.tar.bz2
+   * wget https://dl.google.com/android/repository/android-ndk-r18b-linux-x86_64.zip
+      * Compiler: Clang/LLVM 
+      * Gstreamr-Android prebuilt binary: gstreamer-1.0-android-universal-1.15.1.tar.bz2
 * Download Android SDK (= Android Studio)
    * wget https://dl.google.com/dl/android/studio/ide-zips/3.2.0.26/android-studio-ide-181.5014246-linux.zip
 * Download Gstreamr-Android prebuilt binary
