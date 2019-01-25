@@ -1,3 +1,3 @@
 - [[Release Note v0.0.2]]
 - [[Release Note v0.0.3]]
-- [[Release Note v0.1.0]] (Draft with RC)
+- [[Release Note v0.1.0]]
