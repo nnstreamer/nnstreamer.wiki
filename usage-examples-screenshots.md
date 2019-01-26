@@ -56,7 +56,7 @@ $ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib/gstreamer-1.0
 # Build and install nnstreamer
 $ git clone https://github.com/nnsuite/nnstreamer.git nnstreamer.git
 $ cd nnstreamer.git
-$ meson --werror --prefix=${NNST_ROOT} --libdir=lib --bindir=bin --includedir=include build
+$ meson --prefix=${NNST_ROOT} --libdir=lib --bindir=bin --includedir=include build
 $ ninja -C build install
 $ rm -rf build
 $ cd ..
@@ -64,7 +64,7 @@ $ cd ..
 # Build and install examples
 $ git clone https://github.com/nnsuite/nnstreamer-example.git nnstreamer-example.git
 $ cd nnstreamer-example.git
-$ meson --werror --prefix=${NNST_ROOT} --libdir=lib --bindir=bin --includedir=include build
+$ meson --prefix=${NNST_ROOT} --libdir=lib --bindir=bin --includedir=include build
 $ ninja -C build install
 $ rm -rf build
 $ cd ..
