@@ -52,7 +52,7 @@ $ export NNST_ROOT=$HOME/nnstreamer
 $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
 $ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib/gstreamer-1.0
 
-# Dowload source, then compile it.
+# Download source, then compile it.
 # Build and install nnstreamer
 $ git clone https://github.com/nnsuite/nnstreamer.git nnstreamer.git
 $ cd nnstreamer.git
