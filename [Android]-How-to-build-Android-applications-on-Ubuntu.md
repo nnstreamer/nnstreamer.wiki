@@ -15,6 +15,24 @@ systemProp.https.proxyPort=8080
 
 ```
 
+## How to run C/C++ NNStreamer application on Androd stack w/o License issue
+```bash
+Step 1. gst-android prebuilt files (w/ header files) ------>  ndk-build  ------>  *.a 
+        nnstreamer (*.c)     ---------------------------/     
+      
+      
+Step 2. gst-android: *.a  -----------------> ndk-build -----> (libgstreamer-android.so)  
+        nnstreamer : *.a  -------- /                                                   
+      
+Step 3. Application
+
+Step 3.1 CLI (NOW): nnstreamer-example source -----------> ndk-build ------> C/C++ CLI app 
+             (libgstreamer-android.so) -----/
+
+Step 3.2 GUI (FUTURE): nnstreamer-example source -----------> gradle -------> Java/Kotlin GUI app 
+             (libgstreamer-android.so) -----/    (Androd-Studio)
+
+```
 
 ### Setting of environment variables
 Note that Android studio use 'Gradle' instead of 'ndk-build' command to build Android applications.
