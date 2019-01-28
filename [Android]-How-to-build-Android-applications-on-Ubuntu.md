@@ -26,10 +26,10 @@ Step 2. gst-android: *.a  -----------------> ndk-build -----> (libgstreamer-andr
       
 Step 3. Application
 
-Step 3.1 CLI (NOW): nnstreamer-example source -----------> ndk-build ------> C/C++ CLI app 
+Step 3.1 CLI (NOW): nnstreamer-example source ----> ndk-build ---> C/C++ CLI app 
              (libgstreamer-android.so) -----/
 
-Step 3.2 GUI (FUTURE): nnstreamer-example source -----------> gradle -------> Java/Kotlin GUI app 
+Step 3.2 GUI (FUTURE): nnstreamer-example source ----> gradle ---> Java/Kotlin GUI app 
              (libgstreamer-android.so) -----/    (Androd-Studio)
 
 ```
