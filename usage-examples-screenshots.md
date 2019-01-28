@@ -169,7 +169,7 @@ $ ./gst-launch-object-detection-tflite.sh  # run bash script example
 
 <img src="./example-screenshot/exam_object_detection_result_tflite.png" width="640">
 
-## Example : camera live-view object detection, decoded by user application with Tensorflow-Lite.
+## Example : camera live-view object detection, decoded by user application with Tensorflow.
 
 ```
 [CAM] - [videoconvert] - [videoscale] - [tee] -+- [queue] - [videoconvert] - [cairooverlay] - [ximagesink]
