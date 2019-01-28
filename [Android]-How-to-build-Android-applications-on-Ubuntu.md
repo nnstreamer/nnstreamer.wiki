@@ -83,7 +83,8 @@ export ANDROID_SDK=$HOME/Android/Sdk
 * https://github.com/centricular/cerbero-docs/blob/master/start.md
 
 
-You can cross-compile GStreamer for Android from a Linux host using the configuration file 'config/cross-android.cbc'. 
+You can cross-compile GStreamer for Android from a Linux host using the configuration file 'config/cross-android.cbc'.
+* Issue: https://gitlab.freedesktop.org/gstreamer/cerbero/issues/117 
 ```bash
 git clone https://gitlab.freedesktop.org/gstreamer/cerbero
 echo "alias cerbero='/var/www/gst-android/cerbero/cerbero-uninstalled'" >> ~/.bashrc
