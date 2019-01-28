@@ -161,7 +161,7 @@ $ ./nnstreamer_example_object_detection_tflite  # run C/C++ example
 
 - Screenshot
 
-<img src="./example-screenshot/exam_object_detection_result.png" width="640">
+<img src="./example-screenshot/exam_object_detection_result_tflite.png" width="640">
 
 ## Example : video mixer with NNStreamer plug-in
 
