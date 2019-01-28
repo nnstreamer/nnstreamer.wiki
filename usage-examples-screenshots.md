@@ -140,7 +140,7 @@ $ python ./nnstreamer_example_image_classification.py  # run Python example
 
 <img src="./example-screenshot/exam_filter_keyboard.png" width="320"> <img src="./example-screenshot/exam_filter_mouse.png" width="320">
 
-## Example : camera live-view object detection, decoded by user application.
+## Example : camera live-view object detection, decoded by user application with Tensorflow-Lite.
 
 ```
 [CAM] - [videoconvert] - [videoscale] - [tee] -+- [queue] - [videoconvert] - [cairooverlay] - [ximagesink]
@@ -153,15 +153,49 @@ Displays a video sink.
 2. `tensor_filter` for SSD(Single Shot object Detection). It generates `other/tensors` as the output.
 3. Example application gets the buffer from `tensor_sink`, then updates recognition result to display in `cairooverlay`.
 
-- Run example
-```
+- Run example - with execution file
+```bash
 $ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_example_object_detection_tflite  # run C/C++ example
+```
+- Run example - with bash script
+```bash
+$ cd ${SOMEWHERE}/nnstreamer-example/bash_script/example_object_detection_tensorflow_lite
+$ ./get-model-object-detection-tflite.sh  # download the model and label file
+$ ./gst-launch-object-detection-tflite.sh  # run bash script example
 ```
 
 - Screenshot
 
 <img src="./example-screenshot/exam_object_detection_result_tflite.png" width="640">
+
+## Example : camera live-view object detection, decoded by user application with Tensorflow-Lite.
+
+```
+[CAM] - [videoconvert] - [videoscale] - [tee] -+- [queue] - [videoconvert] - [cairooverlay] - [ximagesink]
+                                               +- [queue] - [videoscale] - [tensor_converter] - [tensor_filter] - [tensor_sink]
+```
+
+Displays a video sink.
+
+1. `tensor_filter` for SSD(Single Shot object Detection). It generates `other/tensors` as the output.
+2. Example application gets the buffer from `tensor_sink`, then updates recognition result to display in `cairooverlay`.
+
+- Run example - with execution file
+```bash
+$ cd $NNST_ROOT/bin/ 
+$ ./nnstreamer_example_object_detection_tf  # run C/C++ example
+```
+- Run example - with bash script
+```bash
+$ cd ${SOMEWHERE}/nnstreamer-example/bash_script/example_object_detection_tensorflow
+$ ./get-model-object-detection-tf.sh  # download the model and label file
+$ ./gst-launch-object-detection-tf.sh  # run bash script example
+```
+
+- Screenshot
+
+<img src="./example-screenshot/exam_object_detection_result_tf.png" width="640">
 
 ## Example : video mixer with NNStreamer plug-in
 
