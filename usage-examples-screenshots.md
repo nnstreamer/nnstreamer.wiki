@@ -132,8 +132,8 @@ Displays a video sink.
 - Run example
 ```
 $ cd $NNST_ROOT/bin/ 
-$ ./nnstreamer_example_image_classification     # run C/C++ example
-$ ./nnstreamer_example_image_classification.py  # run Python example
+$ ./nnstreamer_example_image_classification            # run C/C++ example
+$ python ./nnstreamer_example_image_classification.py  # run Python example
 ```
 
 - Screenshot
