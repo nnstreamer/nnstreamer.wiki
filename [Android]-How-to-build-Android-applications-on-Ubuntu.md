@@ -12,26 +12,30 @@ systemProp.http.proxyHost=10.112.1.184
 systemProp.http.proxyPort=8080
 systemProp.https.proxyHost=10.112.1.184
 systemProp.https.proxyPort=8080
-
 ```
 
-## How to run C/C++ NNStreamer application on Androd stack w/o License issue
+## How to run C/C++ NNStreamer application on Android stack w/o License issue
 ```bash
+Step 0. gstreamer source ---> cerbero/NDK-xxb --> gst-android prebuilt files 
+        dep-packs(88)-----/                          (*.a and *.h)
+
+
 Step 1. gst-android prebuilt files (w/ header files) ------>  ndk-build  ------>  *.a 
         nnstreamer (*.c)     ---------------------------/     
       
       
-Step 2. gst-android: *.a  -----------------> ndk-build -----> (libgstreamer-android.so)  
-        nnstreamer : *.a  -------- /                                                   
+Step 2. gst-android: *.a  --------------> ndk-build -----> (libnnstreamer-android.so)  
+        nnstreamer : *.a  -------/                                                   
       
 Step 3. Application
 
-Step 3.1 CLI (NOW): nnstreamer-example source ----> ndk-build ---> C/C++ CLI app 
-             (libgstreamer-android.so) -----/
+Step 3.1 CLI (NOW): nnstreamer-example source ------> ndk-build ---> C/C++ CLI app 
+             (libnnstreamer-android.so) --------/
 
 Step 3.2 GUI (FUTURE): nnstreamer-example source ----> gradle ---> Java/Kotlin GUI app 
-             (libgstreamer-android.so) -----/    (Androd-Studio)
+             (libnnstreamer-android.so) ----------/  (Androd-Studio)
 
+Step 4. Performance optimization
 ```
 
 ### Setting of environment variables
