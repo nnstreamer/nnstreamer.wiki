@@ -7,7 +7,8 @@
 * [Usage Examples](#usage-examples)
   * [Example : camera live-view image classification. w/ gst-launch, decoded by tensor_decoder](#example--camera-live-view-image-classification-w-gst-launch-decoded-by-tensor_decoder)
   * [Example : camera live-view image classification, decoded by user application](#example--camera-live-view-image-classification-decoded-by-user-application)
-  * [Example : camera live-view object detection, decoded by user application](#example--camera-live-view-object-detection-decoded-by-user-application)
+  * [Example : camera live-view object detection, decoded by user application with Tensorflow-Lite](#example--camera-live-view-object-detection-decoded-by-user-application-with-tensorflow-lite)
+  * [Example : camera live-view object detection, decoded by user application with Tensorflow](#example--camera-live-view-object-detection-decoded-by-user-application-with-tensorflow)
   * [Example : video mixer with NNStreamer plug-in](#example--video-mixer-with-nnstreamer-plug-in)
   * [Example : tensor sink](#example--tensor-sink)
 
