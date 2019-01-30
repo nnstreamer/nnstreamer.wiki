@@ -18,3 +18,8 @@ Welcome to the nnstreamer wiki!
     - [[Guide for Contributor: Coding Convention & Hints]]
     - [[Maintainers and Reviewers per Topics]]
     - [[Pipeviz GUI Tool Compatibility]]
+
+
+* User & Admin Guide
+    - [[How to configure run-time environments of neural-network frameworks]]
+    - [[How to configure nnstreamer subplugin paths]]
