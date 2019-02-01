@@ -7,7 +7,7 @@
 [[CLI usage examples]]
 
 
-# For Developers Using NNStreamer for Their Own Software
+# For Developers Using NNStreamer
 
 [Documentation: Ubuntu PPA for nnstreamer & its related modules](https://github.com/nnsuite/nnstreamer/wiki/PPA-for-nnstreamer-&-its-related-modules)
 
