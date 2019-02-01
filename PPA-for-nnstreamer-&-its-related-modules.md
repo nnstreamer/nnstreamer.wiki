@@ -20,10 +20,14 @@ nnstreamer - NNStreamer plugins for Gstreamer
 ```
 
 ### How to install packages
-#### tensorflow / tensorflow-lite (for CPU)
+#### tensorflow / tensorflow-lite
 ```bash
 $ sudo apt-get install tensorflow-dev tensorflow-lite-dev -y
 ```
+
+Although these are built with "cpu-only" option, you may use "gpu-support" built
+as shared objects, replacing the binaries of such packages in launch-time. [#1109](https://github.com/nnsuite/nnstreamer/issues/1109)
+
 
 #### nnstreamer
 ```bash
