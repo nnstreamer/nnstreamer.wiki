@@ -13,12 +13,14 @@
 
 [Ubuntu PPA for nnstreamer & related packages](https://github.com/nnsuite/nnstreamer/wiki/PPA-for-nnstreamer-&-its-related-modules)
 
-[Ubuntu PPA for NNStreamer](https://launchpad.net/~nnstreamer)
-
-[Tizen OBS Project for NNStreamer](https://build.tizen.org/project/show/devel:AIC:Tizen:5.0:nnsuite)
-
-[Tizen NNStreamer Package Release](http://download.tizen.org/live/devel%3A/AIC%3A/Tizen%3A/5.0%3A/nnsuite/standard/)
-
 [[Using nnstreamer in Android]]
+
+
+External Links
+- [Ubuntu PPA for NNStreamer](https://launchpad.net/~nnstreamer)
+- [Tizen OBS Project for NNStreamer](https://build.tizen.org/project/show/devel:AIC:Tizen:5.0:nnsuite)
+- [Tizen NNStreamer Package Release](http://download.tizen.org/live/devel%3A/AIC%3A/Tizen%3A/5.0%3A/nnsuite/standard/)
+
+
 
 ## Building Applications using NNStreamer
