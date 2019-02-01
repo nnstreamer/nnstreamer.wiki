@@ -11,7 +11,7 @@
 
 ## Getting NNStreamer Installed
 
-[Documentation: Ubuntu PPA for nnstreamer & its related modules](https://github.com/nnsuite/nnstreamer/wiki/PPA-for-nnstreamer-&-its-related-modules)
+[Ubuntu PPA for nnstreamer & related packages](https://github.com/nnsuite/nnstreamer/wiki/PPA-for-nnstreamer-&-its-related-modules)
 
 [Ubuntu PPA for NNStreamer](https://launchpad.net/~nnstreamer)
 
