@@ -8,3 +8,7 @@ The imagenet result (label) is shown over the live-stream video of the default c
                                    |                                                                                                                |
                                    +--> [QUEUE] ----------------------------------------------------------------------------------------------------+
 ```
+
+
+Note that many video-sink elements depend on the software platforms (UI stacks and OS) for their correct behaviors.
+Test with different video sink elements to find the suitable element for your environment.
