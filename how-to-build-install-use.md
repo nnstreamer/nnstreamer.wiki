@@ -17,8 +17,6 @@
 
 
 External Links
-
-External Links
 - [Ubuntu PPA / NNStreamer](https://launchpad.net/~nnstreamer)
 - [Tizen OBS / NNStreamer](https://build.tizen.org/project/show/devel:AIC:Tizen:5.0:nnsuite)
 - [Tizen Package Repo / NNStreamer](http://download.tizen.org/live/devel%3A/AIC%3A/Tizen%3A/5.0%3A/nnsuite/standard/)
