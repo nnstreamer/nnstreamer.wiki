@@ -29,7 +29,7 @@ External Links
 
 
 ## Building Additional NNFW support for NNStreamer
-### Case Study: [Building Tensorflow for NNStreamer]
-### [How to write NNFW support for NNStreamer]
+### Case Study: [[Building Tensorflow for NNStreamer]]
+### [[How to write NNFW support for NNStreamer]]
 
 ## Building Additional Tensor Decoders for NNStreamer
