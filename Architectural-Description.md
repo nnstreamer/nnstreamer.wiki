@@ -1,27 +1,27 @@
-# Requirements
+## Requirements
 
-## [[AD: Functional Requirements]]
+### [[AD: Functional Requirements]]
 
-## [[AD: Non-Functional Requirements]]
+### [[AD: Non-Functional Requirements]]
 
-# Basic Designs & Data Types
+## Basic Designs & Data Types
 
-## [[AD: Overall Design]]
+### [[AD: Overall Design]]
 
-## [[AD: Data Type, Caps, and Flow Design]]
+### [[AD: Data Type, Caps, and Flow Design]]
 
-## [[AD: The Common Library]]
+### [[AD: The Common Library]]
 
-## [[AD: Input/Output/Properties of All Elements]]
+### [[AD: Input/Output/Properties of All Elements]]
 
 
 
-# Views
+## Views
 
-## [[AD: Functional View]]
+### [[AD: Functional View]]
 
-## [[AD: Information View]]
+### [[AD: Information View]]
 
-## [[AD: Behavioral View]]
+### [[AD: Behavioral View]]
 
-## [[AD: Deployment View]]
+### [[AD: Deployment View]]
