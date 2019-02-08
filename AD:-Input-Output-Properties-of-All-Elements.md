@@ -1,3 +1,5 @@
+# Obsoleted Document. Need Updates.
+
 # [tensor_converter](https://github.com/nnsuite/nnstreamer/blob/master/gst/tensor_converter/README.md)
 ### Input
 One sink pad of
