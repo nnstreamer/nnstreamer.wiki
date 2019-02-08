@@ -10,11 +10,10 @@ All NNStreamer's GStreamer data types as pad capabilities (```other/tensor*```) 
 The GST pad capability has the following structure:
 ```
 other/tensor
-    framerate: (fraction) [ 0/1, 2147483647/1 ]  # We are still unsure how to handle framerate w/ filters.
-    dim1: (int) [1, 65535]
-    dim2: (int) [1, 65535]
-    dim3: (int) [1, 65535]
-    dim4: (int) [1, 65535]   # We support up to 4th dimensions only. Supporting higher arbitrary dimension is TBD item.
+    framerate: (fraction) [ 0/1, 2147483647/1 ]
+        # We are still unsure how to handle framerate w/ filters.
+    dimension: (string with int:int:int:int) [1, 65535]:[1, 65535]:[1, 65535]:[1, 65535]
+        # We support up to 4th dimensions only. Supporting higher arbitrary dimension is TBD item.
     type: (string) { uint8, int8, uint16, int16, uint32, int32, uint64, int64, float32, float64 }
 ```
 
