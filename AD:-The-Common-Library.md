@@ -1,3 +1,6 @@
+# OBSOLETE. UPDATE REQUIRED
+
+
 # Introduction
 
 All common functions including tensor manipulating functions are supposed to be defined in ```/common/``` and declared in ```/include/```. If such functions are to be exported to third parties, the declaration should be in header files included in the development packages. Such header files (exported headers) can be referred in the standard deployment script (.spec) and the standard build and install scripts (CMakeLists.txt).
