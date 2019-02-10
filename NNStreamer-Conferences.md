@@ -28,3 +28,6 @@ Planning
 * NNStreamer Workshop, 18Q4 or 19Q1 (Time and place TBD)
     * Idea 1: nnstreamer hackerton w/ beer.
 
+
+Mentioned by others
+* [AI Booster 2019](https://www.aibooster.com.ua/taras-lishchenko/) 2019-04-13
