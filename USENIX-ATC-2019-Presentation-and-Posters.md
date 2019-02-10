@@ -1,3 +1,5 @@
+Call for Posters not yet published. Monitor https://www.usenix.org/conference/atc19
+
 ## Poster #1: Activity Recognition Sensor
 - Live Demo (laptop + ARS)
    - ARS Demo.
