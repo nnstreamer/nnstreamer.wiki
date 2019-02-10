@@ -1,8 +1,8 @@
-# Poster #1
+# Poster #1: Activity Recognition Sensor
 
 
 
-# Poster #2
+# Poster #2: MTCNN in parallel stream pipelines
 
 
 
