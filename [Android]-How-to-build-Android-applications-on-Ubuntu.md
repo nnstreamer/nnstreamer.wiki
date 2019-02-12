@@ -91,12 +91,14 @@ You can cross-compile GStreamer for Android from a Linux host using the configur
 * Issue: 
    * https://gitlab.freedesktop.org/gstreamer/cerbero/issues/117  (cross-android-universal.cbc is failed.)
    * https://gitlab.freedesktop.org/gstreamer/cerbero/issues/120 (How to use gst-inspect-1.0 on Android platform (ARM64) to print out information about a gstreamer plugin) 
-* How to build
+* How to build for only ARM64/Android:
 ```bash
 git clone https://gitlab.freedesktop.org/gstreamer/cerbero
 cd cerbero
+time ./cerbero-uninstalled  -c config/cross-android-arm64.cbc wipe
 time ./cerbero-uninstalled -c config/cross-android-arm64.cbc bootstrap
 time ./cerbero-uninstalled -c config/cross-android-arm64.cbc package gstreamer-1.0
+ls -al *.tar.bz2 
 ```
 
 
