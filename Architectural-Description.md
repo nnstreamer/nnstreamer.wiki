@@ -22,6 +22,4 @@
 
 ### [[AD: Information View]]
 
-### [[AD: Behavioral View]]
-
 ### [[AD: Deployment View]]
