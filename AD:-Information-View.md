@@ -1,3 +1,3 @@
 
 Reflects nnstreamer 0.1.0
-![](https://user-images.githubusercontent.com/1109011/52942842-26842a80-33af-11e9-93df-39a86dc735d8.png)
+![](https://user-images.githubusercontent.com/1109011/53006596-d70a3100-3478-11e9-82fc-2975917091f5.png)
