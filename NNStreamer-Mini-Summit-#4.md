@@ -7,5 +7,6 @@ Agenda
 
 https://doodle.com/poll/6kuxkcyrzaq4q9th
 
+Date: 25 FEB 2019
 
-Banquet: wine bar
+Banquet: Preasepe ([naver map](http://naver.me/FnLRwtog))
