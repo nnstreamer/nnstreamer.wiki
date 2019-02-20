@@ -52,6 +52,9 @@ Item Lists
     * 4 Yocto Release (Need survey on Yocto releasing procedures) [#1005](https://github.com/nnsuite/nnstreamer/issues/1005)
     * 5 Ubuntu (PPA)
     * 6 "Demonstration Only": iOS, macOS, Windows, OBS (openSUSE) for SUSE/Fedora
+    * 7 Advanced Release for Tizen
+        * a Custom Filter support for .tpk applications [#1139](https://github.com/nnsuite/nnstreamer/issues/1139)
+        * b NNStreamer Tizen API [#1141](https://github.com/nnsuite/nnstreamer/issues/1141)
 - [E] External (or any new plugin needs)
     * 1 ROS1 [#1059](https://github.com/nnsuite/nnstreamer/issues/1059)
     * 2 ROS2 (Required by future products) [#928](https://github.com/nnsuite/nnstreamer/issues/928)
