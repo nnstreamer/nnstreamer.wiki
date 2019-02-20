@@ -17,7 +17,7 @@
 |  2019.1 | 0.1.0 <br /> | PP1-a <br /> PP5 |  | **BC1**  | **NN2** | | **[NR5](https://github.com/nnsuite/nnstreamer/issues/846)-a** |
 | 2019 1Q   | 0.2.0 | PP1-b <br /> **[PP2](https://github.com/nnsuite/nnstreamer/issues/724)** <br /> [PP3](https://github.com/nnsuite/nnstreamer/issues/978) | **[E1](https://github.com/nnsuite/nnstreamer/issues/1059)** | BC4 <br /> BC5 <br /> BC6 | | | [NR1(s)](https://github.com/nnsuite/nnstreamer/issues/420)<br />[NR5](https://github.com/nnsuite/nnstreamer/issues/846)-b/c<br />NR6 |
 | 2019 2Q | 0.3.0 | PP1-c <br /> **[PP4](https://github.com/nnsuite/nnstreamer/issues/1005)** | **[E2](https://github.com/nnsuite/nnstreamer/issues/928)**|  | **[NN1](https://github.com/nnsuite/nnstreamer/issues/422)**| | [NR1(c)](https://github.com/nnsuite/nnstreamer/issues/420)<br />[NR7](https://github.com/nnsuite/nnstreamer/issues/858) |
-| 2019 3Q | 1.0.0 | PP7-a,b   |  E4<br />**[E6](https://github.com/nnsuite/nnstreamer/issues/388)**     |          | [NN3](https://github.com/nnsuite/nnstreamer/issues/421)<br />**NN4** |   | NR8<br />NR9  |
+| 2019 3Q | 1.0.0 | **[PP7-a](https://github.com/nnsuite/nnstreamer/issues/1139)**   |  E4<br />**[E6](https://github.com/nnsuite/nnstreamer/issues/388)**     |          | [NN3](https://github.com/nnsuite/nnstreamer/issues/421)<br />**NN4** |   | NR8<br />NR9  |
 | 2019 4Q | 1.1.0 | PP6 | **[E3](https://github.com/nnsuite/nnstreamer/issues/849)** | BC2<br />[BC7](https://github.com/nnsuite/nnstreamer/issues/817) | NN5 | **[UP1](https://github.com/nnsuite/nnstreamer/issues/1061)**(p)<br />**UP2** |   |
 
 Not Scheduled (and not maintenance/continous) EPIC: E5, E7. Schedule them if the needs arises.
