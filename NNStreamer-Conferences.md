@@ -16,7 +16,7 @@ Past
 * [[NNStreamer Mini Summit #3]] Jan 23 2019
 
 Upcoming
-* [[NNStreamer Mini Summit #4]] Feb 2019
+* [[NNStreamer Mini Summit #4]] Feb 25 2019
 * [[Hanyang University, CSE Colloquium 2019]] 2019/4/16
 * [[ICSE 2019 SEIP Presentation]] (2019/5)
 * [[USENIX ATC 2019 Presentation and Posters]] (2019/7) (TBD)
