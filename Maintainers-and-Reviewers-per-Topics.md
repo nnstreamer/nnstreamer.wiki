@@ -8,13 +8,20 @@
         * Aggregator / @jijoongmoon
         * Filter, Decoder / @myungjoo
         * Filter::Tensorflow-lite, Tensorflow / @helloahn
+        * Filter::Caffe, Caffe2
+        * Filter::PyTorch
+        * Filter::Keras
         * Load/Save / TBD
     * External Connectivity
         * ROS, ROS2 / @wooksong @again4you
-        * LIDAR,RADAR,IIO,... / TBD
-        * Protobuf / TBD
+        * LIDAR,RADAR / TBD
+        * IIO / @kparichay
+        * Protobuf / @kparichay
     * Deployment
         * Tizen / @myungjoo
+            * Tizen API / @myungjoo
+            * Tizen JIRA Mgt / TBD
+            * Tizen .tpk Custom Filters / TBD
         * Ubuntu / @again4you
         * Yocto OpenEmbedded / @myungjoo @again4you
         * Android / @leemgs
