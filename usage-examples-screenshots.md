@@ -260,6 +260,3 @@ $ cd $NNST_ROOT/bin/
 $ ./nnstreamer_sink_example_play
 ```
 
-
-
-[[CLI usage examples]]
