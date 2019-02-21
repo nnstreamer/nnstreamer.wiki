@@ -1,3 +1,5 @@
+# This is obsolete document. You don't need this unless you use older versions of nnstreamer.
+
 ## Description
 This document is created for composing build environment about Tensorflow-lite at local PC rather than mobile device.
 The source codes are stored at [here](https://github.com/testcases) with MNIST tflite model.
