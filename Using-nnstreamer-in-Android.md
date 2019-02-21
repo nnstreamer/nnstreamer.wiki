@@ -1,4 +1,5 @@
 
+## Android.mk for nnstreamer is coming soon!
 
 
 1. Get ```libnnstreamer.a``` and ```libtensor_filter_*.a``` according to your needs
