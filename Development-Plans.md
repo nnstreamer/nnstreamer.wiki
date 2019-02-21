@@ -20,7 +20,7 @@
 | 2019 3Q | 1.0.0 | **[PP7-a](https://github.com/nnsuite/nnstreamer/issues/1139)**   |  E4<br />**[E6](https://github.com/nnsuite/nnstreamer/issues/388)**     |          | [NN3](https://github.com/nnsuite/nnstreamer/issues/421)<br />**NN4** |   | NR8<br />NR9  |
 | 2019 4Q | 1.1.0 | PP6 | **[E3](https://github.com/nnsuite/nnstreamer/issues/849)** | BC2<br />[BC7](https://github.com/nnsuite/nnstreamer/issues/817) | NN5 | **[UP1](https://github.com/nnsuite/nnstreamer/issues/1061)**(p)<br />**UP2** |   |
 
-Not Scheduled (and not maintenance/continous) EPIC: E5, E7. Schedule them if the needs arises.
+Not Scheduled (and not maintenance/continous) EPIC: E5, E7, E8. Schedule them if the needs arises.
 
 <table>
 <tr>
@@ -63,6 +63,7 @@ Item Lists
     * 5 LIDAR / RADAR (input only)
     * 6 save/load [#388](https://github.com/nnsuite/nnstreamer/issues/388)
     * 7 RESTful API [#966](https://github.com/nnsuite/nnstreamer/issues/966)
+    * 8 Tizen Sensor Framework [#1143](https://github.com/nnsuite/nnstreamer/issues/1143)
 - [BC] Build / CI
     * 1 Meson (migration from cmake)
     * 2 Cerbero (don't know if we can take this as "primary" build system.)
