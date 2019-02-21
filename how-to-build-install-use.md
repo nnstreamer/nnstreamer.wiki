@@ -1,13 +1,9 @@
-# For Developers Contributing to NNStreamer
-
-[[About building with tf-lite |[TF-Lite]-composing-local-build-environment]]  This appears to be obsolete and not needed anymore. TBD/@hello-ahn
+# For Developers Using NNStreamer
 
 [[Get Tensorflow Lite Model from Frozen Tensorflow Model |[TF-Lite]-How-to-Convert-Tensorflow-Model-to-TF-Lite-Model]]
 
 [[CLI usage examples]]
 
-
-# For Developers Using NNStreamer
 
 ## Getting NNStreamer Installed
 
@@ -33,3 +29,7 @@ External Links
 ### [[How to write NNFW support for NNStreamer]]
 
 ## Building Additional Tensor Decoders for NNStreamer
+
+# For Developers Contributing to NNStreamer
+
+[[About building with tf-lite |[TF-Lite]-composing-local-build-environment]]  This appears to be obsolete and not needed anymore. TBD/@hello-ahn
