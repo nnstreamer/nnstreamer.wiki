@@ -28,7 +28,6 @@ External Links
 
 ## Building Additional Tensor Decoders for NNStreamer
 
-# For Developers Contributing to NNStreamer
 
 
 ## Obsolete Documents
