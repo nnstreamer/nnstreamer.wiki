@@ -2,6 +2,7 @@
 
 [[Get Tensorflow Lite Model from Frozen Tensorflow Model |[TF-Lite]-How-to-Convert-Tensorflow-Model-to-TF-Lite-Model]]
 
+## [Getting Started](https://github.com/nnsuite/nnstreamer/blob/master/Documentation/getting-started.md)
 
 ## Getting NNStreamer Installed
 
