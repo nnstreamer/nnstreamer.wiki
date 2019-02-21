@@ -259,3 +259,7 @@ Tensor sink receives buffer and pushes it into appsrc in 2nd pipeline.
 $ cd $NNST_ROOT/bin/ 
 $ ./nnstreamer_sink_example_play
 ```
+
+
+
+[[CLI usage examples]]
