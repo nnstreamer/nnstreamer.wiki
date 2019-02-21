@@ -1,3 +1,4 @@
 - [[Release Note v0.0.2]]
 - [[Release Note v0.0.3]]
-- [[Release Note v0.1.0]]
+- [[Release Note v0.1.0]] : [[NNStreamer Mini Summit #3]] Jan 23 2019
+- [[Release Note v0.1.1]] : [[NNStreamer Mini Summit #4]] Feb 25 2019
