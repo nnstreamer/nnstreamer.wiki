@@ -31,4 +31,6 @@ External Links
 
 # For Developers Contributing to NNStreamer
 
-[[About building with tf-lite |[TF-Lite]-composing-local-build-environment]]  This appears to be obsolete and not needed anymore. TBD/@hello-ahn
+
+## Obsolete Documents
+[[About building with tf-lite |[TF-Lite]-composing-local-build-environment]]
