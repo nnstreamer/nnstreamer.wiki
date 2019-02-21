@@ -4,18 +4,17 @@
 
 ## [Getting Started: Build & Install](https://github.com/nnsuite/nnstreamer/blob/master/Documentation/getting-started.md)
 
-## Getting NNStreamer Installed
+## Download deployed nnstreamer binary packages
 
 [Ubuntu PPA for nnstreamer & related packages](https://github.com/nnsuite/nnstreamer/wiki/PPA-for-nnstreamer-&-its-related-modules)
-
-[[Using nnstreamer in Android]]
-
 
 External Links
 - [Ubuntu PPA / NNStreamer](https://launchpad.net/~nnstreamer)
 - [Tizen OBS / NNStreamer](https://build.tizen.org/project/show/devel:AIC:Tizen:5.0:nnsuite)
 - [Tizen Package Repo / NNStreamer](http://download.tizen.org/live/devel%3A/AIC%3A/Tizen%3A/5.0%3A/nnsuite/standard/)
 
+
+## [[Using nnstreamer in Android]]
 
 ## Building Applications using NNStreamer
 
