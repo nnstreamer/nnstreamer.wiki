@@ -61,7 +61,6 @@ $ git clone https://github.com/nnsuite/nnstreamer.git nnstreamer.git
 $ cd nnstreamer.git
 $ meson --prefix=${NNST_ROOT} --libdir=lib --bindir=bin --includedir=include build
 $ ninja -C build install
-$ rm -rf build
 $ cd ..
 
 # Build and install examples
