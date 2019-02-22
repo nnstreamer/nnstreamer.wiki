@@ -8,3 +8,4 @@
 - Yocto/Openembedded Layer Registered (not tested): "meta-neural-network"
 - No more additional shared libraries.
 - Better error handling and messages for a few plugins
+- Android support (N / arm64)
