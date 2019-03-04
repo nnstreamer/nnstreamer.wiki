@@ -20,7 +20,7 @@
 | 2019 3Q | 1.0.0 | **[PP7-a](https://github.com/nnsuite/nnstreamer/issues/1139)**   |  E4<br />**[E6](https://github.com/nnsuite/nnstreamer/issues/388)**     |          | [NN3](https://github.com/nnsuite/nnstreamer/issues/421)<br />**NN4** |   | NR8<br />NR9  |
 | 2019 4Q | 1.1.0 | PP6 | **[E3](https://github.com/nnsuite/nnstreamer/issues/849)** | BC2<br />[BC7](https://github.com/nnsuite/nnstreamer/issues/817) | NN5 | **[UP1](https://github.com/nnsuite/nnstreamer/issues/1061)**(p)<br />**UP2** |   |
 
-Not Scheduled (and not maintenance/continous) EPIC: E5, E7, E8, NFR12. Schedule them if the needs arises.
+Not Scheduled (and not maintenance/continous) EPIC: E5, E7, E8, PP8, NFR12. Schedule them if the needs arises.
 
 <table>
 <tr>
@@ -55,6 +55,7 @@ Item Lists
     * 7 Advanced Release for Tizen
         * a Custom Filter support for .tpk applications [#1139](https://github.com/nnsuite/nnstreamer/issues/1139)
         * b NNStreamer Tizen API [#1141](https://github.com/nnsuite/nnstreamer/issues/1141)
+    * 8 Jupyter-Notebook [#1186](https://github.com/nnsuite/nnstreamer/issues/1186)
 - [E] External (or any new plugin needs)
     * 1 ROS1 [#1059](https://github.com/nnsuite/nnstreamer/issues/1059)
     * 2 ROS2 (Required by future products) [#928](https://github.com/nnsuite/nnstreamer/issues/928)
