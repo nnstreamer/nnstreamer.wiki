@@ -7,6 +7,8 @@ Currently we only support for __Ubuntu 16.04 (xenial)__.
 * tensorflow-lite-dev
 * nnstreamer
 * nnstreamer-dev
+* nnstreamer-tensorflow
+* nnstreamer-tensorflow-lite
 
 
 ### How to add PPA for nnstreamer to your Ubuntu system
@@ -31,5 +33,5 @@ as shared objects, replacing the binaries of such packages in launch-time. [#110
 
 #### nnstreamer
 ```bash
-$ sudo apt-get install nnstreamer nnstreamer-dev -y
+$ sudo apt-get install nnstreamer nnstreamer-dev nnstreamer-tensorflow nnstreamer-tensorflow-lite -y
 ```
