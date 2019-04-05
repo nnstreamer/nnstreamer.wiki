@@ -2,3 +2,5 @@
 - [[Release Note v0.0.3]]
 - [[Release Note v0.1.0]] : [[NNStreamer Mini Summit #3]] Jan 23 2019
 - [[Release Note v0.1.1]] : [[NNStreamer Mini Summit #4]] Feb 25 2019
+- [[Release Note v0.1.2]] : [[NNStreamer Mini Summit #5]] Mar 18 2019
+- [[Release Note for Tizen 5.5 M1 RC1 (v0.1.3-RC1)]] Apr 05 2019
