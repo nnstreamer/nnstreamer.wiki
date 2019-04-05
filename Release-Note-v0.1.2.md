@@ -1,0 +1,10 @@
+	- Tizen Public C-API Draft Prototype
+	- Yocto/Openembedded Layer Tested.
+	- ROS sink/src supported and partially tested.
+	- IIO support draft
+	- Custom filter codegen
+	- Capability to cut the dependencies on audio/video plugins for minimal memory footprint.
+	- More clear error messages when the pipeline cannot be initiated.
+	- Increased unit test coverages with additional unit test cases.
+	- Minor feature adds on elements.
+	- A series of bug fixes.
