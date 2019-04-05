@@ -3,3 +3,4 @@
     - SVACE: NR 0
     - Coverity: NR 0
     - Unit Test Coverage: 85.3%
+![](https://raw.githubusercontent.com/wiki/nnsuite/nnstreamer/lcov-results/unittestcoverage_20190405_fb4747.png)
