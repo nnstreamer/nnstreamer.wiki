@@ -32,8 +32,8 @@ As of 2018/10/13, we support 16.04 and 18.04
 * https://github.com/nnsuite/nnstreamer/blob/master/Documentation/getting-started.md
 
 - Install related packages before building nnstreamer and examples.
-1. ninja-build, meson (>=0.40)
-2. liborc (>=0.4.17, optional)
+1. ninja-build, meson (>=0.42)
+2. liborc (>=0.4.25, optional)
 3. tensorflow, protobuf (>=3.4.0)
 4. tensorflow-lite
 
@@ -52,14 +52,12 @@ $ sudo apt-get install python-gst-1.0-dbg python3-gst-1.0-dbg
 $ export NNST_ROOT=$HOME/nnstreamer
 $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
 $ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib/gstreamer-1.0                                               
-$ export NNSTREAMER_FILTERS=$NNST_ROOT/lib/nnstreamer/filters                                                         
-$ export NNSTREAMER_DECODERS=$NNST_ROOT/lib/nnstreamer/decoders 
 
 # Download source, then compile it.
 # Build and install nnstreamer
 $ git clone https://github.com/nnsuite/nnstreamer.git nnstreamer.git
 $ cd nnstreamer.git
-$ meson --prefix=${NNST_ROOT} --libdir=lib --bindir=bin --includedir=include build
+$ meson --prefix=${NNST_ROOT} --sysconfdir=${NNST_ROOT} --libdir=lib --bindir=bin --includedir=include build
 $ ninja -C build install
 $ cd ..
 
