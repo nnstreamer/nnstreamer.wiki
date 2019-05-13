@@ -51,7 +51,10 @@ $ sudo apt-get install python-gst-1.0-dbg python3-gst-1.0-dbg
 # Set your own path to install libs and header files
 $ export NNST_ROOT=$HOME/nnstreamer
 $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
-$ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib/gstreamer-1.0                                               
+$ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib/gstreamer-1.0
+# Include nnstreamer headers
+$ export C_INCLUDE_PATH=$C_INCLUDE_PATH:$DEV_ROOT/include
+$ export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:$DEV_ROOT/include
 
 # Download source, then compile it.
 # Build and install nnstreamer
