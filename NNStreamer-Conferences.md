@@ -21,15 +21,16 @@ Past
 * [[NNStreamer Conference 2019 (NC19)]] Jun 14 2019
 
 Upcoming
-* [[NNStreamer Mini Summit #6]] Jul TBD 2019
+* [[NNStreamer Mini Summit #6]] Aug TBD 2019
+    * Release of NNStreamer 1.0 !!!
+* Official Release via Tizen 5.5 M2 (Mobile, Wearable, TV, IoT), 2019
+* Commercial Release via Android Devices (TBD), 2019
 * [[Samsung Developer Conference 2019 (SDC19)]]
 
 Planning
 * NNStreamer Applications Posters
 * Linux conferences
 * GStreamer Conference 2019: NNStreamer 1.0 and its integrations
-* NNStreamer Workshop, 18Q4 or 19Q1 (Time and place TBD)
-    * Idea 1: nnstreamer hackerton w/ beer.
 
 
 Mentioned by others
