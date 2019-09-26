@@ -20,13 +20,13 @@ Past
 * [[ICSE 2019 SEIP Presentation]] (2019/5)
 * [[NNStreamer Conference 2019 (NC19)]] Jun 14 2019
 * [[The State University of New York - Korea, CS Colloquium 2019]] 2019/9/18
+* [[NNStreamer Mini Summit #6]] Sep 24 2019
+    * Release of NNStreamer 1.0.0 (1.0-rc2)
 
 
 Upcoming
-* [[NNStreamer Mini Summit #6]] Sep 24 2019
-    * Release of NNStreamer 0.3.1 (1.0-rc2)
 * [[NNStreamer Mini Summit #7]] Oct TBD 2019
-    * Release of NNStreamer 1.0 !!!
+    * Release of NNStreamer 1.0.x Stable !!!
 * Official Release via Tizen 5.5 M2 (Mobile, Wearable, TV, IoT), 2019
 * Commercial Release via Android Devices (TBD), 2019
 * [[Samsung Developer Conference 2019 (SDC19)]]
