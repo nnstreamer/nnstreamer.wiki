@@ -40,6 +40,14 @@ As of 2018/10/13, we support 16.04 and 18.04
 - Build options (meson)
 1. enable-tensorflow : default true, add option to disable tensorflow (-Denable-tensorflow=false)
 2. enable-tensorflow-lite : default true, add option to disable tensorflow-lite (-Denable-tensorflow-lite=false)
+3. enable-caffe2 : default true, add option to disable caffe2 (-Denable-caffe2=false)
+4. enable-pytorch : default true, add option to disable pytorch (-Denable-pytorch=false)
+5. enable-capi : default false, add option to install C-API (-Denable-capi=true)
+
+For example, to build and install NNStreamer and C-API,
+```
+$ meson --prefix=${NNST_ROOT} --sysconfdir=${NNST_ROOT} --libdir=lib --bindir=bin --includedir=include -Denable-capi=true build
+```
 
 - Build source code
 ```
@@ -48,13 +56,18 @@ $ sudo apt-get install python-gi python3-gi
 $ sudo apt-get install python-gst-1.0 python3-gst-1.0
 $ sudo apt-get install python-gst-1.0-dbg python3-gst-1.0-dbg
 
-# Set your own path to install libs and header files
-$ export NNST_ROOT=$HOME/nnstreamer
-$ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
-$ export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib/gstreamer-1.0
-# Include nnstreamer headers
-$ export C_INCLUDE_PATH=$C_INCLUDE_PATH:$NNST_ROOT/include
-$ export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:$NNST_ROOT/include
+# Set your own path to install libraries and header files
+$ sudo vi ~/.bashrc
+
+export NNST_ROOT=$HOME/nnstreamer
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NNST_ROOT/lib
+export GST_PLUGIN_PATH=$GST_PLUGIN_PATH:$NNST_ROOT/lib/gstreamer-1.0
+# Include NNStreamer headers and libraries
+export C_INCLUDE_PATH=$C_INCLUDE_PATH:$NNST_ROOT/include
+export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:$NNST_ROOT/include
+export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:$NNST_ROOT/lib/pkgconfig
+
+$ source ~/.bashrc
 
 # Download source, then compile it.
 # Build and install nnstreamer
