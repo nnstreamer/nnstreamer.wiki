@@ -177,7 +177,7 @@ $ ./nnstreamer_example_object_detection_tflite  # run C/C++ example
 - Run example - with bash script
 ```bash
 $ cd ${SOMEWHERE}/nnstreamer-example/bash_script/example_object_detection_tensorflow_lite
-$ ./get-model-object-detection-tflite.sh  # download the model and label file
+$ ../example_models/get-model-object-detection-tflite.sh  # download the model and label file
 $ ./gst-launch-object-detection-tflite.sh  # run bash script example
 ```
 
@@ -205,7 +205,7 @@ $ ./nnstreamer_example_object_detection_tf  # run C/C++ example
 - Run example - with bash script
 ```bash
 $ cd ${SOMEWHERE}/nnstreamer-example/bash_script/example_object_detection_tensorflow
-$ ./get-model-object-detection-tf.sh  # download the model and label file
+$ ../example_models/get-model-object-detection-tf.sh  # download the model and label file
 $ ./gst-launch-object-detection-tf.sh  # run bash script example
 ```
 
