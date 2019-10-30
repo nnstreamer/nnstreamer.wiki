@@ -22,21 +22,20 @@ Past
 * [[The State University of New York - Korea, CS Colloquium 2019]] 2019/9/18
 * [[NNStreamer Mini Summit #6]] Sep 24 2019
     * Release of NNStreamer 1.0.0 (1.0-rc2)
+* SOSCON 2019, Meetup
+* [[Samsung Developer Conference 2019 (SDC19)]] Oct 29 2019
+* Official Release via Tizen 5.5 M2 (Mobile, Wearable, TV, IoT), 2019
 
 
 Upcoming
-* [[NNStreamer Mini Summit #7]] Oct TBD 2019
-    * Release of NNStreamer 1.0.x Stable !!!
-* Official Release via Tizen 5.5 M2 (Mobile, Wearable, TV, IoT), 2019
-* Commercial Release via Android Devices (TBD), 2019
-* [[Samsung Developer Conference 2019 (SDC19)]]
-* SOSCON 2019, Meetup
+* [[NNStreamer Mini Summit #7]] Nov TBD 2019
+    * Release of NNStreamer 1.0.1 Stable !!!
+* Commercial Release via Android Devices (TBD. Next-gen products), 2019
 
 
 Planning
 * NNStreamer Applications Posters
-* Linux conferences
-* GStreamer Conference 2019: NNStreamer 1.0 and its integrations
+* Linux conferences / GStreamer conference
 
 
 Mentioned by others
