@@ -25,7 +25,7 @@ Past
 * SOSCON 2019, Meetup
 * [[Samsung Developer Conference 2019 (SDC19)]] Oct 29 2019
 * Official Release via Tizen 5.5 M2 (Mobile, Wearable, TV, IoT), 2019
-    * Your TVs will run neural networks w/ NNStreamer soon!!!
+    * Your TVs will run neural networks w/ NNStreamer soon!!! (if you get the updates)
 
 
 Upcoming
