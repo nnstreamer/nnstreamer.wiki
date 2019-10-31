@@ -19,6 +19,7 @@ Welcome to the nnstreamer wiki!
     - [[Maintainers and Reviewers per Topics]]
     - [[Pipeviz GUI Tool Compatibility]]
 
+    - [[APIs for App Developers]]
 
 * User & Admin Guide
     - [[How to configure run-time environments of neural-network frameworks]]
