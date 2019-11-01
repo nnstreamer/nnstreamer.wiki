@@ -42,3 +42,4 @@ Planning
 Mentioned by others
 * [AI Booster 2019](https://www.aibooster.com.ua/taras-lishchenko/) 2019-04-13
 * [Samsung Open Source](https://opensource.samsung.com/main) lists NNStreamer as one of the major Samsung open source projects.
+* [Tizen 5.5 M2 Release](https://www.tizen.org/ko/blogs/tsg/2019/tizen-5.5-public-m2-release?langredirect=1) lists NNStreamer as one of the major new features of Tizen 5.5
