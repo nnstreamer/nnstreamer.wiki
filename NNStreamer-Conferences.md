@@ -1,7 +1,4 @@
 
-Prior to the NNStreamer Workshop, a small group of core contributors have met to discuss the further development of NNStreamer. This "mini-summit" covered a wide range of topics, but was driven by a straightforward set of goals: the continuing improvement of tensor handling capabilities in Linux/Tizen and the merging of the neural network patches into the mainline. 
-
-
 Past
 * [[NNStreamer Mini Summit #1 Sep-18-2018]] (2018/9/18)
 * SOSCON 2018 Presentation [Soscon 2018](https://www.soscon.net/) (2018/10/17-18)
@@ -31,12 +28,14 @@ Past
 Upcoming
 * [[NNStreamer Mini Summit #7]] Nov TBD 2019
     * Release of NNStreamer 1.0.1 Stable !!!
+* NNStreamer Workshop 2019/4Q
 * Commercial Release via Android Devices (TBD. Next-gen products), 2019
 
 
 Planning
 * NNStreamer Applications Posters
 * Linux conferences / GStreamer conference
+    * Mark submission dates!
 
 
 Mentioned by others
