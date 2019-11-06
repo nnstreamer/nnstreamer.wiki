@@ -28,6 +28,7 @@ Past
 Upcoming
 * [[NNStreamer Mini Summit #7]] Nov TBD 2019
     * Release of NNStreamer 1.0.1 Stable !!!
+* [[NNSteamer on a boat #1]] Nov TBD 2019
 * NNStreamer Workshop 2019/4Q
 * Commercial Release via Android Devices (TBD. Next-gen products), 2019
 
