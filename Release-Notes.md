@@ -6,5 +6,6 @@
 - [[Release Note for Tizen 5.5 M1]] Apr/May 2019
 - [[Release Note v0.2.0]] : [[NNStreamer Mini Summit #7]] May 27 2019
 - [[Release Note v0.3.0]] : 1.0-RC1
-- [[Release Note v1.0.0]] : 1.0-RC2
-- [[Release Note v1.0.1]] : 1.0-RC3 / 1.0 Stable
+- [[Release Note v1.0.0]] : 1.0-RC2 / 1.0 Standard / Stable
+- [[Release Note v1.0.1]] : 1.0-RC3 / 1.0 For-Tizen / Stable
+- [[Release Note v1.2.0]] : Feature Upgrades.
