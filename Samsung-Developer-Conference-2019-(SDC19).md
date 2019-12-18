@@ -1,0 +1,1 @@
+[Youtube Link of SDC 2019, NNStreamer: Efficient and Agile On-Device AI Application Development with Neural-Net Pipelines](https://www.youtube.com/watch?v=wVbMbpOjbkw)
