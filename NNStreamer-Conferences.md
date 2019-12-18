@@ -25,14 +25,13 @@ Past
     * Your TVs will run neural networks w/ NNStreamer soon!!! (if you get the updates)
 * [[NNStreamer Mini Summit #7]] Dec 11 2019
     * Release of NNStreamer 1.2 !!!
+    * Cohosted NNStreamer Workshop 2019/4Q
 * [[NNStreamer Tuna Party 2019]] Dec 17 2019
-
+* [[Korea Software Congress 2019]] Dec 18 2019
 
 Upcoming
-* [[NNSteamer on a boat #1]] Nov TBD 2019
-* NNStreamer Workshop 2019/4Q
+* [[NNSteamer on a boat #1]] Nov TBD 2019 - Canceled.
 * Commercial Release via Android Devices (TBD. Next-gen products), 2019
-
 
 Planning
 * NNStreamer Applications Posters
