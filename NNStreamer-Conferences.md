@@ -23,11 +23,12 @@ Past
 * [[Samsung Developer Conference 2019 (SDC19)]] Oct 29 2019
 * Official Release via Tizen 5.5 M2 (Mobile, Wearable, TV, IoT), 2019
     * Your TVs will run neural networks w/ NNStreamer soon!!! (if you get the updates)
+* [[NNStreamer Mini Summit #7]] Dec 11 2019
+    * Release of NNStreamer 1.2 !!!
+* [[NNStreamer Tuna Party 2019]] Dec 17 2019
 
 
 Upcoming
-* [[NNStreamer Mini Summit #7]] Nov TBD 2019
-    * Release of NNStreamer 1.0.1 Stable !!!
 * [[NNSteamer on a boat #1]] Nov TBD 2019
 * NNStreamer Workshop 2019/4Q
 * Commercial Release via Android Devices (TBD. Next-gen products), 2019
