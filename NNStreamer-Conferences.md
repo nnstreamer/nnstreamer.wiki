@@ -34,10 +34,12 @@ Upcoming
 * Commercial Release via Android Devices (TBD. Next-gen products), 2019
 
 Planning
+* [[NNStreamer Mini Summit #8]] Jan 21 2019
+    * Release of NNStreamer 1.3.0
 * NNStreamer Applications Posters
 * Linux conferences / GStreamer conference
     * Mark submission dates!
-
+* **If we have developers & contributors who want to discuss NNStreamer, we can setup a small workshop in Seoul (Seocho) on-the-fly.**
 
 Mentioned by others
 * [AI Booster 2019](https://www.aibooster.com.ua/taras-lishchenko/) 2019-04-13
