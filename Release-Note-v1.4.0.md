@@ -1,6 +1,6 @@
 ## 1.3.1 -> 1.4.0
 * Stable release with API changes
-* *Tensor-filter subplugin API has been updated.*
+* **Tensor-filter subplugin API has been updated.**
 * Stability fixes & added unit test cases
 * C-API updates
 
