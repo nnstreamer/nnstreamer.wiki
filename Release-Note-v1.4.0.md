@@ -4,7 +4,7 @@
 * Stability fixes & added unit test cases
 * C-API updates
 
-## 1.3.0 -> 1.3.1
+## 1.3.0 -> 1.3.1 (1.4 RC2)
 * 1.3.1 is a devel version for 1.4.0 release.
 * Support C++ class custom filters. (C++ class as a NN model)
 * A tensor-filter instance may have multiple model files easily.
@@ -23,3 +23,5 @@
 * Filter subplugins refactored to have a single source file (.cc)
 * Support model reload
 * A lot of fixes for bugs found by Coverity, SVACE, and other static analysis tools
+
+## 1.3.0 (1.4 RC1)
