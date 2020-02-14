@@ -9,5 +9,6 @@
 - [[Release Note v1.0.0]] : 1.0-RC2 / 1.0 Standard / Stable
 - [[Release Note v1.0.1]] : 1.0-RC3 / 1.0 For-Tizen / Stable
 - [[Release Note v1.2.0]] : Feature Upgrades.
+    - [[GST-LESS Single API Benchmarks]]
 - 1.3.x: RC releases for 1.4.0
 - [[Release Note v1.4.0]] : Feature Upgrades & Tensor-Filter API Update
