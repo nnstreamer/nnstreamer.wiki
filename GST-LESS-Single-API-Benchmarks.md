@@ -13,7 +13,7 @@ These values averaged over 10 continuous runs
 | New (no warmup) | 1653 | 5205  | 201 |
 | Old (no warmup) | 7201 | 5225  | 5299  |
 
-For project plans, we can show realistic scenaro for products: no-warmup / open/close only (```invoke``` is not latency of the API).
+For project plans, we can show realistic scenaro for products: cache/warmup / open/close only (```invoke``` is not latency of the API).
 
 
 These values are just for the first run
