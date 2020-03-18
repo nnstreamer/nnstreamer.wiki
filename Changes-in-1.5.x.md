@@ -1,3 +1,7 @@
+WIP in 1.5.1 -> 1.5.2
+- filter: Framework auto detect
+
+
 ---
 
 1.5.0 -> 1.5.1
