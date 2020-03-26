@@ -1,3 +1,5 @@
+With COVID-19 crisis, we have halted ALL mini summits.
+
 
 Past
 * [[NNStreamer Mini Summit #1 Sep-18-2018]] (2018/9/18)
@@ -31,7 +33,7 @@ Past
 
 Upcoming
 * [[NNSteamer on a boat #1]] Nov TBD 2019 - Canceled.
-* Commercial Release via Android Devices (TBD. Next-gen products), 2019
+* Commercial Release via Android Devices (TBD. Next-gen products), 2020-2021
 
 Planning
 * [[NNStreamer Mini Summit #8]] Jan 21 2019
