@@ -32,13 +32,13 @@ Past
 * [[Korea Software Congress 2019]] Dec 18 2019
 
 Upcoming
+* [[SNU creative-integrated-design class 2020Spring meetings]] Starts 2020-03-27
 * [[NNSteamer on a boat #1]] Nov TBD 2019 - Canceled.
 * Commercial Release via Android Devices (TBD. Next-gen products), 2020-2021
 
 Planning
-* [[NNStreamer Mini Summit #8]] Jan 21 2019
-    * Release of NNStreamer 1.3.0
-* NNStreamer Applications Posters
+* [[NNStreamer Mini Summit #8]] Postponed due to COVID-19
+* [[NNStreamer Conference 20]] When COVID-19 crisis is over.
 * Linux conferences / GStreamer conference
     * Mark submission dates!
 * **If we have developers & contributors who want to discuss NNStreamer, we can setup a small workshop in Seoul (Seocho) on-the-fly.**
