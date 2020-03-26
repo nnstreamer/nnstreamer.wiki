@@ -1,6 +1,6 @@
 With COVID-19 crisis, we have halted ALL mini summits.
 
-For meetings that may invite the general public, use https://wiki.lfai.foundation/pages/viewpage.action?pageId=24281133 as well.
+For meetings that may invite the general public, use Linux Foundation's [NNStreamer - Community Meetings & Calendar](https://wiki.lfai.foundation/pages/viewpage.action?pageId=24281133) as well.
 
 
 Past
