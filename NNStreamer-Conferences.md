@@ -1,5 +1,7 @@
 With COVID-19 crisis, we have halted ALL mini summits.
 
+For meetings that may invite the general public, use https://wiki.lfai.foundation/pages/viewpage.action?pageId=24281133 as well.
+
 
 Past
 * [[NNStreamer Mini Summit #1 Sep-18-2018]] (2018/9/18)
