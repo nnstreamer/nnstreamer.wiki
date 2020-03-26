@@ -41,7 +41,7 @@ Upcoming
 Planning
 * [[NNStreamer Mini Summit #8]] Postponed due to COVID-19
 * [[NNStreamer Conference 20]] When COVID-19 crisis is over.
-* [[KAIST CALAB / NNStreamer Workshop]] When COVID-19 crisis is over.
+* [[KAIST CASYS NNStreamer Workshop]] When COVID-19 crisis is over.
 * Linux conferences / GStreamer conference
     * Mark submission dates!
 * **If we have developers & contributors who want to discuss NNStreamer, we can setup a small workshop in Seoul (Seocho) on-the-fly.**
