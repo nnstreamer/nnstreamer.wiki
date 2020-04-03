@@ -1,5 +1,5 @@
-# We are migrating to [LF AI Wiki](https://wiki.lfai.foundation/display/NNSTREAM/NNStreamer+Home).
-
+# We are migrating some parts to [LF AI Wiki](https://wiki.lfai.foundation/display/NNSTREAM/NNStreamer+Home).
+## Purely technical parts may remain here.
 
 Welcome to the nnstreamer wiki!
 
