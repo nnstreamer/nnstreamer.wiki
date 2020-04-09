@@ -12,4 +12,4 @@
     - [[GST-LESS Single API Benchmarks]]
 - 1.3.x: RC releases for 1.4.0
 - [[Release Note v1.4.0]] : Feature Upgrades & Tensor-Filter API Update
-- 1.5.x: RC releases for 1.5.0: [[Changes in 1.5.x]]
+- 1.5.x: RC releases for 1.6.0: [[Changes in 1.5.x]]
