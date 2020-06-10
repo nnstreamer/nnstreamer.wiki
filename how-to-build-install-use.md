@@ -29,6 +29,8 @@ External Links
 ## Building Additional Tensor Decoders for NNStreamer
 
 
+## Tips
+- [Visualize pipelines](https://developer.ridgerun.com/wiki/index.php/How_to_generate_a_Gstreamer_pipeline_diagram_(graph))
 
 ## Obsolete Documents
 [[About building with tf-lite |[TF-Lite]-composing-local-build-environment]]
