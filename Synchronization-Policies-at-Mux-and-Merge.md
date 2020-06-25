@@ -73,7 +73,7 @@ The base timestamp is 0, so that every buffer of srcpad0 is pushed to downstream
   
 The other is "Refresh" policy. The Base timestamp is decided with the pad which receives a new buffer.
 
-The above 3 policies require all pads are collected state. It means the sink pads of `tensor_mux` have to be filled. However, with "Refresh", `tensor_mux` pushes the buffers to srcpad when each sinkpad receives a new buffer. For the sinkpads which not received the new buffer will use again the previous one.
+The above 3 policies require all pads are collected state. It means all of the sinkpads of `tensor_mux` have to be filled. However, with "Refresh", `tensor_mux` pushes the buffers to srcpad when each sinkpad receives a new buffer. For the sinkpads which not received the new buffer will use again the previous one.
 
 
 Test case with "sync_mode=refresh" is below,
