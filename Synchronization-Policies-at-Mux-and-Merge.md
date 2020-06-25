@@ -80,10 +80,10 @@ Test case with "sync_mode=refresh" is below,
 
 ```
     sinkpad0         sinkpad1         sinkpad2
-       0               0               0     <- At the first time, all of the sinkpads have to be filled.
-       0               1               0     <- sinkpad1 receives new data `1`
-       0               1               2     <- sinkpad2 receives new data `2`
-       0               1               3     <- sinkpad2 receives new data `3`
-       4               1               3     <- sinkpad0 receives new data `4`
-       4               1               5     <- sinkpad2 receives new data `5`
+       0                0                0        <- At the first time, all of the sinkpads have to be filled.
+       0                1                0        <- sinkpad1 receives new data `1`
+       0                1                2        <- sinkpad2 receives new data `2`
+       0                1                3        <- sinkpad2 receives new data `3`
+       4                1                3        <- sinkpad0 receives new data `4`
+       4                1                5        <- sinkpad2 receives new data `5`
 ```
