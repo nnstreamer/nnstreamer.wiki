@@ -47,7 +47,7 @@ As you can see, second and third buffers of srcpad0 are dropped. Because it is s
 
 # BasePad
   
-The other is "Base Pad" policy. Base timestamp is decided with designated pad which is given by user with sync_option.
+With "Base Pad", Base timestamp is decided with designated pad which is given by user with sync_option.
 
 Sync_option consists of two variables and first denotes the base pad number and second is duration in nanoseconds ( as a GstClockTime ). In this policy, every buffer which has pts is within duration from base time stamp is merged/muxed. For the case of buffer with greater pts than base timestamp plus duration, previous buffer is going to used instead. 
 
@@ -69,4 +69,21 @@ Test case with "sync_mode=basepad sync_option=0:33333333" is below,
 
 The base timestamp is 0, so that every buffer of srcpad0 is pushed to downstream.
 
+# Refresh
+  
+The other is "Refresh" policy. The Base timestamp is decided with the pad which receives a new buffer.
 
+The above 3 policies require all pads collected state. It means the sink pads of `tensor_mux` have to be filled. However, with "Refresh", `tensor_mux` pushes the buffers to srcpad when each sinkpad receives a new buffer. For the sinkpads which not received the new buffer will use again the previous one.
+
+
+Test case with "sync_mode=refresh" is below,
+
+```
+    sinkpad0         sinkpad1         sinkpad2
+       0               0               0     <- At the first time, all of the sinkpads have to be filled.
+       0               1               0     <- sinkpad1 receives new data `1`
+       0               1               2     <- sinkpad2 receives new data `2`
+       0               1               3     <- sinkpad2 receives new data `3`
+       4               1               3     <- sinkpad0 receives new data `4`
+       4               1               5     <- sinkpad2 receives new data `5`
+```
