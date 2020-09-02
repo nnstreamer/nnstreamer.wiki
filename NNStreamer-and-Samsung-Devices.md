@@ -3,6 +3,7 @@
 
 ## Mass Production
 - Galaxy Watch 3 (Released, 2020.8. and later products)
+    - Smart Reply
 
 ## Planned
 - Next-Generation Galaxy Series (mobile phones) (2021.)
