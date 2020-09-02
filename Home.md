@@ -8,6 +8,10 @@ Welcome to the nnstreamer wiki!
     - [[NNStreamer Conferences]]
     - [[Development Plans]]
 
+* Deployments and Usages
+    - [[NNStreamer and Samsung Devices]]
+    - [[NNStreamer in Services]]
+
 * Design
     - [[Architectural Description]]
     - [[Design External Save Format for other/tensor and other/tensors Stream for TypeFind]]
