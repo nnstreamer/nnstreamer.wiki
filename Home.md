@@ -10,7 +10,7 @@ Welcome to the nnstreamer wiki!
 
 * Deployments and Usages
     - [[NNStreamer and Samsung Devices]]
-    - [[NNStreamer in Services]]
+    - [[NNStreamer in Services and Platforms]]
 
 * Design
     - [[Architectural Description]]
