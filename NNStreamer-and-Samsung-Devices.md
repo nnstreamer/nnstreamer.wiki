@@ -3,15 +3,20 @@
 
 ## Mass Production
 - Galaxy Watch 3 (Released, 2020.8. and later products)
-    - Smart Reply
+    - Applications: Smart Reply, (and expanding)
 
-## Planned
-- Next-Generation Galaxy Series (mobile phones) (2021.)
+## Actively Work-in-Progress
+- Next-Generation Galaxy series (mobile phones) (2021.)
 - Smart TVs (2021.)
 - Various home appliances. (2021.)
 
-## Prototypes
+
+**Applications in such devices**: Speech Recognition, Language Understanding, Object Detection/Classification, Image Segmentation, ...
+
+
+## Prototypes / Canceled
 - Activity Recognition Sensor
+
 
 ***
 
