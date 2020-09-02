@@ -22,5 +22,5 @@
 
 # Platforms
 
-- Tizen 5.5 and later (released via tizen.org)
-- Android N and later (released via JFrog/JCenter)
+- Tizen 5.5 and later (released via tizen.org for Tizen Studio users)
+- Android N and later (released via JFrog/JCenter for Android Studio users)
