@@ -13,3 +13,4 @@
 - 1.3.x: RC releases for 1.4.0
 - [[Release Note v1.4.0]] : Feature Upgrades & Tensor-Filter API Update
 - 1.5.x: RC releases for 1.6.0: [[Changes in 1.5.x]]
+- [[Release Note v1.6.0]] : Tizen 6.0 M2 and Android projects.
