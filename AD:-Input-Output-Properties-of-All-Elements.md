@@ -6,7 +6,7 @@ One sink pad of
 1. video/x-raw (RGB, BGRx, GRAY8)
     - It is recommended to have 4 x N for width.
 2. audio/x-raw
-3. text/x-raw **(WIP)**
+3. text/x-raw
 
 ### Output
 One source pad of
@@ -18,7 +18,7 @@ One source pad of
     - dimension = #channels : #frames-per-tensor ( array[#FPT][#Ch] ).
         - Frames-per-tensor (FPT) is the property value, whose default is 1.
         - FPT > 1 means that there will be multiple samples for each instance of tensor.
-3. other/tensor for text/x-raw. **(WIP)**
+3. other/tensor for text/x-raw.
 
 ### Properties
 - silent
@@ -32,11 +32,11 @@ One source pad of
 ### Input
 One sink pad of either
 1. other/tensor
-2. other/tensors **(WIP)**
+2. other/tensors
 ### Output
 One source pad of either
 1. other/tensor
-2. other/tensors **(WIP)**
+2. other/tensors
 ### Properties
 - silent
     - TRUE (default): no debug print out.
