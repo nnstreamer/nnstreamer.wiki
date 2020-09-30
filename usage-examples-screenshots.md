@@ -36,7 +36,7 @@ $ cd /usr/lib/nnstreamer/bin
 As of 2018/10/13, we support 16.04 and 18.04
 
 ## Build examples (Ubuntu 16.04)
-* https://github.com/nnsuite/nnstreamer/blob/master/Documentation/getting-started.md
+* https://github.com/nnstreamer/nnstreamer/blob/master/Documentation/getting-started.md
 
 - Install related packages before building nnstreamer and examples.
 1. ninja-build, meson (>=0.42)
@@ -78,14 +78,14 @@ $ source ~/.bashrc
 
 # Download source, then compile it.
 # Build and install nnstreamer
-$ git clone https://github.com/nnsuite/nnstreamer.git nnstreamer.git
+$ git clone https://github.com/nnstreamer/nnstreamer.git nnstreamer.git
 $ cd nnstreamer.git
 $ meson --prefix=${NNST_ROOT} --sysconfdir=${NNST_ROOT} --libdir=lib --bindir=bin --includedir=include build
 $ ninja -C build install
 $ cd ..
 
 # Build and install examples
-$ git clone https://github.com/nnsuite/nnstreamer-example.git nnstreamer-example.git
+$ git clone https://github.com/nnstreamer/nnstreamer-example.git nnstreamer-example.git
 $ cd nnstreamer-example.git
 $ meson --prefix=${NNST_ROOT} --libdir=lib --bindir=bin --includedir=include build
 $ ninja -C build install
