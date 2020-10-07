@@ -1,4 +1,4 @@
-[Rank counting with other/tensor types]
+[[Rank counting with other/tensor types]]
 
 # GStreamer data types (pad capabilities)
 
