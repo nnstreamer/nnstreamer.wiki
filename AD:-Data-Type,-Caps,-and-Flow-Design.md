@@ -1,3 +1,5 @@
+[Rank counting with other/tensor types]
+
 # GStreamer data types (pad capabilities)
 
 All NNStreamer's GStreamer data types as pad capabilities (```other/tensor*```) have the following common rules
