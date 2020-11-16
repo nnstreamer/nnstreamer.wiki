@@ -3,7 +3,7 @@ PPA (Personal Package Archive) starts to release nnstreamer & its related packag
 Currently we only support for __Ubuntu 16.04 (xenial)__.
 
 ### Released packages
-* tensorflow-dev
+* tensorflow-c-dev
 * tensorflow-lite-dev
 * nnstreamer
 * nnstreamer-dev
@@ -24,7 +24,7 @@ nnstreamer - NNStreamer plugins for Gstreamer
 ### How to install packages
 #### tensorflow / tensorflow-lite
 ```bash
-$ sudo apt-get install tensorflow-dev tensorflow-lite-dev -y
+$ sudo apt-get install tensorflow-c-dev tensorflow-lite-dev -y
 ```
 
 Although these are built with "cpu-only" option, you may use "gpu-support" built
