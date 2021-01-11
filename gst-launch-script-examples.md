@@ -39,12 +39,12 @@ tensor_sink name=tensor_sink
 * ltrace -f -tt  -e gst_element_get_type -e memcpy  -o mytracing1.log  ...
 ```bash
 gst-launch-1.0 -v -m --gst-debug=3 \
-v4l2src ! videoscale ! video/x-raw,width=640,height=480,format=RGB ! tee name=t_raw \
+v4l2src ! videoconvert ! videoscale ! video/x-raw,width=640,height=480,format=RGB ! tee name=t_raw \
 textoverlay name=overlay font-desc="Sans, 24" ! videoconvert ! ximagesink \
 t_raw. ! queue ! overlay.video_sink \
 t_raw. ! queue ! videoscale ! video/x-raw,width=224,height=224 ! tensor_converter ! \
-tensor_filter framework=tensorflow-lite model=./tflite_model/mobilenet_v1_1.0_224_quant.tflite ! \
-tensor_decoder output-type=2 mode=image_labeling mode-option-1=./tflite_model/labels.txt ! overlay.text_sink 
+tensor_filter framework=tensorflow-lite model=./tflite_model_img/mobilenet_v1_1.0_224_quant.tflite ! \
+tensor_decoder mode=image_labeling option1=./tflite_model_img/labels.txt ! overlay.text_sink 
 ```
 
 ### Script of nnstreamer_example_filter using tensorflow model (e.g., Mobilenet)
