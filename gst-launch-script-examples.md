@@ -103,16 +103,16 @@ t_tensor. ! queue ! videoconvert ! ximagesink
 
 
 ```
-gst-launch-1.0 --gst-plugin-path=/home/jyun/dev/lib \
-v4l2src name=cam_src ! \
-video/x-raw,width=640,height=480,format=RGB,framerate=\(fraction\)30/1 ! tee name=t_raw \
+gst-launch-1.0 \
+v4l2src name=cam_src ! videoconvert ! videoscale ! \
+video/x-raw,width=640,height=480,format=RGB,framerate=30/1 ! tee name=t_raw \
 videomixer name=mix \
 sink_0::xpos=0 sink_0::ypos=0 sink_0::zorder=0 sink_0::alpha=0.7 \
 sink_1::xpos=50 sink_1::ypos=50 sink_1::zorder=1 sink_1::alpha=0.5 ! \
-videoconvert ! xvimagesink \
-t_raw. ! queue ! tensor_converter ! tensordec ! videoconvert ! xvimagesink \
+videoconvert ! ximagesink \
+t_raw. ! queue ! tensor_converter ! tensor_decoder mode=direct_video ! videoconvert ! ximagesink \
 t_raw. ! queue ! mix.sink_0 \
-t_raw. ! queue ! tensor_converter ! tensordec ! mix.sink_1
+t_raw. ! queue ! tensor_converter ! tensor_decoder mode=direct_video ! videoconvert ! mix.sink_1
 ```
 
 
