@@ -122,7 +122,7 @@ t_raw. ! queue ! tensor_converter ! tensor_decoder mode=direct_video ! videoconv
 
 ```
 gst-launch-1.0 \
-  v4l2src name=cam_src ! \
+  v4l2src name=cam_src ! videoconvert ! videoscale ! \
   video/x-raw,width=640,height=480,format=RGB,framerate=\(fraction\)15/1 ! \
   videomixer name=mix sink_0::xpos=0 sink_0::ypos=0 sink_1::xpos=0 ! \
   videoconvert ! xvimagesink \
@@ -133,7 +133,7 @@ gst-launch-1.0 \
 
 ```
 gst-launch-1.0 \
-  v4l2src name=cam_src ! \
+  v4l2src name=cam_src ! videoconvert ! videoscale ! \
   videoconvert ! video/x-raw,width=640,height=480,format=RGB,framerate=\(fraction\)30/1 ! \
   videobox border-alpha=0 top=0 left=0 ! \
   videomixer name=mix sink_0::alpha=0.7 sink_1::alpha=0.5 ! \
@@ -146,17 +146,17 @@ gst-launch-1.0 \
 gst-launch-1.0 \
 v4l2src name=cam_src ! \
 videoconvert ! video/x-raw,width=640,height=480,format=RGB,framerate=\(fraction\)30/1 ! tee name=t ! \
-queue ! videoconvert ! videomixer name=mix ! xvimagesink \
-t. ! queue ! tensor_converter ! tensordec ! videoconvert ! mix.
+queue ! videoconvert ! videomixer name=mix ! ximagesink \
+t. ! queue ! tensor_converter ! tensor_decoder mode=direct_video ! videoconvert ! mix.
 ```
 
 ```
- gst-launch -e videomixer name=mix ! ffmpegcolorspace ! xvimagesink \
-   videotestsrc pattern=1 ! video/x-raw-yuv, framerate=5/1, width=320, height=180 ! videobox border-alpha=0 top=0 left=0 ! mix. \
-   videotestsrc pattern=15 ! video/x-raw-yuv, framerate=5/1, width=320, height=180 ! videobox border-alpha=0 top=0 left=-320 ! mix. \
-   videotestsrc pattern=13 ! video/x-raw-yuv, framerate=5/1, width=320, height=180 ! videobox border-alpha=0 top=-180 left=0 ! mix. \
-   videotestsrc pattern=0 ! video/x-raw-yuv, framerate=5/1, width=320, height=180 ! videobox border-alpha=0 top=-180 left=-320 ! mix. \
-   videotestsrc pattern=3 ! video/x-raw-yuv, framerate=5/1, width=640, height=360 ! mix.
+ gst-launch-1.0 -e videomixer name=mix ! videoconvert ! ximagesink \
+   videotestsrc pattern=1 ! video/x-raw, framerate=5/1, width=320, height=180, format=RGB ! videobox border-alpha=0 top=0 left=0 ! mix. \
+   videotestsrc pattern=15 ! video/x-raw, framerate=5/1, width=320, height=180, format=RGB ! videobox border-alpha=0 top=0 left=-320 ! mix. \
+   videotestsrc pattern=13 ! video/x-raw, framerate=5/1, width=320, height=180, format=RGB ! videobox border-alpha=0 top=-180 left=0 ! mix. \
+   videotestsrc pattern=0 ! video/x-raw, framerate=5/1, width=320, height=180, format=RGB ! videobox border-alpha=0 top=-180 left=-320 ! mix. \
+   videotestsrc pattern=3 ! video/x-raw, framerate=5/1, width=640, height=360, format=RGB ! mix.
 ```
 
 ```
