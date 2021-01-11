@@ -26,12 +26,12 @@ $ ./nnstreamer_example_filter
 
 ```bash
 gst-launch-1.0 -v -m --gst-debug=3 \
-v4l2src name=cam_src ! videoscale ! \
+v4l2src name=cam_src ! videoconvert ! videoscale ! \
 video/x-raw,width=640,height=480,format=RGB ! tee name=t_raw \
 t_raw. ! queue ! textoverlay name=tensor_res font-desc="Sans, 24" ! \
 videoconvert ! ximagesink name=img_tensor \
 t_raw. ! queue ! videoscale ! video/x-raw,width=224,height=224 ! tensor_converter ! \
-tensor_filter framework=tensorflow-lite model=./tflite_model/mobilenet_v1_1.0_224_quant.tflite  ! \
+tensor_filter framework=tensorflow-lite model=./tflite_model_img/mobilenet_v1_1.0_224_quant.tflite  ! \
 tensor_sink name=tensor_sink  
 ```
 
