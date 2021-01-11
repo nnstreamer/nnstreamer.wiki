@@ -23,6 +23,7 @@ $ ./nnstreamer_example_filter
 ### Script of nnstreamer_example_filter
 
 * https://github.com/nnsuite/nnstreamer/blob/master/nnstreamer_example/example_filter/nnstreamer_example_filter.c
+* $ ./get-model.sh image-classification-tflite
 
 ```bash
 gst-launch-1.0 -v -m --gst-debug=3 \
@@ -37,6 +38,7 @@ tensor_sink name=tensor_sink
 
 ### Script of nnstreamer_example_filter using tensorflow lite model (e.g., Mobilenet)
 * ltrace -f -tt  -e gst_element_get_type -e memcpy  -o mytracing1.log  ...
+* $ ./get-model.sh image-classification-tflite
 ```bash
 gst-launch-1.0 -v -m --gst-debug=3 \
 v4l2src ! videoconvert ! videoscale ! video/x-raw,width=640,height=480,format=RGB ! tee name=t_raw \
@@ -49,6 +51,8 @@ tensor_decoder mode=image_labeling option1=./tflite_model_img/labels.txt ! overl
 
 ### Script of nnstreamer_example_filter using tensorflow model (e.g., Mobilenet)
 * ltrace -f -tt  -e gst_element_get_type -e memcpy  -o mytracing1.log  ...
+* $ ./get-model.sh object-detection-tf
+
 ```bash
 gst-launch-1.0 -v -m --gst-debug=3 \
 v4l2src name=cam_src ! videoscale ! videoconvert ! video/x-raw,width=640,height=480,format=RGB,framerate=30/1 ! tee name=t \
