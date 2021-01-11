@@ -71,19 +71,19 @@ v4l2src name=cam_src ! videoscale ! videoconvert ! video/x-raw,width=640,height=
 
 ```
 gst-launch-1.0 -v \
-videotestsrc pattern=1 ! video/x-raw-yuv,width=200,height=200 \
+videotestsrc pattern=1 ! video/x-raw,width=200,height=200,format=RGB \
     ! tee name=t \
 videomixer name=mix \
       sink_0::xpos=0   sink_0::ypos=0    sink_0::zorder=0\
       sink_1::xpos=100 sink_1::ypos=0    sink_1::zorder=1\
       sink_2::xpos=200 sink_2::ypos=200  sink_2::zorder=2\
       sink_3::xpos=0   sink_3::ypos=200  sink_3::zorder=3\
-    ! ffmpegcolorspace ! xvimagesink \
-videotestsrc pattern="black" ! video/x-raw-yuv,width=400,height=400 \
+    ! videoconvert ! autovideosink \
+videotestsrc pattern="black" ! video/x-raw,width=200,height=200,format=RGB \
     ! mix.sink_0 \
 t. ! queue ! mix.sink_1 \
 t. ! queue ! mix.sink_2 \
-t. ! queue ! mix.sink_3 
+t. ! queue ! mix.sink_3
 ```
 
 
