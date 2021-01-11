@@ -52,7 +52,9 @@ tensor_decoder mode=image_labeling option1=./tflite_model_img/labels.txt ! overl
 ### Script of nnstreamer_example_filter using tensorflow model (e.g., Mobilenet)
 * ltrace -f -tt  -e gst_element_get_type -e memcpy  -o mytracing1.log  ...
 * $ ./get-model.sh object-detection-tf
-
+#### Object detection using tee
+ * The video is the same as the original camera output and the labels and bounding boxes are updated after processing in the tensor filter.  
+   (The video output rate is the same as the original video frame rate.)
 ```bash
 gst-launch-1.0 -v -m --gst-debug=3 \
 v4l2src name=cam_src ! videoscale ! videoconvert ! video/x-raw,width=640,height=480,format=RGB,framerate=30/1 ! tee name=t \
@@ -66,7 +68,22 @@ v4l2src name=cam_src ! videoscale ! videoconvert ! video/x-raw,width=640,height=
     compositor name=mix sink_0::zorder=2 sink_1::zorder=1 ! videoconvert ! ximagesink \
   t. ! queue leaky=2 max-size-buffers=10 ! mix.
 ```
-
+#### Object detection using output-combination option of the tensor filter
+ * Video, labels, and bounding boxes are updated after processing in the tensor filter.  
+   (The video output rate is the same as the processing rate of the tensor filter.)
+```bash
+gst-launch-1.0 -v -m --gst-debug=3 \
+v4l2src name=cam_src ! videoscale ! videoconvert ! video/x-raw,width=640,height=480,format=RGB,framerate=30/1 ! \
+  tensor_converter ! tensor_filter framework=tensorflow model=tf_model/ssdlite_mobilenet_v2.pb \
+      input=3:640:480:1 inputname=image_tensor inputtype=uint8 \
+      output=1:1:1:1,100:1:1:1,100:1:1:1,4:100:1:1 \
+      outputname=num_detections,detection_classes,detection_scores,detection_boxes \
+      outputtype=float32,float32,float32,float32 output-combination=i0,o0,o1,o2,o3 ! \
+  tensor_demux name=demux tensorpick=0,1:2:3:4 demux.src_1 ! queue leaky=2 max-size-buffers=2 ! \
+    tensor_decoder mode=bounding_boxes option1=tf-ssd option2=tf_model/coco_labels_list.txt option4=640:480 option5=640:480 ! \
+    compositor name=mix sink_0::zorder=2 sink_1::zorder=1 ! videoconvert ! ximagesink \
+  demux.src_0 ! queue leaky=2 max-size-buffers=2 ! tensor_decoder mode=direct_video ! videoconvert ! mix.
+```
 ## Others
 
 ```
