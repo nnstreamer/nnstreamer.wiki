@@ -1,5 +1,8 @@
-# Refer to [LF AI Wiki](https://wiki.lfai.foundation/display/NNSTREAM/NNStreamer+Home) as well.
-## Purely technical parts may remain here.
+## Note: A wiki page is a temporary archive of the NNStreamer documents that change frequently or are being written.  
+## Read stable NNStreamer documents here: [nnstreamer.github.io](https://nnstreamer.github.io/).
+
+### Refer to [LF AI Wiki](https://wiki.lfai.foundation/display/NNSTREAM/NNStreamer+Home) as well.
+### Purely technical parts may remain here.
 
 Welcome to the nnstreamer wiki!
 
