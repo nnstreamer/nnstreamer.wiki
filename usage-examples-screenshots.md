@@ -1,3 +1,7 @@
+# Note: This document has been moved [here](https://github.com/nnstreamer/nnstreamer/blob/main/Documentation/how-to-run-examples.md).  
+
+***
+
 :fire: Note that you also have to modify https://github.com/nnstreamer/TAOS-CI/blob/master/ci/taos/plugins-staging/pr-postbuild-nnstreamer-ubuntu-apptest.sh if you have to update this wiki page. 
 
 # Table of Contents
