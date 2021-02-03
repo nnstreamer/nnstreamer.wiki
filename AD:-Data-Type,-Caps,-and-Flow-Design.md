@@ -1,5 +1,6 @@
-# This document has been moved [here](https://github.com/nnstreamer/nnstreamer/blob/main/Documentation/data-type-and-flow-control.md).
-# And please refer to our [github.io](https://nnstreamer.github.io/).
+# Note: This document has been moved [here](https://github.com/nnstreamer/nnstreamer/blob/main/Documentation/data-type-and-flow-control.md).  
+
+***
 
 [[Rank counting with other/tensor types]]
 
