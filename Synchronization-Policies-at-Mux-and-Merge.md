@@ -1,3 +1,7 @@
+# Note: This document has been moved [here](https://github.com/nnstreamer/nnstreamer/blob/main/Documentation/synchronization-policies-at-mux-merge.md).  
+
+***
+
 * Related maintainers: @jijoongmoon @jaeyun-jung 
 
 There are multiple synchronization policies for tensor_mux and tensor_merge.
