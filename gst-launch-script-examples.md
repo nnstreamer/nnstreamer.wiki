@@ -1,3 +1,7 @@
+# Note: This document has been moved [here](https://github.com/nnstreamer/nnstreamer/blob/main/Documentation/gst-launch-script-example.md).  
+
+***
+
 ### Script of Producer/Consumer
 
 ####  gstreamer: producer
