@@ -1,3 +1,7 @@
+# Note: This document has been moved [here](https://github.com/nnstreamer/nnstreamer/blob/main/Documentation/rank-counting-with-other-tensor.md).  
+
+***
+
 1. We do NOT declare RANK values in stream capabilities (GST-CAP).
 2. Users may omit later parts of dimension expressions if the later parts of dimensions are 1; however, this does NOT imply that the later parts are not counted for RANK values.
     - "10:20:1:1" == "10:20:1" == "10:20"
