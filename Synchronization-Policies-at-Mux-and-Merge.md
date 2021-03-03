@@ -11,7 +11,7 @@ However, there is stream which does not have PTS such as application/octet-strea
 
 Currently, three synchronization policies are implemented. 
 
-# No Synchronization : Default
+# No Synchronization
 
 With "nosync" mode, it merges or mux tensors in an order of updated. 
 Just merge/mux buffers from pads without concern of synchronization. First comes, first merge/mux.
