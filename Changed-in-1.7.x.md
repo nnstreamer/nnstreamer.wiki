@@ -1,4 +1,5 @@
 1.7.1 -> 1.7.2
+
         - NNStreamer for Edge-AI project started.
                 - Main features of 1.8.0 release and its immediate successors will be "Edge-AI", which allows distributed on-device AI inferences.
 
@@ -51,6 +52,7 @@
 
 
 1.7.0 -> 1.7.1
+
         - Major features
                 - Tensor-IF, a new element. It allows to create conditional branches based on tensor values.
                 - Join, a new element. It merges output sinks from src pads of different elements with the same GST-Cap.
@@ -78,4 +80,5 @@
                 - A lot of interesting sample applications are added.
 
 1.6.0 -> 1.7.0
+
         - 1.7.0 is a devel version for 1.8.0 release, which is planned to be released synchronously with Tizen 6.5 releases.
