@@ -34,3 +34,7 @@ Welcome to the nnstreamer wiki!
 * User & Admin Guide
     - [[How to configure run-time environments of neural-network frameworks]]
     - [[How to configure nnstreamer subplugin paths]]
+
+
+* Misc
+    - [[Contributor Status]]
