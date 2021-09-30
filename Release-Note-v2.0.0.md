@@ -15,6 +15,8 @@
 
 # Changelog
 1.7.2 -> 2.0.0
+
+
         - NNStreamer for Edge-AI
                 - MQTT Pub/Sub streams can be synchronized with timestamp values
                 - MQTT-Hybrid Pub/Sub protocol (send high-bandwidth data streams with HLS) is not included in 2.0. This feature will be enabled with 2.1+ releases.
