@@ -38,3 +38,4 @@ Welcome to the nnstreamer wiki!
 
 * Misc
     - [[Contributor Status]]
+    - [[Available elements on query server]]
