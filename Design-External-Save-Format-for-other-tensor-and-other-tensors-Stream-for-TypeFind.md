@@ -1,4 +1,7 @@
 
+# OBSOLETE! REWRITE REQUIRED!
+
+
 Header for other/tensorsave
 When it is stripped and decoded, it may become "other/tensor" or "other/tensors".
 
