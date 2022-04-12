@@ -32,18 +32,13 @@ Past
     * Cohosted NNStreamer Workshop 2019/4Q
 * [[NNStreamer Tuna Party 2019]] Dec 17 2019
 * [[Korea Software Congress 2019]] Dec 18 2019
+* [[NNStreamer Conference 22 Seoul]] Feb 16 2022
 
 Upcoming
-* [[SNU creative-integrated-design class 2020Spring meetings]] Starts 2020-03-27
-* [[NNSteamer on a boat #1]] Nov TBD 2019 - Canceled.
-* Commercial Release via Android Devices (TBD. Next-gen products), 2020-2021
+* [[NNStreamer Mini Summit #8]] 2022-04 !
 
 Planning
-* [[NNStreamer Mini Summit #8]] 2022-04 !
-* [[NNStreamer Conference 20]] When COVID-19 crisis is over.
-* [[KAIST CASYS NNStreamer Workshop]] When COVID-19 crisis is over.
 * Linux conferences / GStreamer conference
-    * Mark submission dates!
 * **If we have developers & contributors who want to discuss NNStreamer, we can setup a small workshop in Seoul (Seocho) on-the-fly.**
 
 Mentioned by others
