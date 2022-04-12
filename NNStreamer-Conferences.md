@@ -39,7 +39,7 @@ Upcoming
 * Commercial Release via Android Devices (TBD. Next-gen products), 2020-2021
 
 Planning
-* [[NNStreamer Mini Summit #8]] Postponed due to COVID-19
+* [[NNStreamer Mini Summit #8]] 2022-04 !
 * [[NNStreamer Conference 20]] When COVID-19 crisis is over.
 * [[KAIST CASYS NNStreamer Workshop]] When COVID-19 crisis is over.
 * Linux conferences / GStreamer conference
