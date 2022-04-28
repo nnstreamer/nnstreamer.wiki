@@ -33,9 +33,13 @@ Past
 * [[NNStreamer Tuna Party 2019]] Dec 17 2019
 * [[Korea Software Congress 2019]] Dec 18 2019
 * [[NNStreamer Conference 22 Seoul]] Feb 16 2022
+* [[NNStreamer Mini Summit #8]] Apr 27 2022
 
 Upcoming
-* [[NNStreamer Mini Summit #8]] 2022-04 !
+* [[NNStreamer Mini Summit #9]] 2022-05
+* [[NNStreamer Conference 22 Virtual]]
+* [[ICSE 2022 SEIP Talk]]
+* [[NNStreamer TSC #2]]
 
 Planning
 * Linux conferences / GStreamer conference
